@@ -4,8 +4,8 @@
     python3 successfactors/load_successfactors.py --template-user <userId> --dry-run   # show what would be sent
     python3 successfactors/load_successfactors.py --template-user <userId>             # hire the five people
     python3 successfactors/load_successfactors.py --verify                             # read them back
-    python3 successfactors/load_successfactors.py --template-user <userId> --data large/successfactors --add-missing
-                                                       # hire the large dataset's people who aren't employees yet
+    python3 successfactors/load_successfactors.py --template-user <userId> --data full-scale/successfactors --add-missing
+                                                       # hire the full-scale dataset's people who aren't employees yet
 
 Personal information can only be added for an employee, so each person is hired: PerPerson,
 EmpEmployment (which creates the user), EmpJob, PerPersonal and PerEmail, upserted in that order through

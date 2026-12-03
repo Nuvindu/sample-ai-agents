@@ -1,4 +1,4 @@
-# HHM Consulting: the large dataset
+# HHM Consulting: the full-scale dataset
 
 HHM Consulting at full size: 520 staff, 408 of them consultants in three practices, working for 45 current clients, 70 past clients and 35 prospects. The records are as of November 27, 2026. They are written to files only, and nothing is loaded yet.
 
@@ -29,4 +29,4 @@ Like the story dataset, PostgreSQL holds placeholder ids until the Salesforce im
 | Which consultants joined HHM on or after June 22, 2026, and which clients are they working with? | SAP SuccessFactors, PostgreSQL, Salesforce | Pania Barros (June 22, 2026): Gannet Inns, Ouzel Bookshops; Teresa Sharma (July 6, 2026): Yellowhammer Publishing, Pennyroyal Marine; Bianca Santos (July 13, 2026): Alder Publishing; Mira Forde (August 3, 2026): Jasper Hardware, Rudder Builders. |
 | Which of Xavier Vance's clients paid HHM in November 2026, and how much? | PostgreSQL, Salesforce | 40,950.00 from 4 clients: Quill Removals 12,250.00; Chiffchaff Hostels 3,450.00; Foxtail Metalworks 12,800.00; Cinnabar Builders 12,450.00. |
 
-`tools/generate_large.py` writes every file here, so regenerate them rather than edit them.
+`tools/generate_full_scale.py` writes every file here, so regenerate them rather than edit them.

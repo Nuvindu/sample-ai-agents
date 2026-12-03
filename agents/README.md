@@ -99,7 +99,7 @@ For each question, the script prints the question and the engine's answer. With 
 
 When nothing the caller may read answers the question, the script says so, such as `Nothing the HR agent may read answers this.` When an agentic search runs out of steps, the script notes that the deterministic search's statements stand in.
 
-Answers depend on the dataset the engine has loaded. The answers in [../AGENTS.md](../AGENTS.md) hold only for the story dataset, not for [../large/](../large/README.md).
+Answers depend on the dataset the engine has loaded. The answers in [../AGENTS.md](../AGENTS.md) hold only for the story dataset, not for [../full-scale/](../full-scale/README.md).
 
 The script exits with 0 when every question is answered, and with 1 when the engine refuses a question, such as one asking for a search it doesn't offer, or when the script can't connect or sign in.
 

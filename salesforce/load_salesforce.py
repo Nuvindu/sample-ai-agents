@@ -10,8 +10,8 @@ server flow).
     python3 salesforce/load_salesforce.py --update                        # bring loaded records up to date
     python3 salesforce/load_salesforce.py --add-missing                   # add records the org does not have yet
     python3 salesforce/load_salesforce.py --delete                        # remove the dataset's records again
-    python3 salesforce/load_salesforce.py --data large/salesforce --link-sql /tmp/hhm-link-ids-large.sql
-                                                                          # load the large dataset instead
+    python3 salesforce/load_salesforce.py --data full-scale/salesforce --link-sql /tmp/hhm-link-ids-full-scale.sql
+                                                                          # load the full-scale dataset instead
 
 For the client credentials flow, the connected app needs it enabled, with a Run As user who can create
 and delete Accounts, Contacts and Opportunities; a refresh token signs in as the user who granted it. It loads Account.json, Contact.json and Opportunity.json in
