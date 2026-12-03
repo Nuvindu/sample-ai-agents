@@ -7,12 +7,13 @@ records' date, so "this month" is November 2026 and "next Tuesday" is December 1
     export CONTEXT_ENGINE_MCP_URL=<the engine's MCP endpoint>
     export CONTEXT_ENGINE_API_KEY=<the engine's API key>        # or HHM_HR_TOKEN, for a local engine
     export OPENAI_API_KEY=<an OpenAI API key>
-    python3 hr-chat/app.py                                       # then open http://127.0.0.1:8080/
-    python3 hr-chat/app.py --port 8090 --model gpt-5
+    python3 hr-chat/app.py                                       # then open http://127.0.0.1:8090/
+    python3 hr-chat/app.py --port 8091 --model gpt-5
 """
 
 import argparse
 import json
+import socket
 import sys
 from datetime import date
 from pathlib import Path
@@ -30,12 +31,23 @@ except ModuleNotFoundError as error:
     sys.exit(f"Install the requirements first: pip install -r hr-chat/requirements.txt ({error.name} is missing)")
 
 PAGE = Path(__file__).with_name("index.html")
+# 8080 is often taken already, by Docker or Rancher Desktop port forwards among others.
+PORT = 8090
 
 NOTES = """\
 CONTEXT_ENGINE_MCP_URL names the engine's MCP endpoint; http://127.0.0.1:8001/v1/mcp when unset.
 CONTEXT_ENGINE_API_KEY signs in to an engine behind the API Platform gateway, and HHM_HR_TOKEN to one
 without it. OPENAI_API_KEY lets the model answer.
 """
+
+
+def taken(host, port):
+    """Whether something already answers on the port. macOS lets a second program listen on a port another
+    holds on all addresses, and then the browser can reach either, so check before listening."""
+
+    with socket.socket() as probe:
+        probe.settimeout(0.5)
+        return probe.connect_ex(("127.0.0.1" if host in ("", "0.0.0.0") else host, port)) == 0
 
 
 def portal(chat, engine, today):
@@ -78,9 +90,11 @@ def main():
     parser.add_argument("--search", choices=["deterministic", "agentic"],
                         help="the search every engine call runs; the engine's default when left out")
     parser.add_argument("--host", default="127.0.0.1", help="the address to serve the portal on")
-    parser.add_argument("--port", type=int, default=8080, help="the port to serve the portal on")
+    parser.add_argument("--port", type=int, default=PORT, help=f"the port to serve the portal on; {PORT} when left out")
     args = parser.parse_args()
 
+    if taken(args.host, args.port):
+        sys.exit(f"Another program already answers on port {args.port}. Pick a free one: hr-chat/run.sh --port {args.port + 1}")
     engine = endpoint()
     chat = Chat(engine, args.today, args.search, args.model)
     print(f"The {agent.NAME}'s portal: http://{args.host}:{args.port}/", flush=True)

@@ -10,7 +10,7 @@ Needs Python 3.11 or later. From the `hhm-consulting` folder, put the keys in `h
 cp hr-chat/.env.example hr-chat/.env     # then fill in CONTEXT_ENGINE_API_KEY and OPENAI_API_KEY
 ```
 
-Then start it, and open http://127.0.0.1:8080/:
+Then start it, and open http://127.0.0.1:8090/:
 
 ```bash
 hr-chat/run.sh
