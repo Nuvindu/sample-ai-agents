@@ -7,13 +7,13 @@
 <style>
   :root {
     --bg: #f6f5f2; --panel: #ffffff; --text: #1d1f23; --muted: #646a73; --line: #e2e0da;
-    --accent: #2f5d8a; --accent-text: #ffffff; --you: #e6eef6; --ok: #2e7d4f; --warn: #a15c00; --bad: #b3261e;
+    --accent: #2f5d8a; --accent-text: #ffffff; --you: #e6eef6; --bad: #b3261e;
     --code: #f0eee9;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #15171a; --panel: #1d2024; --text: #e7e8ea; --muted: #9aa1aa; --line: #30343a;
-      --accent: #7fb0e0; --accent-text: #0e1a26; --you: #23303d; --ok: #6cc391; --warn: #e0a85a; --bad: #f08a80;
+      --accent: #7fb0e0; --accent-text: #0e1a26; --you: #23303d; --bad: #f08a80;
       --code: #262a30;
     }
   }
@@ -50,17 +50,6 @@
   .bubble { max-width: 100%; padding: 10px 14px; border-radius: 12px; overflow-wrap: anywhere; }
   .you .bubble { background: var(--you); max-width: 85%; white-space: pre-wrap; }
   .agent .bubble { background: var(--panel); border: 1px solid var(--line); width: 100%; }
-  .steps { margin: 0 0 8px; border-bottom: 1px dashed var(--line); padding-bottom: 8px; }
-  .steps:empty { display: none; }
-  .step { font-size: 13px; color: var(--muted); margin: 2px 0; }
-  .step summary { cursor: pointer; list-style: none; display: flex; gap: 8px; align-items: baseline; }
-  .step summary::-webkit-details-marker { display: none; }
-  .step .mark { flex: none; width: 1em; text-align: center; }
-  .step .q { color: var(--text); }
-  .step .detail { margin: 4px 0 6px 1.6em; white-space: pre-wrap; }
-  .step.ok .mark { color: var(--ok); } .step.none .mark { color: var(--warn); } .step.bad .mark { color: var(--bad); }
-  .spin { display: inline-block; animation: spin 1s linear infinite; }
-  @keyframes spin { to { transform: rotate(360deg); } }
   .answer > :first-child { margin-top: 0; } .answer > :last-child { margin-bottom: 0; }
   .answer p, .answer ul, .answer ol, .answer table { margin: 0 0 10px; }
   .answer h3, .answer h4 { margin: 12px 0 6px; font-size: 15px; }
@@ -192,34 +181,6 @@ function showEmpty() {
   log.append(box);
 }
 
-function addStep(steps, id, query) {
-  const step = el("details", "step");
-  step.dataset.id = id;
-  const summary = el("summary");
-  const mark = el("span", "mark");
-  mark.append(el("span", "spin", "◌"));
-  summary.append(mark, el("span", "q", query || "(empty query)"));
-  step.append(summary);
-  steps.append(step);
-  return step;
-}
-
-function finishStep(steps, event) {
-  const step = [...steps.children].find(s => s.dataset.id === event.id);
-  if (!step) return;
-  const mark = step.querySelector(".mark");
-  let detail;
-  if (event.error) {
-    step.classList.add("bad"); mark.textContent = "✕"; detail = event.error;
-  } else if (event.state === "insufficient_evidence") {
-    step.classList.add("none"); mark.textContent = "–"; detail = "The engine found nothing this agent may read that answers this.";
-  } else {
-    step.classList.add("ok"); mark.textContent = "✓";
-    detail = (event.answer || "The engine returned statements without an answer.") + (event.search ? `\n(${event.search} search)` : "");
-  }
-  step.append(el("div", "detail", detail));
-}
-
 async function ask(text) {
   text = text.trim();
   if (!text || busy) return;
@@ -230,11 +191,10 @@ async function ask(text) {
   you.append(el("div", "bubble", text));
   const reply = el("div", "msg agent");
   const bubble = el("div", "bubble");
-  const steps = el("div", "steps");
   const answer = el("div", "answer");
   const waiting = el("div", "thinking", "Working on it…");
   answer.append(waiting);
-  bubble.append(steps, answer);
+  bubble.append(answer);
   reply.append(bubble);
   log.append(you, reply);
   input.value = ""; resize(); scrollDown();
@@ -259,8 +219,9 @@ async function ask(text) {
         const line = buffer.slice(0, end); buffer = buffer.slice(end + 1);
         if (!line.trim()) continue;
         const event = JSON.parse(line);
-        if (event.type === "query") { addStep(steps, event.id, event.query); waiting.textContent = "Asking the engine…"; }
-        else if (event.type === "result") { finishStep(steps, event); waiting.textContent = "Reading what came back…"; }
+        // The page shows only the answer: a query or its result just updates the status line.
+        if (event.type === "query") waiting.textContent = "Asking the engine…";
+        else if (event.type === "result") waiting.textContent = "Reading what came back…";
         else if (event.type === "text") { written += event.text; answer.innerHTML = markdown(written); }
         else if (event.type === "error") fail(event.message);
         else if (event.type === "done") finished = true;

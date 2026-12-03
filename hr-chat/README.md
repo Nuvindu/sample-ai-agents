@@ -1,6 +1,6 @@
 # HHM Consulting: HR chat
 
-A chat portal for HHM Consulting's HR agent. You ask in plain words, as you would ask a colleague. The agent asks the context engine what it needs, and answers with the names, figures and dates behind it. The page shows each query it sent the engine.
+A chat portal for HHM Consulting's HR agent. You ask in plain words, as you would ask a colleague. The agent asks the context engine what it needs, and answers with the names, figures and dates behind it.
 
 The HR agent works for Anita Shah, HR Manager, and reads SAP SuccessFactors, Salesforce and PostgreSQL: see [../AGENTS.md](../AGENTS.md).
 
@@ -45,7 +45,7 @@ Through the gateway, the engine answers every key holder as one read-only caller
 2. It asks the engine through the `get_context` tool, as often as the message needs. It splits a question into focused queries, and sends the ones that don't depend on each other together.
 3. It reads the engine's answers and evidence, does the arithmetic, and answers, naming the sources.
 
-The engine doesn't know today's date or who is asking, but the agent does, so it writes each query with its dates and names in full: "this month" reaches the engine as "November 2026". On the page, each query shows a tick when the engine answers, a dash when it finds nothing, and a cross when it can't be reached or refuses the credential. Click a query to see the engine's own answer.
+The engine doesn't know today's date or who is asking, but the agent does, so it writes each query with its dates and names in full: "this month" reaches the engine as "November 2026". The page shows only the answer, with a short status line while the agent works. To see the queries it sent and what the engine said to each, read the chat endpoint's `query` and `result` steps (see [The page's API](#the-pages-api)), or watch the fake engine's output.
 
 ## Questions to ask
 
@@ -118,6 +118,8 @@ Claude is still the real one, so each message still uses Claude tokens.
 | `text` | `text` | The next piece of the answer. |
 | `error` | `message` | The message couldn't be answered. |
 | `done` | | The reply is over. |
+
+The page uses only `text`, `error` and `done`, and shows a status line for the others. `query` and `result` are there to check what the agent asked.
 
 ```bash
 curl -N -X POST http://127.0.0.1:8080/api/chat -H 'Content-Type: application/json' \
