@@ -15,8 +15,14 @@ if [ ! -f "$here/.venv/installed" ] || [ "$here/requirements.txt" -nt "$here/.ve
 fi
 
 if [ -f "$here/.env" ]; then
-    set -a
-    . "$here/.env"
-    set +a
+    while IFS='=' read -r name value || [ -n "$name" ]; do
+        name=${name#export }
+        case "$name" in '' | \#*) continue ;; esac
+        value=${value%\"}; value=${value#\"}; value=${value%\'}; value=${value#\'}
+        # A setting already in the environment wins, and an empty one in .env sets nothing.
+        if [ -z "$(printenv "$name")" ] && [ -n "$value" ]; then
+            export "$name=$value"
+        fi
+    done < "$here/.env"
 fi
 exec "$here/.venv/bin/python" "$here/app.py" "$@"
