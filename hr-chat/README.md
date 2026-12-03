@@ -4,19 +4,19 @@ Chat with HHM Consulting's HR agent in your browser. It works for Anita Shah, HR
 
 ## Run it
 
-Needs Python 3.11 or later. From the `hhm-consulting` folder:
+Needs Python 3.11 or later. From the `hhm-consulting` folder, put the keys in `hr-chat/.env` once:
 
 ```bash
-python3 -m venv .venv
-.venv/bin/pip install -r hr-chat/requirements.txt
-
-export CONTEXT_ENGINE_MCP_URL=https://demo.apps.52-2-192-76.nip.io/v1/mcp
-export CONTEXT_ENGINE_API_KEY=<the engine's API key>     # make one on the demo's API tab
-export OPENAI_API_KEY=<an OpenAI API key>
-.venv/bin/python hr-chat/app.py
+cp hr-chat/.env.example hr-chat/.env     # then fill in CONTEXT_ENGINE_API_KEY and OPENAI_API_KEY
 ```
 
-Then open http://127.0.0.1:8080/. The model is `gpt-5-mini`; to use another, add `--model gpt-5`. To use another port, add `--port 8090`.
+Then start it, and open http://127.0.0.1:8080/:
+
+```bash
+hr-chat/run.sh
+```
+
+The first run installs the packages, so it takes a minute. The model is `gpt-5-mini`; for another, run `hr-chat/run.sh --model gpt-5`.
 
 ## Questions to ask
 
