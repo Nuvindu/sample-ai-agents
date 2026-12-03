@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HHM Consulting agent</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --text: #1d1f23; --muted: #646a73; --line: #e2e0da;
+    --accent: #2f5d8a; --accent-text: #ffffff; --you: #e6eef6; --ok: #2e7d4f; --warn: #a15c00; --bad: #b3261e;
+    --code: #f0eee9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15171a; --panel: #1d2024; --text: #e7e8ea; --muted: #9aa1aa; --line: #30343a;
+      --accent: #7fb0e0; --accent-text: #0e1a26; --you: #23303d; --ok: #6cc391; --warn: #e0a85a; --bad: #f08a80;
+      --code: #262a30;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    display: flex; flex-direction: column;
+  }
+  header {
+    background: var(--panel); border-bottom: 1px solid var(--line);
+    padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start; justify-content: space-between;
+  }
+  header .who { min-width: 0; }
+  header h1 { font-size: 17px; margin: 0; }
+  header h1 span { color: var(--muted); font-weight: 400; }
+  header p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+  button {
+    font: inherit; cursor: pointer; border-radius: 8px; border: 1px solid var(--line);
+    background: var(--panel); color: var(--text); padding: 6px 12px;
+  }
+  button:hover { border-color: var(--accent); }
+  button:disabled { opacity: .5; cursor: default; }
+  main { flex: 1; overflow-y: auto; }
+  #log { max-width: 820px; margin: 0 auto; padding: 20px 16px 8px; }
+  .empty { text-align: center; padding: 6vh 0 0; }
+  .empty h2 { font-size: 20px; margin: 0 0 6px; }
+  .empty p { color: var(--muted); margin: 0 0 18px; }
+  .suggestions { display: grid; gap: 8px; max-width: 620px; margin: 0 auto; }
+  .suggestions button { text-align: left; padding: 10px 14px; }
+  .msg { margin: 0 0 18px; display: flex; }
+  .msg.you { justify-content: flex-end; }
+  .bubble { max-width: 100%; padding: 10px 14px; border-radius: 12px; overflow-wrap: anywhere; }
+  .you .bubble { background: var(--you); max-width: 85%; white-space: pre-wrap; }
+  .agent .bubble { background: var(--panel); border: 1px solid var(--line); width: 100%; }
+  .steps { margin: 0 0 8px; border-bottom: 1px dashed var(--line); padding-bottom: 8px; }
+  .steps:empty { display: none; }
+  .step { font-size: 13px; color: var(--muted); margin: 2px 0; }
+  .step summary { cursor: pointer; list-style: none; display: flex; gap: 8px; align-items: baseline; }
+  .step summary::-webkit-details-marker { display: none; }
+  .step .mark { flex: none; width: 1em; text-align: center; }
+  .step .q { color: var(--text); }
+  .step .detail { margin: 4px 0 6px 1.6em; white-space: pre-wrap; }
+  .step.ok .mark { color: var(--ok); } .step.none .mark { color: var(--warn); } .step.bad .mark { color: var(--bad); }
+  .spin { display: inline-block; animation: spin 1s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .answer > :first-child { margin-top: 0; } .answer > :last-child { margin-bottom: 0; }
+  .answer p, .answer ul, .answer ol, .answer table { margin: 0 0 10px; }
+  .answer h3, .answer h4 { margin: 12px 0 6px; font-size: 15px; }
+  .answer table { border-collapse: collapse; display: block; overflow-x: auto; font-size: 14px; }
+  .answer th, .answer td { border: 1px solid var(--line); padding: 4px 8px; text-align: left; }
+  .answer code { background: var(--code); padding: 1px 4px; border-radius: 4px; font-size: 13px; }
+  .thinking { color: var(--muted); font-size: 13px; }
+  .error { color: var(--bad); font-size: 14px; margin-top: 6px; }
+  footer { background: var(--panel); border-top: 1px solid var(--line); padding: 12px 16px; }
+  form { max-width: 820px; margin: 0 auto; display: flex; gap: 8px; align-items: flex-end; }
+  textarea {
+    flex: 1; font: inherit; color: var(--text); background: var(--bg); resize: none;
+    border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; max-height: 160px;
+  }
+  textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  form button { background: var(--accent); color: var(--accent-text); border-color: var(--accent); padding: 9px 16px; }
+  .hint { max-width: 820px; margin: 6px auto 0; color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="who">
+    <h1 id="title">Agent <span>· HHM Consulting</span></h1>
+    <p id="meta"></p>
+  </div>
+  <button id="new" type="button">New chat</button>
+</header>
+<main><div id="log"></div></main>
+<footer>
+  <form id="form">
+    <textarea id="input" rows="1" placeholder="Ask a question" autocomplete="off"></textarea>
+    <button id="send" type="submit">Send</button>
+  </form>
+  <p class="hint" id="hint">Enter sends, Shift+Enter adds a line.</p>
+</footer>
+<script>
+const log = document.getElementById("log");
+const input = document.getElementById("input");
+const send = document.getElementById("send");
+let agent = null;
+let conversation = newId();
+let busy = false;
+
+function newId() {
+  return crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(16).slice(2);
+}
+
+function el(tag, cls, text) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+}
+
+// Enough Markdown for the agent's answers: paragraphs, headings, lists, tables, bold, italics and code.
+function inline(s) {
+  return escapeHtml(s)
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, "$1<em>$2</em>");
+}
+
+function markdown(text) {
+  const lines = text.split("\n");
+  const out = [];
+  let i = 0;
+  while (i < lines.length) {
+    const line = lines[i];
+    if (!line.trim()) { i++; continue; }
+    const heading = line.match(/^(#{1,4})\s+(.*)$/);
+    if (heading) { out.push(`<h4>${inline(heading[2])}</h4>`); i++; continue; }
+    if (/^\s*\|/.test(line) && i + 1 < lines.length && /^\s*\|?\s*:?-{2,}/.test(lines[i + 1])) {
+      const cells = row => row.trim().replace(/^\||\|$/g, "").split("|").map(c => inline(c.trim()));
+      let html = "<table><thead><tr>" + cells(line).map(c => `<th>${c}</th>`).join("") + "</tr></thead><tbody>";
+      i += 2;
+      while (i < lines.length && /^\s*\|/.test(lines[i])) {
+        html += "<tr>" + cells(lines[i]).map(c => `<td>${c}</td>`).join("") + "</tr>";
+        i++;
+      }
+      out.push(html + "</tbody></table>");
+      continue;
+    }
+    const bullet = /^\s*[-*]\s+/, number = /^\s*\d+[.)]\s+/;
+    if (bullet.test(line) || number.test(line)) {
+      const tag = bullet.test(line) ? "ul" : "ol", marker = tag === "ul" ? bullet : number;
+      const items = [];
+      while (i < lines.length && marker.test(lines[i])) {
+        items.push(`<li>${inline(lines[i].replace(marker, ""))}</li>`);
+        i++;
+      }
+      out.push(`<${tag}>${items.join("")}</${tag}>`);
+      continue;
+    }
+    const para = [];
+    while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|\s*\||\s*[-*]\s|\s*\d+[.)]\s)/.test(lines[i])) {
+      para.push(inline(lines[i]));
+      i++;
+    }
+    if (para.length) out.push(`<p>${para.join("<br>")}</p>`);
+    else { out.push(`<p>${inline(line)}</p>`); i++; }
+  }
+  return out.join("");
+}
+
+function scrollDown() {
+  const main = document.querySelector("main");
+  main.scrollTop = main.scrollHeight;
+}
+
+function showEmpty() {
+  log.replaceChildren();
+  const box = el("div", "empty");
+  box.append(el("h2", null, `Ask the ${agent ? agent.name : "agent"}`));
+  box.append(el("p", null, agent
+    ? `It asks HHM's context engine for you, and reads ${agent.sources}.`
+    : "Loading the agent..."));
+  const list = el("div", "suggestions");
+  for (const q of agent ? agent.suggestions : []) {
+    const b = el("button", null, q);
+    b.type = "button";
+    b.onclick = () => ask(q);
+    list.append(b);
+  }
+  box.append(list);
+  log.append(box);
+}
+
+function addStep(steps, id, query) {
+  const step = el("details", "step");
+  step.dataset.id = id;
+  const summary = el("summary");
+  const mark = el("span", "mark");
+  mark.append(el("span", "spin", "◌"));
+  summary.append(mark, el("span", "q", query || "(empty query)"));
+  step.append(summary);
+  steps.append(step);
+  return step;
+}
+
+function finishStep(steps, event) {
+  const step = [...steps.children].find(s => s.dataset.id === event.id);
+  if (!step) return;
+  const mark = step.querySelector(".mark");
+  let detail;
+  if (event.error) {
+    step.classList.add("bad"); mark.textContent = "✕"; detail = event.error;
+  } else if (event.state === "insufficient_evidence") {
+    step.classList.add("none"); mark.textContent = "–"; detail = "The engine found nothing this agent may read that answers this.";
+  } else {
+    step.classList.add("ok"); mark.textContent = "✓";
+    detail = (event.answer || "The engine returned statements without an answer.") + (event.search ? `\n(${event.search} search)` : "");
+  }
+  step.append(el("div", "detail", detail));
+}
+
+async function ask(text) {
+  text = text.trim();
+  if (!text || busy) return;
+  busy = true; send.disabled = true;
+  if (log.querySelector(".empty")) log.replaceChildren();
+
+  const you = el("div", "msg you");
+  you.append(el("div", "bubble", text));
+  const reply = el("div", "msg agent");
+  const bubble = el("div", "bubble");
+  const steps = el("div", "steps");
+  const answer = el("div", "answer");
+  const waiting = el("div", "thinking", "Working on it…");
+  answer.append(waiting);
+  bubble.append(steps, answer);
+  reply.append(bubble);
+  log.append(you, reply);
+  input.value = ""; resize(); scrollDown();
+
+  let written = "", finished = false;
+  const fail = message => bubble.append(el("div", "error", message));
+  try {
+    const res = await fetch("/api/chat", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({conversation, message: text}),
+    });
+    if (!res.ok || !res.body) throw new Error(`The portal answered ${res.status}.`);
+    const reader = res.body.getReader(), decoder = new TextDecoder();
+    let buffer = "";
+    for (;;) {
+      const {value, done} = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, {stream: true});
+      let end;
+      while ((end = buffer.indexOf("\n")) >= 0) {
+        const line = buffer.slice(0, end); buffer = buffer.slice(end + 1);
+        if (!line.trim()) continue;
+        const event = JSON.parse(line);
+        if (event.type === "query") { addStep(steps, event.id, event.query); waiting.textContent = "Asking the engine…"; }
+        else if (event.type === "result") { finishStep(steps, event); waiting.textContent = "Reading what came back…"; }
+        else if (event.type === "text") { written += event.text; answer.innerHTML = markdown(written); }
+        else if (event.type === "error") fail(event.message);
+        else if (event.type === "done") finished = true;
+        scrollDown();
+      }
+    }
+    if (!finished) fail("The connection ended before the answer finished. Check the portal's terminal, and try again.");
+  } catch (error) {
+    fail(`Couldn't reach the portal: ${error.message}`);
+  } finally {
+    if (!written) waiting.remove();
+    busy = false; send.disabled = false; input.focus(); scrollDown();
+  }
+}
+
+function resize() {
+  input.style.height = "auto";
+  input.style.height = Math.min(input.scrollHeight, 160) + "px";
+}
+
+document.getElementById("form").onsubmit = e => { e.preventDefault(); ask(input.value); };
+input.addEventListener("keydown", e => {
+  if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(input.value); }
+});
+input.addEventListener("input", resize);
+document.getElementById("new").onclick = () => {
+  if (busy) return;
+  conversation = newId();
+  showEmpty();
+  input.focus();
+};
+
+fetch("/api/agent").then(r => r.json()).then(a => {
+  agent = a;
+  document.title = `${a.name} · HHM Consulting`;
+  document.getElementById("title").innerHTML = `${escapeHtml(a.name)} <span>· HHM Consulting</span>`;
+  document.getElementById("meta").textContent = `Works for ${a.works_for} · Today is ${a.today}`;
+  document.getElementById("hint").textContent = `Enter sends, Shift+Enter adds a line. Asks ${a.engine}.`;
+  showEmpty();
+}).catch(() => { document.getElementById("meta").textContent = "Couldn't load the agent's details."; });
+showEmpty();
+input.focus();
+</script>
+</body>
+</html>
