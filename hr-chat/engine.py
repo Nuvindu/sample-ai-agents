@@ -1,8 +1,8 @@
 """The HR chat's line to HHM Consulting's context engine: its MCP endpoint, and the get_context tool.
 
-The endpoint and the credential come from the environment, as for the question scripts in ../agents/:
-CONTEXT_ENGINE_MCP_URL names the endpoint, and CONTEXT_ENGINE_API_KEY, for an engine behind the API
-Platform gateway, or HHM_HR_TOKEN, the HR agent's own token, signs in.
+The endpoint and the credential come from the environment: CONTEXT_ENGINE_MCP_URL names the endpoint, the
+admin app's when unset, and CONTEXT_ENGINE_API_KEY, for an engine behind the API Platform gateway, or
+HHM_HR_TOKEN, the HR agent's own token, signs in.
 """
 
 import json
@@ -15,7 +15,7 @@ from mcp.client.session import ClientSession
 from mcp.client.streamable_http import streamable_http_client
 from mcp.shared.exceptions import MCPError
 
-DEFAULT_URL = "http://127.0.0.1:8001/v1/mcp"
+DEFAULT_URL = "https://admin.apps.52-2-192-76.nip.io/v1/mcp"
 TOKEN_VAR = "HHM_HR_TOKEN"
 TOOL = "get_context"
 # Long enough for an agentic search, which takes 40-90 s.
@@ -47,7 +47,8 @@ def endpoint():
         return Engine(url, {"X-API-Key": key}, "CONTEXT_ENGINE_API_KEY")
     if token:
         return Engine(url, {"Authorization": "Bearer " + token}, TOKEN_VAR)
-    sys.exit(f"Set {TOKEN_VAR}, or CONTEXT_ENGINE_API_KEY for an engine behind the API Platform gateway.")
+    sys.exit(f"Set CONTEXT_ENGINE_API_KEY in hr-chat/.env: make one on the API tab of the admin app, "
+             f"{url.removesuffix('/v1/mcp')}/. For a local engine, set {TOKEN_VAR} instead.")
 
 
 def leaf(error):

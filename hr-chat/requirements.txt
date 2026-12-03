@@ -1,5 +1,4 @@
 # The versions the HR chat is tested with. Needs Python 3.11 or later.
 mcp==2.3.0
-openai==3.63.0
 starlette==1.10.0
 uvicorn==0.55.0

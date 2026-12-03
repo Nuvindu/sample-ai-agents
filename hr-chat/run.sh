@@ -1,7 +1,7 @@
 #!/bin/sh
 # Start the HR chat: install its packages into hr-chat/.venv when they're missing or requirements.txt has
 # changed, read the settings in hr-chat/.env, and serve the portal. Options pass through to app.py, such as
-# hr-chat/run.sh --model gpt-5 --port 8091.
+# hr-chat/run.sh --search agentic --port 8091.
 set -e
 here=$(cd "$(dirname "$0")" && pwd)
 

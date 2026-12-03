@@ -75,7 +75,7 @@
     <h1 id="title">Agent <span>· HHM Consulting</span></h1>
     <p id="meta"></p>
   </div>
-  <button id="new" type="button">New chat</button>
+  <button id="clear" type="button">Clear</button>
 </header>
 <main><div id="log"></div></main>
 <footer>
@@ -90,12 +90,7 @@ const log = document.getElementById("log");
 const input = document.getElementById("input");
 const send = document.getElementById("send");
 let agent = null;
-let conversation = newId();
 let busy = false;
-
-function newId() {
-  return crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(16).slice(2);
-}
 
 function el(tag, cls, text) {
   const node = document.createElement(tag);
@@ -168,7 +163,7 @@ function showEmpty() {
   const box = el("div", "empty");
   box.append(el("h2", null, `Ask the ${agent ? agent.name : "agent"}`));
   box.append(el("p", null, agent
-    ? `It asks HHM's context engine for you, and reads ${agent.sources}.`
+    ? `Each question goes to HHM's context engine, which reads ${agent.sources}. Name dates in full, such as "November 2026", since the engine doesn't know today's date.`
     : "Loading the agent..."));
   const list = el("div", "suggestions");
   for (const q of agent ? agent.suggestions : []) {
@@ -192,47 +187,31 @@ async function ask(text) {
   const reply = el("div", "msg agent");
   const bubble = el("div", "bubble");
   const answer = el("div", "answer");
-  const waiting = el("div", "thinking", "Working on it…");
+  const waiting = el("div", "thinking", "Asking the engine…");
   answer.append(waiting);
   bubble.append(answer);
   reply.append(bubble);
   log.append(you, reply);
   input.value = ""; resize(); scrollDown();
 
-  let written = "", finished = false;
   const fail = message => bubble.append(el("div", "error", message));
   try {
-    const res = await fetch("/api/chat", {
+    const res = await fetch("/api/ask", {
       method: "POST",
       headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({conversation, message: text}),
+      body: JSON.stringify({question: text}),
     });
-    if (!res.ok || !res.body) throw new Error(`The portal answered ${res.status}.`);
-    const reader = res.body.getReader(), decoder = new TextDecoder();
-    let buffer = "";
-    for (;;) {
-      const {value, done} = await reader.read();
-      if (done) break;
-      buffer += decoder.decode(value, {stream: true});
-      let end;
-      while ((end = buffer.indexOf("\n")) >= 0) {
-        const line = buffer.slice(0, end); buffer = buffer.slice(end + 1);
-        if (!line.trim()) continue;
-        const event = JSON.parse(line);
-        // The page shows only the answer: a query or its result just updates the status line.
-        if (event.type === "query") waiting.textContent = "Asking the engine…";
-        else if (event.type === "result") waiting.textContent = "Reading what came back…";
-        else if (event.type === "text") { written += event.text; answer.innerHTML = markdown(written); }
-        else if (event.type === "error") fail(event.message);
-        else if (event.type === "done") finished = true;
-        scrollDown();
-      }
-    }
-    if (!finished) fail("The connection ended before the answer finished. Check the portal's terminal, and try again.");
+    if (!res.ok) throw new Error(`The page's server answered ${res.status}.`);
+    const result = await res.json();
+    waiting.remove();
+    if (result.error) fail(result.error);
+    else if (result.state === "insufficient_evidence") answer.append(el("p", null, "The engine found nothing that answers this."));
+    else if (!result.answer) answer.append(el("p", null, "The engine found records for this, but wrote no answer. Try asking it another way."));
+    else answer.innerHTML = markdown(result.answer);
   } catch (error) {
-    fail(`Couldn't reach the portal: ${error.message}`);
+    waiting.remove();
+    fail(`Couldn't reach the page's server: ${error.message}`);
   } finally {
-    if (!written) waiting.remove();
     busy = false; send.disabled = false; input.focus(); scrollDown();
   }
 }
@@ -247,9 +226,8 @@ input.addEventListener("keydown", e => {
   if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(input.value); }
 });
 input.addEventListener("input", resize);
-document.getElementById("new").onclick = () => {
+document.getElementById("clear").onclick = () => {
   if (busy) return;
-  conversation = newId();
   showEmpty();
   input.focus();
 };
@@ -258,7 +236,7 @@ fetch("/api/agent").then(r => r.json()).then(a => {
   agent = a;
   document.title = `${a.name} · HHM Consulting`;
   document.getElementById("title").innerHTML = `${escapeHtml(a.name)} <span>· HHM Consulting</span>`;
-  document.getElementById("meta").textContent = `Works for ${a.works_for} · Today is ${a.today}`;
+  document.getElementById("meta").textContent = `Works for ${a.works_for}`;
   document.getElementById("hint").textContent = `Enter sends, Shift+Enter adds a line. Asks ${a.engine}.`;
   showEmpty();
 }).catch(() => { document.getElementById("meta").textContent = "Couldn't load the agent's details."; });
