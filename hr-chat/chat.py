@@ -1,7 +1,7 @@
-"""How the HR agent answers a message: Claude, with the context engine's get_context as its one tool.
+"""How the HR agent answers a message: an OpenAI model, with the context engine's get_context as its one tool.
 
-Claude reads the conversation, asks the engine as often as the message needs, and answers. Each step is
-yielded as it happens, so the page can show the queries going out and the answer as it's written:
+The model reads the conversation, asks the engine as often as the message needs, and answers. Each step is
+yielded as it happens, so the page can show a status while the agent works and the answer as it's written:
 
     {"type": "query", "id": ..., "query": ...}       a query sent to the engine
     {"type": "result", "id": ..., "state": ..., "answer": ..., "search": ...}  or with "error" instead
@@ -14,164 +14,152 @@ import asyncio
 import json
 import sys
 
-import anthropic
+import openai
 
 import agent
 from engine import TOOL, EngineError, ask
 
-MODEL = "claude-opus-5-5"
-# How hard Claude thinks before each step: low, medium, high, xhigh or max.
-EFFORT = "medium"
-# Long enough for a reply that asks the engine several times and then writes its answer.
-MAX_TOKENS = 64000
-# Server-side fallback re-runs a declined request on the model Anthropic picks for its refusal category.
-FALLBACK_BETA = "server-side-fallback-2026-07-01"
+# The model that reads each message and answers; --model names another.
+MODEL = "gpt-5-mini"
+# The events that carry the answer's text: the answer itself, or the model's refusal to give one.
+TEXT_EVENTS = ("response.output_text.delta", "response.refusal.delta")
+# The events that end a response, whether it finished or not.
+END_EVENTS = ("response.completed", "response.incomplete", "response.failed")
 
 TOOLS = [{
+    "type": "function",
     "name": TOOL,
     "description": (
         "Ask HHM Consulting's context engine one question. It returns an answer with the statements and "
         "evidence behind it, or the state insufficient_evidence when nothing you may read answers it. The "
         "engine doesn't know today's date or who is asking, so name dates and people in full."
     ),
-    "eager_input_streaming": True,
-    "input_schema": {
+    "parameters": {
         "type": "object",
         "properties": {"query": {"type": "string", "description": "The question, complete on its own."}},
         "required": ["query"],
         "additionalProperties": False,
     },
+    "strict": True,
 }]
 
 
 class Stopped(Exception):
-    """Claude stopped without an answer to give."""
+    """The model stopped without an answer to give."""
 
 
 def explain(error):
-    """What to tell the person chatting when the Claude API fails."""
+    """What to tell the person chatting when the OpenAI API fails."""
 
-    if isinstance(error, anthropic.AuthenticationError):
-        return "Claude didn't accept the credentials. Set ANTHROPIC_API_KEY, or run `ant auth login`, and restart the portal."
-    if isinstance(error, anthropic.RateLimitError):
-        return "Claude is rate limited just now. Try again in a minute."
-    if isinstance(error, anthropic.APIStatusError):
-        return f"Claude returned an error ({error.status_code}): {error.message}"
-    if isinstance(error, anthropic.APIConnectionError):
-        return "Can't reach the Claude API. Check the network, and try again."
-    return f"Claude couldn't answer: {error}"
+    if isinstance(error, openai.AuthenticationError):
+        return "OpenAI didn't accept the API key. Check OPENAI_API_KEY, and restart the portal."
+    if isinstance(error, openai.RateLimitError):
+        return f"OpenAI is limiting requests just now: {error.message}"
+    if isinstance(error, openai.APIStatusError):
+        return f"OpenAI returned an error ({error.status_code}): {error.message}"
+    if isinstance(error, openai.APIConnectionError):
+        return "Can't reach the OpenAI API. Check the network, and try again."
+    return f"The model couldn't answer: {error}"
 
 
 def query_of(call):
-    """The call's query, or None when its input isn't the shape the tool takes."""
+    """The call's query, or None when its arguments aren't the shape the tool takes."""
 
-    query = call.input.get("query") if isinstance(call.input, dict) else None
+    try:
+        arguments = json.loads(call.arguments)
+    except ValueError:
+        return None
+    query = arguments.get("query") if isinstance(arguments, dict) else None
     return query.strip() if isinstance(query, str) and query.strip() else None
 
 
 class Chat:
     """The portal's conversations, and the loop that answers each message."""
 
-    def __init__(self, engine, today, search):
+    def __init__(self, engine, today, search, model):
         try:
-            self.claude = anthropic.AsyncAnthropic()
-        except anthropic.AnthropicError as error:
-            sys.exit(f"Claude needs credentials: set ANTHROPIC_API_KEY, or run `ant auth login`. ({error})")
-        self.system = agent.instructions(today, TOOL)
+            self.client = openai.AsyncOpenAI()
+        except openai.OpenAIError as error:
+            sys.exit(f"The chat needs an OpenAI API key: set OPENAI_API_KEY. ({error})")
+        self.instructions = agent.instructions(today, TOOL)
         self.engine = engine
         self.search = search
-        # Each conversation's messages, as the Claude API takes them; kept in memory only.
-        self.conversations: dict[str, list] = {}
+        self.model = model
+        # Each conversation's last finished response. OpenAI keeps the conversation, and each message
+        # continues from that response, so a message that fails leaves the conversation where it was.
+        self.last: dict[str, str] = {}
         self.locks: dict[str, asyncio.Lock] = {}
 
     async def reply(self, conversation, message):
         """Answer one message, yielding each step for the page as it happens."""
 
-        history = self.conversations.setdefault(conversation, [])
         async with self.locks.setdefault(conversation, asyncio.Lock()):
-            start = len(history)
-            history.append({"role": "user", "content": message})
             try:
-                async for step in self.turn(history):
+                async for step in self.turn(conversation, message):
                     yield step
-            except (anthropic.AnthropicError, Stopped) as error:
-                # Drop the unfinished turn, so the next message continues from a whole conversation.
-                del history[start:]
+            except (openai.OpenAIError, Stopped) as error:
                 yield {"type": "error", "message": str(error) if isinstance(error, Stopped) else explain(error)}
-            except BaseException:
-                del history[start:]
-                raise
             yield {"type": "done"}
 
-    async def turn(self, history):
-        """Run Claude until it answers, asking the engine each time it calls get_context."""
+    async def turn(self, conversation, message):
+        """Run the model until it answers, asking the engine each time it calls get_context."""
 
-        retries = 0
+        previous = self.last.get(conversation)
+        items = [{"role": "user", "content": message}]
         while True:
-            try:
-                async with self.claude.beta.messages.stream(
-                    model=MODEL,
-                    max_tokens=MAX_TOKENS,
-                    system=self.system,
-                    tools=TOOLS,
-                    messages=history,
-                    thinking={"type": "adaptive"},
-                    output_config={"effort": EFFORT},
-                    cache_control={"type": "ephemeral"},
-                    betas=[FALLBACK_BETA],
-                    fallbacks="default",
-                ) as stream:
-                    async for event in stream:
-                        if event.type == "text":
-                            yield {"type": "text", "text": event.text}
-                    response = await stream.get_final_message()
-            except ValueError:
-                # A tool input the SDK couldn't parse at all. It raised before the tool call was whole,
-                # so there's no call to answer: ask again, twice at most.
-                retries += 1
-                if retries > 2:
-                    raise Stopped("Claude's request to the engine came out garbled. Try asking again.")
-                continue
-            retries = 0
-            if response.stop_reason == "refusal":
-                raise Stopped("Claude declined to answer this.")
-            calls = [block for block in response.content if block.type == "tool_use"]
-            if calls and response.stop_reason == "max_tokens":
-                raise Stopped("Claude ran out of room before it finished asking the engine. Try a narrower question.")
-            history.append({"role": "assistant", "content": response.content})
+            response = None
+            async with self.client.responses.stream(
+                model=self.model,
+                instructions=self.instructions,
+                input=items,
+                tools=TOOLS,
+                **({"previous_response_id": previous} if previous else {}),
+            ) as stream:
+                async for event in stream:
+                    if event.type in TEXT_EVENTS:
+                        yield {"type": "text", "text": event.delta}
+                    elif event.type in END_EVENTS:
+                        response = event.response
+            if response is None:
+                raise Stopped("The model's reply ended early. Try asking again.")
+            if response.status != "completed":
+                reason = (response.incomplete_details and response.incomplete_details.reason) or \
+                         (response.error and response.error.message) or response.status
+                raise Stopped(f"The model stopped before it finished ({reason}). Try a narrower question.")
+            previous = response.id
+            calls = [item for item in response.output if item.type == "function_call"]
             if not calls:
+                self.last[conversation] = previous
                 return
             for call in calls:
-                yield {"type": "query", "id": call.id, "query": query_of(call) or ""}
+                yield {"type": "query", "id": call.call_id, "query": query_of(call) or ""}
             tasks = [asyncio.create_task(self.call(call)) for call in calls]
-            results = []
+            items = []
             try:
                 for task in asyncio.as_completed(tasks):
-                    result, step = await task
-                    results.append(result)
+                    output, step = await task
+                    items.append(output)
                     yield step
             finally:
                 for task in tasks:
                     task.cancel()
-            # Every result in one message, so Claude keeps asking in parallel.
-            history.append({"role": "user", "content": results})
 
     async def call(self, call):
-        """Ask the engine one call's query: the tool_result for Claude, and the step for the page."""
+        """Ask the engine one call's query: the output for the model, and the step for the page."""
 
         query = query_of(call)
         if query is None:
-            content = json.dumps({"INVALID_JSON": json.dumps(call.input)})
-            return ({"type": "tool_result", "tool_use_id": call.id, "is_error": True, "content": content},
-                    {"type": "result", "id": call.id, "error": "Claude's query came out garbled, so it wasn't sent."})
+            return ({"type": "function_call_output", "call_id": call.call_id,
+                     "output": json.dumps({"error": "The arguments weren't JSON with a query; send the call again."})},
+                    {"type": "result", "id": call.call_id, "error": "The model's query came out garbled, so it wasn't sent."})
         arguments = {"query": query}
         if self.search:
             arguments["search"] = self.search
         try:
             body = await ask(self.engine, arguments)
         except EngineError as error:
-            return ({"type": "tool_result", "tool_use_id": call.id, "is_error": True, "content": str(error)},
-                    {"type": "result", "id": call.id, "error": str(error)})
-        return ({"type": "tool_result", "tool_use_id": call.id, "content": json.dumps(body)},
-                {"type": "result", "id": call.id, "state": body["state"], "answer": body.get("answer") or "",
+            return ({"type": "function_call_output", "call_id": call.call_id, "output": json.dumps({"error": str(error)})},
+                    {"type": "result", "id": call.call_id, "error": str(error)})
+        return ({"type": "function_call_output", "call_id": call.call_id, "output": json.dumps(body)},
+                {"type": "result", "id": call.call_id, "state": body["state"], "answer": body.get("answer") or "",
                  "search": body.get("search")})

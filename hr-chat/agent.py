@@ -1,7 +1,6 @@
 """Who the HR agent is: whom it works for, what it reads, how it answers, and what the portal suggests asking.
 
-Change these to change the agent. instructions() becomes Claude's system prompt. It stays the same for the
-life of the portal, so every request reuses the cached prompt.
+Change these to change the agent. instructions() is what the model is told before every message.
 """
 
 from datetime import date

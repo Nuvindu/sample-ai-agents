@@ -12,11 +12,11 @@ python3 -m venv .venv
 
 export CONTEXT_ENGINE_MCP_URL=https://demo.apps.52-2-192-76.nip.io/v1/mcp
 export CONTEXT_ENGINE_API_KEY=<the engine's API key>     # make one on the demo's API tab
-export ANTHROPIC_API_KEY=<a Claude API key>              # or run `ant auth login` once instead
+export OPENAI_API_KEY=<an OpenAI API key>
 .venv/bin/python hr-chat/app.py
 ```
 
-Then open http://127.0.0.1:8080/. To use another port, add `--port 8090`.
+Then open http://127.0.0.1:8080/. The model is `gpt-5-mini`; to use another, add `--model gpt-5`. To use another port, add `--port 8090`.
 
 ## Questions to ask
 

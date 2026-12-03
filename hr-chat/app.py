@@ -1,13 +1,14 @@
 """Chat with HHM Consulting's HR agent in a web portal.
 
-The HR agent works for Anita Shah, HR Manager. Claude reads each message, asks the context engine through
-its MCP endpoint as often as the message needs, and answers. It takes today as November 27, 2026, the
+The HR agent works for Anita Shah, HR Manager. An OpenAI model reads each message, asks the context engine
+through its MCP endpoint as often as the message needs, and answers. It takes today as November 27, 2026, the
 records' date, so "this month" is November 2026 and "next Tuesday" is December 1. See README.md.
 
     export CONTEXT_ENGINE_MCP_URL=<the engine's MCP endpoint>
     export CONTEXT_ENGINE_API_KEY=<the engine's API key>        # or HHM_HR_TOKEN, for a local engine
+    export OPENAI_API_KEY=<an OpenAI API key>
     python3 hr-chat/app.py                                       # then open http://127.0.0.1:8080/
-    python3 hr-chat/app.py --port 8090 --search agentic
+    python3 hr-chat/app.py --port 8090 --model gpt-5
 """
 
 import argparse
@@ -23,7 +24,7 @@ try:
     from starlette.routing import Route
 
     import agent
-    from chat import Chat
+    from chat import MODEL, Chat
     from engine import endpoint
 except ModuleNotFoundError as error:
     sys.exit(f"Install the requirements first: pip install -r hr-chat/requirements.txt ({error.name} is missing)")
@@ -33,7 +34,7 @@ PAGE = Path(__file__).with_name("index.html")
 NOTES = """\
 CONTEXT_ENGINE_MCP_URL names the engine's MCP endpoint; http://127.0.0.1:8001/v1/mcp when unset.
 CONTEXT_ENGINE_API_KEY signs in to an engine behind the API Platform gateway, and HHM_HR_TOKEN to one
-without it. Claude needs credentials too: ANTHROPIC_API_KEY, or a profile from `ant auth login`.
+without it. OPENAI_API_KEY lets the model answer.
 """
 
 
@@ -73,6 +74,7 @@ def main():
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--today", type=date.fromisoformat, default=agent.RECORDS_DATE, metavar="YYYY-MM-DD",
                         help=f"the day the agent takes as today; {agent.RECORDS_DATE}, the records' date, when left out")
+    parser.add_argument("--model", default=MODEL, help=f"the OpenAI model that answers; {MODEL} when left out")
     parser.add_argument("--search", choices=["deterministic", "agentic"],
                         help="the search every engine call runs; the engine's default when left out")
     parser.add_argument("--host", default="127.0.0.1", help="the address to serve the portal on")
@@ -80,9 +82,10 @@ def main():
     args = parser.parse_args()
 
     engine = endpoint()
-    chat = Chat(engine, args.today, args.search)
+    chat = Chat(engine, args.today, args.search, args.model)
     print(f"The {agent.NAME}'s portal: http://{args.host}:{args.port}/", flush=True)
-    print(f"It asks {engine.url}, and takes today as {agent.spelled(args.today)}. Ctrl+C stops it.", flush=True)
+    print(f"{args.model} answers, asking {engine.url}, and takes today as {agent.spelled(args.today)}. "
+          "Ctrl+C stops it.", flush=True)
     uvicorn.run(portal(chat, engine, args.today), host=args.host, port=args.port, log_level="warning")
 
 
