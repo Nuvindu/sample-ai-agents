@@ -10,14 +10,13 @@ These scripts ask HHM Consulting's context engine questions as one of the three 
 
 `mcp_agent.py` is the client the three share: it signs in, calls the tool, and prints the result. The agent scripts only name the agent, its token variable and its questions.
 
-`hr_chat.py` makes the HR agent a chat agent, with a web portal to ask in: see [Chat with the HR agent](#chat-with-the-hr-agent). It runs on `chat_agent.py` and `chat.html`, which a chat script for another agent can share.
+To chat with the HR agent in a web portal instead, see [../hr-chat/](../hr-chat/README.md).
 
 ## Requirements
 
 - Python 3.11 or later.
 - The MCP Python SDK: `pip install mcp==2.3.0`. Or run the scripts with the engine's own environment, `engine/.venv/bin/python` in the context engine repository, which has it already.
 - An engine with the HHM Consulting data loaded, as [../LOAD.md](../LOAD.md) sets up.
-- For the chat portal, the Anthropic Python SDK too, `pip install anthropic`, and Claude credentials: `ANTHROPIC_API_KEY`, or a profile from `ant auth login`.
 
 ## Connect to the engine
 
@@ -106,42 +105,11 @@ Answers depend on the dataset the engine has loaded. The answers in [../AGENTS.m
 
 The script exits with 0 when every question is answered, and with 1 when the engine refuses a question, such as one asking for a search it doesn't offer, or when the script can't connect or sign in.
 
-## Chat with the HR agent
-
-`hr_chat.py` makes the HR agent a chat agent. It serves a page where you ask as you would ask a colleague, follow up on the answers, and see what the agent asked the engine along the way.
-
-```bash
-pip install mcp==2.3.0 anthropic
-export CONTEXT_ENGINE_MCP_URL=https://demo.apps.52-2-192-76.nip.io/v1/mcp
-export CONTEXT_ENGINE_API_KEY=<the engine's API key>    # or HHM_HR_TOKEN, for a local engine
-export ANTHROPIC_API_KEY=<a Claude API key>             # or run `ant auth login` once
-python3 agents/hr_chat.py
-```
-
-Then open http://127.0.0.1:8080/. Each message is answered in three steps:
-
-1. Claude, as Claude Opus 5.5, reads the message and the conversation so far. It knows it works for Anita Shah, and takes today as Friday, November 27, 2026, the records' date.
-2. It asks the engine through `get_context`, as often as the message needs. It splits a question into focused queries, sends the ones that don't depend on each other together, and writes each with its dates and names in full, so "this month" reaches the engine as "November 2026".
-3. It reads the engine's answers and evidence, does the arithmetic, and answers, naming the sources.
-
-The page lists each query as it goes out: a tick when the engine answers, a dash when it finds nothing, and a cross when it can't be reached or refuses the credential. Click a query to see the engine's own answer.
-
-| Option | What it does |
-| --- | --- |
-| `--today YYYY-MM-DD` | The day the agent takes as today; `2026-11-27`, the records' date, when left out. |
-| `--search deterministic` or `--search agentic` | The search every engine call runs; the engine's default when left out. |
-| `--host`, `--port` | Where the portal listens; `127.0.0.1` and `8080` when left out. |
-
-- **The engine:** the portal connects as the question scripts do, with the same variables, and through the gateway with the same `console-user` caveat.
-- **Conversations:** kept in memory, so restarting the portal clears them. New chat starts another.
-- **Cost:** each message calls the Claude API a few times, once for each round of queries and once to answer. Requests opt into server-side fallback, so a request Claude declines is retried on another Claude model.
-- **Access:** the portal has no sign-in, and anyone who can reach it asks with the agent's credentials, so keep it on `127.0.0.1`.
-
 ## Sample questions
 
 Each agent can ask about anything in the sources it reads. The questions below show what those sources answer together, and what each source gives the answer. The first questions under each agent are its questions in [../AGENTS.md](../AGENTS.md), which the script asks when given none; AGENTS.md has their answers.
 
-The engine isn't told today's date, and the records are as of Friday, November 27, 2026, not today. So the questions name their dates, such as "Tuesday, December 1, 2026" or "November 2026", rather than "next Tuesday" or "this month". Where it matters they name the person too, such as "Daniel Okafor" rather than "I", since the engine knows the caller's group, not who they are. Ask your own questions the same way. The HR agent's chat portal does this for you: ask it about "this month", and it asks the engine about November 2026.
+The engine isn't told today's date, and the records are as of Friday, November 27, 2026, not today. So the questions name their dates, such as "Tuesday, December 1, 2026" or "November 2026", rather than "next Tuesday" or "this month". Where it matters they name the person too, such as "Daniel Okafor" rather than "I", since the engine knows the caller's group, not who they are. Ask your own questions the same way. The [HR chat](../hr-chat/README.md) does this for you: ask it about "this month", and it asks the engine about November 2026.
 
 The sources are the ones the agent reads with its own token. Through the API Platform gateway, every script reads every source with `console-user` among its audiences, so an answer there may draw on more.
 

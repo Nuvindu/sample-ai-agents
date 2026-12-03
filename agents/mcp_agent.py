@@ -2,8 +2,7 @@
 
 Each agent's script names the agent, the variable that holds its token, and its questions in AGENTS.md.
 This signs in, calls the engine's one tool, get_context, once a question, and prints the engine's
-answer, the statements the caller may read, and the evidence they stand on. The chat agent in
-chat_agent.py signs in the same way and asks through ask().
+answer, the statements the caller may read, and the evidence they stand on.
 """
 
 import argparse
@@ -101,81 +100,18 @@ def show(agent, question, body, details):
         print("\nThe search agent ran out of steps, so the deterministic search's statements stand in.")
 
 
-@dataclass(frozen=True)
-class Engine:
-    """Where the engine's MCP endpoint is, and how to sign in to it."""
-
-    url: str
-    headers: dict[str, str]
-    # The environment variable the credential came from, named when the engine refuses it.
-    credential: str
-
-
-class EngineError(Exception):
-    """The engine didn't answer: it couldn't be reached, refused the sign-in, or refused the call."""
-
-
-def endpoint(token_var):
-    """The engine to ask, from the environment; exits when no credential is set."""
-
-    url = os.environ.get("CONTEXT_ENGINE_MCP_URL", "").strip() or DEFAULT_URL
-    # The API key for an engine behind the gateway, or the agent's own token for one without it.
-    key, token = (os.environ.get(name, "").strip() for name in ("CONTEXT_ENGINE_API_KEY", token_var))
-    if key:
-        return Engine(url, {"X-API-Key": key}, "CONTEXT_ENGINE_API_KEY")
-    if token:
-        return Engine(url, {"Authorization": "Bearer " + token}, token_var)
-    sys.exit(f"Set {token_var}, or CONTEXT_ENGINE_API_KEY for an engine behind the API Platform gateway.")
-
-
-def client(engine, refused):
-    """An HTTP client that signs in to the engine, and adds the status of a refused sign-in to refused."""
+async def run(agent, args, url, headers, refused):
+    """Open one MCP session as the agent, then call get_context once a question."""
 
     async def note_refusal(response):
         # The MCP client reports a refused sign-in only as an error response, without its status.
         if response.status_code in REFUSALS:
             refused.append(response.status_code)
 
-    return httpx2.AsyncClient(headers=engine.headers, timeout=TIMEOUT, event_hooks={"response": [note_refusal]})
-
-
-def failure(engine, error, refused):
-    """What went wrong, from the first error the MCP client raised."""
-
-    if isinstance(error, httpx2.TransportError):
-        return f"Can't reach {engine.url}: {error!r}. Is the engine running?"
-    if refused:
-        reason = REFUSALS[refused[0]].format(credential=engine.credential)
-        return f"{engine.url} refused the request ({refused[0]}): {reason}."
-    return f"{engine.url} returned an error: {error}"
-
-
-async def ask(engine, arguments):
-    """Call get_context once, in a session of its own, and return its body; EngineError when it can't."""
-
-    refused, message = [], None
-    try:
-        async with client(engine, refused) as http:
-            async with streamable_http_client(engine.url, http_client=http) as (read, write):
-                async with ClientSession(read, write) as session:
-                    await session.initialize()
-                    result = await session.call_tool(TOOL, arguments, read_timeout_seconds=TIMEOUT)
-    except* (MCPError, httpx2.TransportError) as group:
-        message = failure(engine, leaf(group), refused)
-    if message:
-        raise EngineError(message)
-    if result.is_error:
-        # An engine refusal, such as not_offered: its code, message and trace id.
-        raise EngineError(result.content[0].text)
-    return result.structured_content or json.loads(result.content[0].text)
-
-
-async def run(agent, args, engine, refused):
-    """Open one MCP session as the agent, then call get_context once a question."""
-
     failed = False
-    async with client(engine, refused) as http:
-        async with streamable_http_client(engine.url, http_client=http) as (read, write):
+    async with httpx2.AsyncClient(headers=headers, timeout=TIMEOUT,
+                                  event_hooks={"response": [note_refusal]}) as http:
+        async with streamable_http_client(url, http_client=http) as (read, write):
             async with ClientSession(read, write) as session:
                 await session.initialize()
                 if args.list_tools:
@@ -216,10 +152,23 @@ def main(agent):
     parser.add_argument("--list-tools", action="store_true", help="show the endpoint's tools and stop")
     args = parser.parse_args()
 
-    engine = endpoint(agent.token_var)
+    url = os.environ.get("CONTEXT_ENGINE_MCP_URL", "").strip() or DEFAULT_URL
+    # The API key for an engine behind the gateway, or the agent's own token for one without it.
+    key, token = (os.environ.get(name, "").strip() for name in ("CONTEXT_ENGINE_API_KEY", agent.token_var))
+    if key:
+        headers, credential = {"X-API-Key": key}, "CONTEXT_ENGINE_API_KEY"
+    elif token:
+        headers, credential = {"Authorization": "Bearer " + token}, agent.token_var
+    else:
+        sys.exit(f"Set {agent.token_var}, or CONTEXT_ENGINE_API_KEY for an engine behind the API Platform gateway.")
     refused = []
     try:
-        failed = asyncio.run(run(agent, args, engine, refused))
-    except* (MCPError, httpx2.TransportError) as group:
-        sys.exit(failure(engine, leaf(group), refused))
+        failed = asyncio.run(run(agent, args, url, headers, refused))
+    except* MCPError as group:
+        if refused:
+            reason = REFUSALS[refused[0]].format(credential=credential)
+            sys.exit(f"{url} refused the request ({refused[0]}): {reason}.")
+        sys.exit(f"{url} returned an error: {leaf(group)}")
+    except* httpx2.TransportError as group:
+        sys.exit(f"Can't reach {url}: {leaf(group)!r}. Is the engine running?")
     sys.exit(1 if failed else 0)
