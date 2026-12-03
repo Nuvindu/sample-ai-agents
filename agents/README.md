@@ -103,14 +103,45 @@ Answers depend on the dataset the engine has loaded. The answers in [../AGENTS.m
 
 The script exits with 0 when every question is answered, and with 1 when the engine refuses a question, such as one asking for a search it doesn't offer, or when the script can't connect or sign in.
 
-## Troubleshooting
+## Sample questions
 
-| Message | Cause | Fix |
+Each agent can ask about anything in the sources it reads. The questions below show what those sources answer together, and what each source gives the answer. The first questions under each agent are its questions in [../AGENTS.md](../AGENTS.md), which the script asks when given none; AGENTS.md has their answers. Questions are asked on Friday, November 27, 2026, so "next Tuesday" is December 1.
+
+The sources are the ones the agent reads with its own token. Through the API Platform gateway, every script reads every source with `console-user` among its audiences, so an answer there may draw on more.
+
+### Client Delivery agent
+
+Reads Salesforce, Google Drive and Google Calendar.
+
+| Question | Sources | What each source gives |
 | --- | --- | --- |
-| `Can't reach http://127.0.0.1:8001/v1/mcp: ConnectError(...). Is the engine running?` | `CONTEXT_ENGINE_MCP_URL` isn't set, so the script tries a local engine, and none is running. | Start the local engine, or set `CONTEXT_ENGINE_MCP_URL` to the engine you mean, with `CONTEXT_ENGINE_API_KEY` for one behind the gateway. |
-| `Can't reach <url>: ...` | The endpoint is down, or the URL is wrong. | Check the URL ends in `/v1/mcp`, and that the engine is up. |
-| `<url> returned an error: Server returned an error response` | The endpoint answered with an error status the script doesn't name, such as 502 when the gateway's proxy can't reach the engine behind it. | Check the status with `curl -s -o /dev/null -w '%{http_code}\n' -X POST <url>`. A 502 means the engine is down: wait for it, or ask its owner. |
-| `Set HHM_HR_TOKEN, or CONTEXT_ENGINE_API_KEY ...` | Neither the agent's token nor an API key is set. | Set one of them. |
-| `<url> refused the request (401): it doesn't accept ...` | The engine or gateway doesn't accept that token or key. | Check the value, and that it belongs to this engine. |
-| `<url> refused the request (403): ... may not read this engine` | The token or key is valid but can't read this engine. | Use a token or key that this engine allows. |
-| `Install the MCP Python SDK first: pip install mcp==2.3.0` | The Python running the script doesn't have the MCP SDK. | Install it, or run the script with the context engine repository's `engine/.venv/bin/python`. |
+| What client meetings do I have next Tuesday? | Google Calendar | Google Calendar: Daniel Okafor's appointments on Tuesday, December 1. |
+| What should I know before Tuesday's 09:30 steering call with Brightline Couriers? | Salesforce, Google Drive | Salesforce: the engagement's next step, the phase 1 report on December 4. Google Drive: the statement of work's 10% target, and the interim findings' 7% so far. |
+| What was agreed at the last meeting with Corbel Furniture? | Google Calendar, Google Drive | Google Calendar: the last meeting, the growth strategy workshop on November 26. Google Drive: its notes, a long list of new markets and a shortlist to draft next. |
+| Who is the contact at Mosswood Hotels, and how do I reach them? | Salesforce | Salesforce: the Contact on the Mosswood Hotels Account, Lena Brooks, Chief Operating Officer, with an email and phone. |
+| What does the Juniper Bakery proposal cover, and when is it presented? | Google Drive, Google Calendar, Salesforce | Google Drive: the proposal's market check, site shortlist, opening budget and 9,000.00 fee. Google Calendar: the presentation on Thursday, December 3, at 10:00. Salesforce: the opportunity, at Proposal/Price Quote. |
+
+### HR agent
+
+Reads SAP SuccessFactors, Salesforce and PostgreSQL.
+
+| Question | Sources | What each source gives |
+| --- | --- | --- |
+| Ahead of the monthly performance review, which consultant has had the strongest month? | SAP SuccessFactors, Salesforce, PostgreSQL | SAP SuccessFactors: the consultants and their employee ids. PostgreSQL: each consultant's clients, and the payments received in November. Salesforce: the engagements won in November. |
+| Daniel Okafor has asked for two weeks' leave from January 18. Which clients would need cover? | SAP SuccessFactors, PostgreSQL, Salesforce | SAP SuccessFactors: Daniel's employee record. PostgreSQL: Daniel's current clients, and each consultant's load. Salesforce: Daniel's open opportunities that close during the leave. |
+| Is the workload spread fairly across the consultants, or is anyone overloaded? | SAP SuccessFactors, PostgreSQL, Salesforce | SAP SuccessFactors: the consultants. PostgreSQL: each one's current clients. Salesforce: each one's open opportunities and their value. |
+| Which clients does Sara Lindgren look after? | PostgreSQL, Salesforce | PostgreSQL: Sara's client ids in `consultants`. Salesforce: the Accounts they name, Juniper Bakery and Corbel Furniture. |
+| Who joined HHM most recently, and which clients do they look after? | SAP SuccessFactors, PostgreSQL, Salesforce | SAP SuccessFactors: each employee's start date, the latest being Mateo Silva's, November 8, 2021. PostgreSQL: Mateo's client ids. Salesforce: the Account they name, Pellow Outdoor Gear. |
+
+### Practice Management agent
+
+Reads all five: Salesforce, PostgreSQL, Google Drive, Google Calendar and SAP SuccessFactors.
+
+| Question | Sources | What each source gives |
+| --- | --- | --- |
+| I need a consultant on a client call next Tuesday at 11:15. Who's free? | Google Calendar, PostgreSQL, SAP SuccessFactors | Google Calendar: each consultant's Tuesday appointments. PostgreSQL: which staff are consultants. SAP SuccessFactors: the staff, linked to the calendar by email. |
+| How much have clients paid us so far this month? | PostgreSQL, Salesforce | PostgreSQL: November's payments, with their amounts, dates and methods. Salesforce: the clients who made them. |
+| What client milestones do we have in the next 10 days? | Salesforce, Google Drive, PostgreSQL | Salesforce: the engagements' next steps. Google Drive: the documents that set the dates, the statements of work and the Juniper Bakery proposal. PostgreSQL: the consultant on each client. |
+| A new prospect wants an operations intro call next Tuesday afternoon. Who can take it, and when? | PostgreSQL, Google Calendar | PostgreSQL: the operations consultant, Daniel Okafor. Google Calendar: Daniel's Tuesday afternoon. |
+| Who looks after Juniper Bakery? | PostgreSQL, Salesforce | PostgreSQL: the consultant whose client ids include Juniper Bakery, Sara Lindgren. Salesforce: Juniper Bakery's Account. |
+| What's planned with Pellow Outdoor Gear, and what are they signing? | Google Calendar, Google Drive, Salesforce | Google Calendar: the contract signing on November 30 and the call on December 1. Google Drive: the statement of work, a 12,000.00 team structure review paid in two parts after signing. Salesforce: the opportunity, at Negotiation/Review. |
