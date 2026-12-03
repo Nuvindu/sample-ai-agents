@@ -2,6 +2,8 @@
 
 Ask HHM Consulting's context engine questions in your browser, as the HR agent. Each question goes straight to the engine's MCP endpoint, and the page shows the engine's answer.
 
+![The HR chat's start page, with the questions it suggests](images/start-page.png)
+
 ## Run it
 
 Needs Python 3.11 or later. From the `hhm-consulting` folder, put the engine's API key in `hr-chat/.env` once. Make the key on the API tab of the admin app, https://admin.apps.52-2-192-76.nip.io/.
@@ -30,5 +32,9 @@ The engine doesn't know today's date, so name dates in full: "November 2026" rat
 | Which clients does Sara Lindgren look after? | PostgreSQL, Salesforce | Juniper Bakery and Corbel Furniture. |
 | Who joined HHM most recently, and which clients do they look after? | SAP SuccessFactors, PostgreSQL, Salesforce | Mateo Silva, who joined on November 8, 2021, and looks after Pellow Outdoor Gear. |
 | How much did Daniel Okafor's clients pay us in November 2026? | PostgreSQL, Salesforce | 16,500.00: Mosswood Hotels 9,000.00 (November 12) and Tallow Print Co. 7,500.00 (November 24). |
+
+Click a suggested question, or type your own, and the engine's answer appears under it:
+
+![The engine's answer to the strongest-month question](images/answer.png)
 
 For a question that links records across sources, `hr-chat/run.sh --search agentic` has the engine follow the links, in 40–90 s a question.
