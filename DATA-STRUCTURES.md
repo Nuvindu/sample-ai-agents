@@ -8,7 +8,7 @@
 | Google Calendar | Appointments |
 | SAP SuccessFactors | Employee details |
 
-Questions are asked on Friday, November 27, 2026. The appointments are on Tuesday, December 1, 2026. Salesforce Ids are shortened for reading.
+The records are as of Friday, November 27, 2026. The appointments are on Tuesday, December 1, 2026. Salesforce Ids are shortened for reading.
 
 ## Salesforce
 

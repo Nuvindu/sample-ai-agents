@@ -6,7 +6,7 @@ Run every command from this folder (`hhm-consulting`). The load files are genera
 python3 tools/generate.py
 ```
 
-It rewrites every file below and checks the numbers the agents' answers rely on, such as each consultant's payments this month. The data assumes questions are asked on Friday, November 27, 2026, so "next Tuesday" is December 1.
+It rewrites every file below and checks the numbers the agents' answers rely on, such as each consultant's payments in November 2026. The records are as of Friday, November 27, 2026, and the appointments are on Tuesday, December 1.
 
 | System | Files | What goes in |
 | --- | --- | --- |

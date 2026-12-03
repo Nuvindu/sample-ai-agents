@@ -1,6 +1,6 @@
 # HHM Consulting: dataset design
 
-**HHM Consulting** is a fictional management consulting firm. Three consultants help small and mid-sized businesses with strategy, operations, and people and organisation, mostly over online calls. Questions are asked on **Friday, November 27, 2026**, and the appointments are on **Tuesday, December 1, 2026**.
+**HHM Consulting** is a fictional management consulting firm. Three consultants help small and mid-sized businesses with strategy, operations, and people and organisation, mostly over online calls. The records are as of **Friday, November 27, 2026**, and the appointments are on **Tuesday, December 1, 2026**.
 
 | Integration | Data |
 | --- | --- |

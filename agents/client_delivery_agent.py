@@ -16,8 +16,8 @@ from mcp_agent import Agent, main
 
 # The Client Delivery agent's questions in AGENTS.md.
 QUESTIONS = (
-    "What client meetings do I have next Tuesday?",
-    "What should I know before Tuesday's 09:30 steering call with Brightline Couriers?",
+    "What client meetings does Daniel Okafor have on Tuesday, December 1, 2026?",
+    "What should I know before the 09:30 steering call with Brightline Couriers on Tuesday, December 1, 2026?",
 )
 
 if __name__ == "__main__":

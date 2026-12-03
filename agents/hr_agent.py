@@ -16,8 +16,8 @@ from mcp_agent import Agent, main
 
 # The HR agent's questions in AGENTS.md.
 QUESTIONS = (
-    "Ahead of the monthly performance review, which consultant has had the strongest month?",
-    "Daniel Okafor has asked for two weeks' leave from January 18. Which clients would need cover?",
+    "Ahead of the monthly performance review, which consultant had the strongest month in November 2026?",
+    "Daniel Okafor has asked for two weeks' leave from January 18, 2027. Which clients would need cover?",
     "Is the workload spread fairly across the consultants, or is anyone overloaded?",
 )
 

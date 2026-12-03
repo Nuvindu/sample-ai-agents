@@ -16,10 +16,10 @@ from mcp_agent import Agent, main
 
 # The Practice Management agent's questions in AGENTS.md.
 QUESTIONS = (
-    "I need a consultant on a client call next Tuesday at 11:15. Who's free?",
-    "How much have clients paid us so far this month?",
-    "What client milestones do we have in the next 10 days?",
-    "A new prospect wants an operations intro call next Tuesday afternoon. Who can take it, and when?",
+    "I need a consultant on a client call on Tuesday, December 1, 2026, at 11:15. Who's free?",
+    "How much did clients pay us in November 2026?",
+    "What client milestones do we have between November 28 and December 7, 2026?",
+    "A new prospect wants an operations intro call on the afternoon of Tuesday, December 1, 2026. Who can take it, and when?",
 )
 
 if __name__ == "__main__":
