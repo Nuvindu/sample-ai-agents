@@ -21,6 +21,8 @@ TOOL = "get_context"
 # Long enough for an agentic search, which takes 40-90 s.
 TIMEOUT = 180
 REFUSALS = {401: "it doesn't accept {credential}", 403: "{credential} may not read this engine"}
+# The most of an error reply's text to show when it doesn't name a reason.
+REASON_CHARS = 300
 
 
 @dataclass(frozen=True)
@@ -51,6 +53,21 @@ def endpoint():
              f"{url.removesuffix('/v1/mcp')}/. For a local engine, set {TOKEN_VAR} instead.")
 
 
+def reason(response):
+    """Why the server refused, from its reply: the detail or error message of a JSON body, or its text."""
+
+    try:
+        body = response.json()
+    except ValueError:
+        return response.text.strip()[:REASON_CHARS]
+    if isinstance(body, dict):
+        error = body.get("error")
+        for value in (body.get("detail"), error.get("message") if isinstance(error, dict) else error):
+            if isinstance(value, str) and value.strip():
+                return value.strip()
+    return json.dumps(body)[:REASON_CHARS]
+
+
 def leaf(error):
     """The first error inside the task groups the MCP client raises through."""
 
@@ -65,9 +82,11 @@ async def ask(engine, arguments):
     refused = []
 
     async def note_refusal(response):
-        # The MCP client reports a refused sign-in only as an error response, without its status.
-        if response.status_code in REFUSALS:
-            refused.append(response.status_code)
+        # The MCP client reports a refused request only as "Server returned an error response", without
+        # its status or reason, such as the daily limit's 429, so keep both.
+        if response.status_code >= 400:
+            await response.aread()
+            refused.append((response.status_code, reason(response)))
 
     message = None
     try:
@@ -82,8 +101,10 @@ async def ask(engine, arguments):
         if isinstance(error, httpx2.TransportError):
             message = f"Can't reach {engine.url}: {error!r}. Is the engine running?"
         elif refused:
-            reason = REFUSALS[refused[0]].format(credential=engine.credential)
-            message = f"{engine.url} refused the request ({refused[0]}): {reason}."
+            status, why = refused[0]
+            parts = [REFUSALS[status].format(credential=engine.credential)] if status in REFUSALS else []
+            parts += [why] if why else []
+            message = f"{engine.url} refused the request ({status})" + (": " + ". ".join(parts) if parts else ".")
         else:
             message = f"{engine.url} returned an error: {error}"
     if message:
