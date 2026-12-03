@@ -1,0 +1,202 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A01"
+      },
+      "Name": "Brightline Couriers",
+      "Industry": "Transportation",
+      "Type": "Customer - Direct",
+      "Website": "https://brightlinecouriers.example",
+      "NumberOfEmployees": 240
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A02"
+      },
+      "Name": "Mosswood Hotels",
+      "Industry": "Hospitality",
+      "Type": "Customer - Direct",
+      "Website": "https://mosswoodhotels.example",
+      "NumberOfEmployees": 410
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A03"
+      },
+      "Name": "Juniper Bakery",
+      "Industry": "Food & Beverage",
+      "Type": "Customer - Direct",
+      "Website": "https://juniperbakery.example",
+      "NumberOfEmployees": 18
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A04"
+      },
+      "Name": "Corbel Furniture",
+      "Industry": "Manufacturing",
+      "Type": "Customer - Direct",
+      "Website": "https://corbelfurniture.example",
+      "NumberOfEmployees": 160
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A05"
+      },
+      "Name": "Pellow Outdoor Gear",
+      "Industry": "Retail",
+      "Type": "Customer - Direct",
+      "Website": "https://pellowoutdoor.example",
+      "NumberOfEmployees": 95
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A06"
+      },
+      "Name": "Tallow Print Co.",
+      "Industry": "Media",
+      "Type": "Customer - Direct",
+      "Website": "https://tallowprint.example",
+      "NumberOfEmployees": 60
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A07"
+      },
+      "Name": "Harlow Garden Centres",
+      "Industry": "Retail",
+      "Type": "Customer - Direct",
+      "Website": "https://harlowgardens.example",
+      "NumberOfEmployees": 130
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A10"
+      },
+      "Name": "Saltmarsh Ferries",
+      "Industry": "Transportation",
+      "Type": "Customer - Direct",
+      "Website": "https://saltmarshferries.example",
+      "NumberOfEmployees": 210
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A16"
+      },
+      "Name": "Marigold Events",
+      "Industry": "Hospitality",
+      "Type": "Customer - Direct",
+      "Website": "https://marigoldevents.example",
+      "NumberOfEmployees": 28
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A17"
+      },
+      "Name": "Ardent Logistics",
+      "Industry": "Transportation",
+      "Type": "Prospect",
+      "Website": "https://ardentlogistics.example",
+      "NumberOfEmployees": 190
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A18"
+      },
+      "Name": "Cobalt Fitness Clubs",
+      "Industry": "Recreation",
+      "Type": "Prospect",
+      "Website": "https://cobaltfitness.example",
+      "NumberOfEmployees": 150
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A19"
+      },
+      "Name": "Willowbank Farms",
+      "Industry": "Agriculture",
+      "Type": "Prospect",
+      "Website": "https://willowbankfarms.example",
+      "NumberOfEmployees": 40
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A20"
+      },
+      "Name": "Northlight Signs",
+      "Industry": "Manufacturing",
+      "Type": "Prospect",
+      "Website": "https://northlightsigns.example",
+      "NumberOfEmployees": 45
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A21"
+      },
+      "Name": "Hearth & Home Furnishings",
+      "Industry": "Retail",
+      "Type": "Prospect",
+      "Website": "https://hearthandhome.example",
+      "NumberOfEmployees": 220
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A22"
+      },
+      "Name": "Tidewell Water Sports",
+      "Industry": "Recreation",
+      "Type": "Prospect",
+      "Website": "https://tidewell.example",
+      "NumberOfEmployees": 15
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A23"
+      },
+      "Name": "Peregrine Coffee Roasters",
+      "Industry": "Food & Beverage",
+      "Type": "Prospect",
+      "Website": "https://peregrinecoffee.example",
+      "NumberOfEmployees": 30
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A24"
+      },
+      "Name": "Rookwood Joinery",
+      "Industry": "Construction",
+      "Type": "Prospect",
+      "Website": "https://rookwoodjoinery.example",
+      "NumberOfEmployees": 26
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "Acc001A25"
+      },
+      "Name": "Clearwash Laundry Services",
+      "Industry": "Other",
+      "Type": "Prospect",
+      "Website": "https://clearwash.example",
+      "NumberOfEmployees": 85
+    }
+  ]
+}

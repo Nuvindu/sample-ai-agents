@@ -1,0 +1,54 @@
+# RML mapping for the HHM Consulting Google Calendar source (integrations/ballerina/google.calendar):
+# the events of the "HHM Appointments" calendar.
+#
+# The integration publishes each event as one JSON object (its projection: id, summary, description,
+# location, start and end in UTC, attendees, attachments and so on), so the meeting map reads the
+# record's root. The organizer and creator are the account that owns the calendar, so they are left out.
+#
+# Each event carries two kinds of link, and both reach the other HHM sources:
+#   attendees.email     -> http://context-engine.invalid/hhm/person/{email}
+#                          the address the Salesforce mapping gives a Contact and the SAP mapping an
+#                          employee, so a meeting lands on Arjun Mehta and on Daniel Okafor
+#   attachments.title   -> a Company named by the client's name, such as "Brightline Couriers". A named
+#                          Organization from two collections is one node (ADR 0017, revision of
+#                          2026-11-16), so it is the Salesforce Account of that name. The attachment's
+#                          URL is the client's Salesforce record.
+# So every meeting with one client shares one company node, every meeting with one person shares that
+# person, and the company and people carry their Salesforce, SAP and PostgreSQL facts.
+#
+# Graph produced:
+#   Meeting --with_client--> Company (Organization)
+#   Meeting --attended_by--> Person            (one link per attendee)
+#
+# Register it as the Google Calendar source's mapping for content type application/json.
+
+@prefix rr:   <http://www.w3.org/ns/r2rml#> .
+@prefix rml:  <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:   <http://semweb.mmlab.be/ns/ql#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ce:   <http://context-engine.invalid/> .
+
+# The meeting: named by its title, with its times, place and description, and linked to its client and
+# to each attendee.
+<#Meeting> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "calendar" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/meeting/{id}" ; rr:class ce:Meeting ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Meeting ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "summary" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:starts ; rr:objectMap [ rml:reference "start.dateTime" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:ends ; rr:objectMap [ rml:reference "end.dateTime" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:location ; rr:objectMap [ rml:reference "location" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:description ; rr:objectMap [ rml:reference "description" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:status ; rr:objectMap [ rml:reference "status" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:with_client ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/company/{attachments.title}" ; rr:termType rr:IRI ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:attended_by ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/person/{attendees.email}" ; rr:termType rr:IRI ] ] .
+
+# The client: a company, named by the attachment's title, with its Salesforce record as a property.
+<#Company> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "calendar" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.attachments[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/company/{title}" ; rr:class ce:Organization ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Company ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "title" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:crm_record ; rr:objectMap [ rml:reference "fileUrl" ] ] .

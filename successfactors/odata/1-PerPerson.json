@@ -1,0 +1,37 @@
+[
+  {
+    "__metadata": {
+      "uri": "PerPerson('1001')",
+      "type": "SFOData.PerPerson"
+    },
+    "personIdExternal": "1001"
+  },
+  {
+    "__metadata": {
+      "uri": "PerPerson('1002')",
+      "type": "SFOData.PerPerson"
+    },
+    "personIdExternal": "1002"
+  },
+  {
+    "__metadata": {
+      "uri": "PerPerson('1003')",
+      "type": "SFOData.PerPerson"
+    },
+    "personIdExternal": "1003"
+  },
+  {
+    "__metadata": {
+      "uri": "PerPerson('1004')",
+      "type": "SFOData.PerPerson"
+    },
+    "personIdExternal": "1004"
+  },
+  {
+    "__metadata": {
+      "uri": "PerPerson('1005')",
+      "type": "SFOData.PerPerson"
+    },
+    "personIdExternal": "1005"
+  }
+]

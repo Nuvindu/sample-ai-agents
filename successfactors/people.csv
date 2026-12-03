@@ -1,0 +1,6 @@
+personIdExternal,firstName,lastName,email,startDate,jobTitle (reference only)
+1001,Helena,Voss,helena.voss@hhmconsulting.example,2015-03-02,Managing Partner
+1002,Daniel,Okafor,daniel.okafor@hhmconsulting.example,2019-06-03,Operations Consultant
+1003,Sara,Lindgren,sara.lindgren@hhmconsulting.example,2020-01-13,Strategy Consultant
+1004,Mateo,Silva,mateo.silva@hhmconsulting.example,2021-11-08,People and Organisation Consultant
+1005,Anita,Shah,anita.shah@hhmconsulting.example,2018-10-01,HR Manager

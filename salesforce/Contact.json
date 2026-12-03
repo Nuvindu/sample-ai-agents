@@ -1,0 +1,172 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A01"
+      },
+      "AccountId": "@Acc001A01",
+      "FirstName": "Arjun",
+      "LastName": "Mehta",
+      "Title": "Operations Director",
+      "Email": "arjun.mehta@brightlinecouriers.example",
+      "Phone": "555-0101"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A02"
+      },
+      "AccountId": "@Acc001A02",
+      "FirstName": "Lena",
+      "LastName": "Brooks",
+      "Title": "Chief Operating Officer",
+      "Email": "lena.brooks@mosswoodhotels.example",
+      "Phone": "555-0102"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A03"
+      },
+      "AccountId": "@Acc001A03",
+      "FirstName": "Ivy",
+      "LastName": "Chen",
+      "Title": "Owner",
+      "Email": "ivy.chen@juniperbakery.example",
+      "Phone": "555-0103"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A04"
+      },
+      "AccountId": "@Acc001A04",
+      "FirstName": "Felix",
+      "LastName": "Brandt",
+      "Title": "Chief Executive",
+      "Email": "felix.brandt@corbelfurniture.example",
+      "Phone": "555-0104"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A05"
+      },
+      "AccountId": "@Acc001A05",
+      "FirstName": "Rosa",
+      "LastName": "Delgado",
+      "Title": "HR Director",
+      "Email": "rosa.delgado@pellowoutdoor.example",
+      "Phone": "555-0105"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A06"
+      },
+      "AccountId": "@Acc001A06",
+      "FirstName": "Marta",
+      "LastName": "Quist",
+      "Title": "Managing Director",
+      "Email": "marta.quist@tallowprint.example",
+      "Phone": "555-0106"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A10"
+      },
+      "AccountId": "@Acc001A10",
+      "FirstName": "Ingrid",
+      "LastName": "Holm",
+      "Title": "Operations Director",
+      "Email": "ingrid.holm@saltmarshferries.example",
+      "Phone": "555-0110"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A17"
+      },
+      "AccountId": "@Acc001A17",
+      "FirstName": "Grace",
+      "LastName": "Liu",
+      "Title": "Head of Operations",
+      "Email": "grace.liu@ardentlogistics.example",
+      "Phone": "555-0117"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A01_1"
+      },
+      "AccountId": "@Acc001A01",
+      "FirstName": "Nadia",
+      "LastName": "Okoye",
+      "Title": "Finance Manager",
+      "Email": "nadia.okoye@brightlinecouriers.example",
+      "Phone": "555-0126"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A02_2"
+      },
+      "AccountId": "@Acc001A02",
+      "FirstName": "Tom",
+      "LastName": "Reyes",
+      "Title": "HR Manager",
+      "Email": "tom.reyes@mosswoodhotels.example",
+      "Phone": "555-0127"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A04_3"
+      },
+      "AccountId": "@Acc001A04",
+      "FirstName": "Priya",
+      "LastName": "Kaur",
+      "Title": "Finance Director",
+      "Email": "priya.kaur@corbelfurniture.example",
+      "Phone": "555-0128"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A05_4"
+      },
+      "AccountId": "@Acc001A05",
+      "FirstName": "Ben",
+      "LastName": "Walsh",
+      "Title": "Chief Executive",
+      "Email": "ben.walsh@pellowoutdoor.example",
+      "Phone": "555-0129"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A06_5"
+      },
+      "AccountId": "@Acc001A06",
+      "FirstName": "Ollie",
+      "LastName": "Grant",
+      "Title": "Print Floor Manager",
+      "Email": "ollie.grant@tallowprint.example",
+      "Phone": "555-0130"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "Con001A17_10"
+      },
+      "AccountId": "@Acc001A17",
+      "FirstName": "Victor",
+      "LastName": "Lee",
+      "Title": "Chief Executive",
+      "Email": "victor.lee@ardentlogistics.example",
+      "Phone": "555-0135"
+    }
+  ]
+}

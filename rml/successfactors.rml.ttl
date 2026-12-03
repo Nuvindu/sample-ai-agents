@@ -1,0 +1,44 @@
+# RML mapping for the HHM Consulting SAP SuccessFactors source (integrations/ballerina/sap.successfactors):
+# the `people` collection, one row per person with their name, email and start date.
+#
+# The person is addressed by email, http://context-engine.invalid/hhm/person/{email}, the address every
+# HHM mapping gives a person, so the graph joins across sources:
+#   PostgreSQL consultants.email      the consultant: looks_after their clients, in_practice their practice area
+#   Google Calendar attendees.email   a meeting attended_by the person
+# Drive documents take the text path, and the people they name meet these nodes by name (ADR 0017,
+# revision of 2026-11-04).
+#
+# A row holds only names, an email and dates, and a mapping can't compute with them (the engine refuses
+# FnML), so the one link a row gives on its own is the employer: every person works_at HHM Consulting,
+# as a Salesforce Contact works_at its client. Staff who aren't consultants, such as HR, finance and IT,
+# join the graph through it rather than standing alone.
+#
+# Graph produced:
+#   Employee (Person) --works_at--> HHM Consulting (Organization)
+#
+# Register it as the SAP SuccessFactors source's mapping for content type application/json.
+
+@prefix rr:   <http://www.w3.org/ns/r2rml#> .
+@prefix rml:  <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:   <http://semweb.mmlab.be/ns/ql#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ce:   <http://context-engine.invalid/> .
+
+# The employee: named by their display name, and working at the firm.
+<#Employee> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "successfactors" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.people[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/person/{email}" ; rr:class ce:Person ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Employee ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "displayName" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:employee_id ; rr:objectMap [ rml:reference "personId" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:email ; rr:objectMap [ rml:reference "email" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:effective_date ; rr:objectMap [ rml:reference "effectiveDate" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:works_at ;
+    rr:objectMap [ rr:constant <http://context-engine.invalid/hhm/firm/hhm-consulting> ] ] .
+
+# The firm: one company, written with every row so that the link always has its end.
+<#Firm> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "successfactors" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.people[*]" ] ;
+  rr:subjectMap [ rr:constant <http://context-engine.invalid/hhm/firm/hhm-consulting> ; rr:class ce:Organization ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Company ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rr:constant "HHM Consulting" ] ] .

@@ -1,0 +1,151 @@
+Name,Industry,Type,Website,NumberOfEmployees
+Cartwheel Bookshops,Retail,Customer - Direct,https://cartwheelbookshops.example,102
+Bowline Textiles,Apparel,Customer - Direct,https://bowlinetextiles.example,30
+Burdock Garden Centres,Retail,Customer - Direct,https://burdockgardencentres.example,76
+Cloudberry Haulage,Transportation,Customer - Direct,https://cloudberryhaulage.example,61
+Sundial Leisure Centres,Recreation,Customer - Direct,https://sundialleisurecentres.example,64
+Linnet Packaging,Manufacturing,Customer - Direct,https://linnetpackaging.example,54
+Foxtail Metalworks,Manufacturing,Customer - Direct,https://foxtailmetalworks.example,37
+Trellis Fabrication,Manufacturing,Customer - Direct,https://trellisfabrication.example,64
+Waxwing Logistics,Transportation,Customer - Direct,https://waxwinglogistics.example,37
+Lodestar Hardware,Retail,Customer - Direct,https://lodestarhardware.example,49
+Lovage Events,Hospitality,Customer - Direct,https://lovageevents.example,70
+Yarrow Schools Trust,Education,Customer - Direct,https://yarrowschoolstrust.example,203
+Quartz Leisure Centres,Recreation,Customer - Direct,https://quartzleisurecentres.example,94
+Linchpin Foundation,Not For Profit,Customer - Direct,https://linchpinfoundation.example,608
+Gimlet Freight,Transportation,Customer - Direct,https://gimletfreight.example,211
+Rosebay Facilities,Other,Customer - Direct,https://rosebayfacilities.example,28
+Tourmaline Ceramics,Manufacturing,Customer - Direct,https://tourmalineceramics.example,147
+Jasper Hardware,Retail,Customer - Direct,https://jasperhardware.example,42
+Millrace Clothing Co.,Apparel,Customer - Direct,https://millraceclothingco.example,59
+Damson Foods,Food & Beverage,Customer - Direct,https://damsonfoods.example,37
+Quill Removals,Transportation,Customer - Direct,https://quillremovals.example,83
+Mainsail Inns,Hospitality,Customer - Direct,https://mainsailinns.example,125
+Fulmar Hostels,Hospitality,Customer - Direct,https://fulmarhostels.example,95
+Malachite Home Stores,Retail,Customer - Direct,https://malachitehomestores.example,80
+Marjoram Garden Centres,Retail,Customer - Direct,https://marjoramgardencentres.example,238
+Chiffchaff Hostels,Hospitality,Customer - Direct,https://chiffchaffhostels.example,76
+Moorhen Solar,Energy,Customer - Direct,https://moorhensolar.example,54
+Petrel Bakeries,Food & Beverage,Customer - Direct,https://petrelbakeries.example,83
+Lapwing Theatres,Entertainment,Customer - Direct,https://lapwingtheatres.example,85
+Cinnabar Builders,Construction,Customer - Direct,https://cinnabarbuilders.example,148
+Mallow Studios,Media,Customer - Direct,https://mallowstudios.example,27
+Saltbox Engineering,Engineering,Customer - Direct,https://saltboxengineering.example,89
+Inkwell Venues,Hospitality,Customer - Direct,https://inkwellvenues.example,30
+Corncrake Home Stores,Retail,Customer - Direct,https://corncrakehomestores.example,129
+Capstan Grocers,Retail,Customer - Direct,https://capstangrocers.example,125
+Dipper Metalworks,Manufacturing,Customer - Direct,https://dippermetalworks.example,175
+Beryl Dairy,Food & Beverage,Customer - Direct,https://beryldairy.example,77
+Ouzel Bookshops,Retail,Customer - Direct,https://ouzelbookshops.example,68
+Rudder Builders,Construction,Customer - Direct,https://rudderbuilders.example,140
+Goldenrod Coffee Roasters,Food & Beverage,Customer - Direct,https://goldenrodcoffeeroasters.example,81
+Pennyroyal Marine,Shipping,Customer - Direct,https://pennyroyalmarine.example,73
+Vetch Builders,Construction,Customer - Direct,https://vetchbuilders.example,119
+Medlar Bookshops,Retail,Customer - Direct,https://medlarbookshops.example,29
+Alder Publishing,Media,Customer - Direct,https://alderpublishing.example,86
+Lantern Home Stores,Retail,Customer - Direct,https://lanternhomestores.example,74
+Sweetbriar Solar,Energy,Customer - Direct,https://sweetbriarsolar.example,85
+Burnet Fitness Clubs,Recreation,Customer - Direct,https://burnetfitnessclubs.example,181
+Plumbline Learning Trust,Education,Customer - Direct,https://plumblinelearningtrust.example,49
+Redpoll Coaches,Transportation,Customer - Direct,https://redpollcoaches.example,51
+Treecreeper Feeds,Agriculture,Customer - Direct,https://treecreeperfeeds.example,137
+Celandine Couriers,Transportation,Customer - Direct,https://celandinecouriers.example,162
+Avocet Kitchens,Manufacturing,Customer - Direct,https://avocetkitchens.example,52
+Hyssop Coaches,Transportation,Customer - Direct,https://hyssopcoaches.example,49
+Turnstone Hotels,Hospitality,Customer - Direct,https://turnstonehotels.example,64
+Sorrel Events,Hospitality,Customer - Direct,https://sorrelevents.example,80
+Moonwort Housing Trust,Not For Profit,Customer - Direct,https://moonworthousingtrust.example,50
+Harebell Foundation,Not For Profit,Customer - Direct,https://harebellfoundation.example,133
+Godwit Water Co.,Utilities,Customer - Direct,https://godwitwaterco.example,51
+Weathervane Clothing Co.,Apparel,Customer - Direct,https://weathervaneclothingco.example,108
+Redstart Energy,Energy,Customer - Direct,https://redstartenergy.example,191
+Kingpost Leisure Centres,Recreation,Customer - Direct,https://kingpostleisurecentres.example,70
+Ropewalk Joinery,Construction,Customer - Direct,https://ropewalkjoinery.example,105
+Bobbin Engineering,Engineering,Customer - Direct,https://bobbinengineering.example,32
+Elderberry Sound,Entertainment,Customer - Direct,https://elderberrysound.example,110
+Cranesbill Paving,Construction,Customer - Direct,https://cranesbillpaving.example,39
+Speedwell Venues,Hospitality,Customer - Direct,https://speedwellvenues.example,114
+Sainfoin Kitchens,Manufacturing,Customer - Direct,https://sainfoinkitchens.example,173
+Basalt Farms,Agriculture,Customer - Direct,https://basaltfarms.example,125
+Fennick Metalworks,Manufacturing,Customer - Direct,https://fennickmetalworks.example,27
+Woodruff Fitness Clubs,Recreation,Customer - Direct,https://woodrufffitnessclubs.example,69
+Tinderbox Hotels,Hospitality,Customer - Direct,https://tinderboxhotels.example,93
+Dogrose Brewing Co.,Food & Beverage,Customer - Direct,https://dogrosebrewingco.example,50
+Hayloft Publishing,Media,Customer - Direct,https://hayloftpublishing.example,36
+Kittiwake Brewing Co.,Food & Beverage,Customer - Direct,https://kittiwakebrewingco.example,243
+Spindle Climbing Centres,Recreation,Customer - Direct,https://spindleclimbingcentres.example,119
+Dovecote Engineering,Engineering,Customer - Direct,https://dovecoteengineering.example,20
+Whetstone Furniture,Manufacturing,Customer - Direct,https://whetstonefurniture.example,258
+Whimbrel Couriers,Transportation,Customer - Direct,https://whimbrelcouriers.example,67
+Shearwater Joinery,Construction,Customer - Direct,https://shearwaterjoinery.example,86
+Pintail Coaches,Transportation,Customer - Direct,https://pintailcoaches.example,54
+Bellows Coffee Roasters,Food & Beverage,Customer - Direct,https://bellowscoffeeroasters.example,174
+Meadowsweet Dairy,Food & Beverage,Customer - Direct,https://meadowsweetdairy.example,18
+Brambling Feeds,Agriculture,Customer - Direct,https://bramblingfeeds.example,56
+Bilberry Engineering,Engineering,Customer - Direct,https://bilberryengineering.example,46
+Feldspar Clothing Co.,Apparel,Customer - Direct,https://feldsparclothingco.example,166
+Silverweed Academy,Education,Customer - Direct,https://silverweedacademy.example,36
+Agate Haulage,Transportation,Customer - Direct,https://agatehaulage.example,24
+Peridot Dairy,Food & Beverage,Customer - Direct,https://peridotdairy.example,21
+Garnet Inns,Hospitality,Customer - Direct,https://garnetinns.example,62
+Whitethroat Packaging,Manufacturing,Customer - Direct,https://whitethroatpackaging.example,20
+Eyebright Creamery,Food & Beverage,Customer - Direct,https://eyebrightcreamery.example,31
+Hornbeam Home Stores,Retail,Customer - Direct,https://hornbeamhomestores.example,119
+Bluebell Engineering,Engineering,Customer - Direct,https://bluebellengineering.example,52
+Yellowhammer Publishing,Media,Customer - Direct,https://yellowhammerpublishing.example,156
+Teasel Removals,Transportation,Customer - Direct,https://teaselremovals.example,89
+Sweetgale Sound,Entertainment,Customer - Direct,https://sweetgalesound.example,26
+Lattice Farms,Agriculture,Customer - Direct,https://latticefarms.example,87
+Keel Dairy,Food & Beverage,Customer - Direct,https://keeldairy.example,118
+Onyx Metalworks,Manufacturing,Customer - Direct,https://onyxmetalworks.example,132
+Fieldfare Bookshops,Retail,Customer - Direct,https://fieldfarebookshops.example,30
+Gannet Inns,Hospitality,Customer - Direct,https://gannetinns.example,64
+Tiller Couriers,Transportation,Customer - Direct,https://tillercouriers.example,42
+Siskin Energy,Energy,Customer - Direct,https://siskinenergy.example,25
+Bunting Farms,Agriculture,Customer - Direct,https://buntingfarms.example,102
+Feverfew Cinemas,Entertainment,Customer - Direct,https://feverfewcinemas.example,30
+Ashlar Schools Trust,Education,Customer - Direct,https://ashlarschoolstrust.example,30
+Wagtail Orchards,Agriculture,Customer - Direct,https://wagtailorchards.example,129
+Honesty Roofing,Construction,Customer - Direct,https://honestyroofing.example,150
+Bittern Sound,Entertainment,Customer - Direct,https://bitternsound.example,74
+Nuthatch Foundation,Not For Profit,Customer - Direct,https://nuthatchfoundation.example,43
+Quince Metalworks,Manufacturing,Customer - Direct,https://quincemetalworks.example,37
+Lanyard Inns,Hospitality,Customer - Direct,https://lanyardinns.example,36
+Plover Learning Trust,Education,Customer - Direct,https://ploverlearningtrust.example,145
+Valerian Kitchens,Manufacturing,Customer - Direct,https://valeriankitchens.example,109
+Bryony Outfitters,Retail,Customer - Direct,https://bryonyoutfitters.example,83
+Razorbill Climbing Centres,Recreation,Prospect,https://razorbillclimbingcentres.example,38
+Obsidian Print Works,Media,Prospect,https://obsidianprintworks.example,104
+Wintergreen Events,Hospitality,Prospect,https://wintergreenevents.example,33
+Curlew Publishing,Media,Prospect,https://curlewpublishing.example,110
+Wheelwright Paving,Construction,Prospect,https://wheelwrightpaving.example,46
+Starwort Plant Nurseries,Agriculture,Prospect,https://starwortplantnurseries.example,162
+Slate Clothing Co.,Apparel,Prospect,https://slateclothingco.example,90
+Chervil Bakeries,Food & Beverage,Prospect,https://chervilbakeries.example,34
+Comfrey Foods,Food & Beverage,Prospect,https://comfreyfoods.example,382
+Samphire Freight,Transportation,Prospect,https://samphirefreight.example,57
+Lamplight Kitchens,Manufacturing,Prospect,https://lamplightkitchens.example,89
+Tansy Schools Trust,Education,Prospect,https://tansyschoolstrust.example,131
+Mica Water Co.,Utilities,Prospect,https://micawaterco.example,350
+Clary Feeds,Agriculture,Prospect,https://claryfeeds.example,38
+Waterwheel Textiles,Apparel,Prospect,https://waterwheeltextiles.example,16
+Firecrest Builders,Construction,Prospect,https://firecrestbuilders.example,215
+Halyard Academy,Education,Prospect,https://halyardacademy.example,75
+Rowan Textiles,Apparel,Prospect,https://rowantextiles.example,95
+Cormorant Cleaning Co.,Other,Prospect,https://cormorantcleaningco.example,51
+Pewter Paving,Construction,Prospect,https://pewterpaving.example,53
+Emberly Shipping,Shipping,Prospect,https://emberlyshipping.example,28
+Hazelnut Marine,Shipping,Prospect,https://hazelnutmarine.example,31
+Cowslip Fitness Clubs,Recreation,Prospect,https://cowslipfitnessclubs.example,48
+Rockrose Sound,Entertainment,Prospect,https://rockrosesound.example,12
+Sextant Catering,Hospitality,Prospect,https://sextantcatering.example,136
+Guillemot Laundry Services,Other,Prospect,https://guillemotlaundryservices.example,51
+Dunlin Studios,Media,Prospect,https://dunlinstudios.example,88
+Thrift Facilities,Other,Prospect,https://thriftfacilities.example,103
+Nightjar Furniture,Manufacturing,Prospect,https://nightjarfurniture.example,22
+Kestrel Couriers,Transportation,Prospect,https://kestrelcouriers.example,30
+Garganey Print Works,Media,Prospect,https://garganeyprintworks.example,44
+Campion Marine,Shipping,Prospect,https://campionmarine.example,96
+Kingcup Foods,Food & Beverage,Prospect,https://kingcupfoods.example,24
+Tinsmith Laundry Services,Other,Prospect,https://tinsmithlaundryservices.example,56
+Sandpiper Fabrication,Manufacturing,Prospect,https://sandpiperfabrication.example,43

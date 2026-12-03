@@ -1,0 +1,19 @@
+Name,Industry,Type,Website,NumberOfEmployees
+Brightline Couriers,Transportation,Customer - Direct,https://brightlinecouriers.example,240
+Mosswood Hotels,Hospitality,Customer - Direct,https://mosswoodhotels.example,410
+Juniper Bakery,Food & Beverage,Customer - Direct,https://juniperbakery.example,18
+Corbel Furniture,Manufacturing,Customer - Direct,https://corbelfurniture.example,160
+Pellow Outdoor Gear,Retail,Customer - Direct,https://pellowoutdoor.example,95
+Tallow Print Co.,Media,Customer - Direct,https://tallowprint.example,60
+Harlow Garden Centres,Retail,Customer - Direct,https://harlowgardens.example,130
+Saltmarsh Ferries,Transportation,Customer - Direct,https://saltmarshferries.example,210
+Marigold Events,Hospitality,Customer - Direct,https://marigoldevents.example,28
+Ardent Logistics,Transportation,Prospect,https://ardentlogistics.example,190
+Cobalt Fitness Clubs,Recreation,Prospect,https://cobaltfitness.example,150
+Willowbank Farms,Agriculture,Prospect,https://willowbankfarms.example,40
+Northlight Signs,Manufacturing,Prospect,https://northlightsigns.example,45
+Hearth & Home Furnishings,Retail,Prospect,https://hearthandhome.example,220
+Tidewell Water Sports,Recreation,Prospect,https://tidewell.example,15
+Peregrine Coffee Roasters,Food & Beverage,Prospect,https://peregrinecoffee.example,30
+Rookwood Joinery,Construction,Prospect,https://rookwoodjoinery.example,26
+Clearwash Laundry Services,Other,Prospect,https://clearwash.example,85

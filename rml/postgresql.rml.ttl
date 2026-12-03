@@ -1,0 +1,64 @@
+# RML mapping for the HHM Consulting PostgreSQL source (integrations/ballerina/database.postgresql):
+# the tables `transactions` (client payments) and `consultants`.
+#
+# Every triples map reads one table's rows, `$.<table>[*]`, so the engine routes each row to the maps
+# of its table (ADR 0017). The integration publishes a row's columns as a JSON object, and the
+# `client_ids` array column as a JSON list, so a consultant gets one link per client.
+#
+# The links reach the other HHM sources by address, so the graph joins across them:
+#   transactions.client_id       -> http://context-engine.invalid/hhm/account/{Id}         Salesforce Account
+#   transactions.opportunity_id  -> http://context-engine.invalid/hhm/engagement/{Id}      Salesforce Opportunity
+#   consultants.client_ids       -> http://context-engine.invalid/hhm/account/{Id}         Salesforce Account
+#   consultants.email            =  http://context-engine.invalid/hhm/person/{email}       SAP employee, attendee
+# A consultant is addressed by email, as the SAP mapping addresses an employee and the calendar mapping an
+# attendee, so the consultant, the SAP person and the meetings' attendee are one node. The Salesforce ids
+# must be the real ones: run the id link SQL after loading.
+#
+# Graph produced:
+#   Payment --paid_by--> Company
+#   Payment --for_engagement--> Engagement           (when the payment is for one)
+#   Consultant (Person) --looks_after--> Company     (one link per client id)
+#   Consultant (Person) --in_practice--> PracticeArea
+#
+# Register it as the PostgreSQL source's mapping for content type application/json.
+
+@prefix rr:   <http://www.w3.org/ns/r2rml#> .
+@prefix rml:  <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:   <http://semweb.mmlab.be/ns/ql#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ce:   <http://context-engine.invalid/> .
+
+# The payment: one payment from a client, named by its transaction id. The method is a property, not a
+# node: a node every payment shares would be a hub that links payments to each other and to nothing else.
+<#Payment> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "postgresql" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.transactions[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/payment/{transaction_id}" ; rr:class ce:Payment ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Payment ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "transaction_id" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:amount ; rr:objectMap [ rml:reference "amount" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:paid_on ; rr:objectMap [ rml:reference "date" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:method ; rr:objectMap [ rml:reference "method" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:paid_by ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/account/{client_id}" ; rr:termType rr:IRI ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:for_engagement ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/engagement/{opportunity_id}" ; rr:termType rr:IRI ] ] .
+
+# The consultant: addressed by email, so it is the SAP person and the meetings' attendee, and linked to
+# each client it looks after.
+<#Consultant> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "postgresql" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.consultants[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/person/{email}" ; rr:class ce:Person ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Consultant ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "name" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:employee_id ; rr:objectMap [ rml:reference "employee_id" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:email ; rr:objectMap [ rml:reference "email" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:looks_after ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/account/{client_ids}" ; rr:termType rr:IRI ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:in_practice ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/practice-area/{practice_area}" ; rr:termType rr:IRI ] ] .
+
+<#PracticeArea> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "postgresql" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.consultants[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/practice-area/{practice_area}" ; rr:class ce:PracticeArea ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:PracticeArea ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "practice_area" ] ] .

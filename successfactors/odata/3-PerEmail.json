@@ -1,0 +1,52 @@
+[
+  {
+    "__metadata": {
+      "uri": "PerEmail(emailType='${BUSINESS_EMAIL_TYPE}',personIdExternal='1001')",
+      "type": "SFOData.PerEmail"
+    },
+    "personIdExternal": "1001",
+    "emailType": "${BUSINESS_EMAIL_TYPE}",
+    "emailAddress": "helena.voss@hhmconsulting.example",
+    "isPrimary": true
+  },
+  {
+    "__metadata": {
+      "uri": "PerEmail(emailType='${BUSINESS_EMAIL_TYPE}',personIdExternal='1002')",
+      "type": "SFOData.PerEmail"
+    },
+    "personIdExternal": "1002",
+    "emailType": "${BUSINESS_EMAIL_TYPE}",
+    "emailAddress": "daniel.okafor@hhmconsulting.example",
+    "isPrimary": true
+  },
+  {
+    "__metadata": {
+      "uri": "PerEmail(emailType='${BUSINESS_EMAIL_TYPE}',personIdExternal='1003')",
+      "type": "SFOData.PerEmail"
+    },
+    "personIdExternal": "1003",
+    "emailType": "${BUSINESS_EMAIL_TYPE}",
+    "emailAddress": "sara.lindgren@hhmconsulting.example",
+    "isPrimary": true
+  },
+  {
+    "__metadata": {
+      "uri": "PerEmail(emailType='${BUSINESS_EMAIL_TYPE}',personIdExternal='1004')",
+      "type": "SFOData.PerEmail"
+    },
+    "personIdExternal": "1004",
+    "emailType": "${BUSINESS_EMAIL_TYPE}",
+    "emailAddress": "mateo.silva@hhmconsulting.example",
+    "isPrimary": true
+  },
+  {
+    "__metadata": {
+      "uri": "PerEmail(emailType='${BUSINESS_EMAIL_TYPE}',personIdExternal='1005')",
+      "type": "SFOData.PerEmail"
+    },
+    "personIdExternal": "1005",
+    "emailType": "${BUSINESS_EMAIL_TYPE}",
+    "emailAddress": "anita.shah@hhmconsulting.example",
+    "isPrimary": true
+  }
+]

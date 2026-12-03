@@ -1,0 +1,6218 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp1"
+      },
+      "AccountId": "@Acc001A67",
+      "Name": "Sainfoin Kitchens: process review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 51500,
+      "CloseDate": "2022-01-10",
+      "Description": "Completed in April 2022. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp2"
+      },
+      "AccountId": "@Acc001A148",
+      "Name": "Kingcup Foods: cost review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 21000,
+      "CloseDate": "2022-01-11",
+      "Description": "The client chose to do it in-house. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp3"
+      },
+      "AccountId": "@Acc001A92",
+      "Name": "Hornbeam Home Stores: roles and grades review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 40000,
+      "CloseDate": "2022-01-12",
+      "Description": "Lost to another firm. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp4"
+      },
+      "AccountId": "@Acc001A39",
+      "Name": "Rudder Builders: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 37000,
+      "CloseDate": "2022-01-12",
+      "Description": "Completed in April 2022. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp5"
+      },
+      "AccountId": "@Acc001A35",
+      "Name": "Capstan Grocers: warehouse layout",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 39500,
+      "CloseDate": "2022-01-14",
+      "Description": "Completed in April 2022. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp6"
+      },
+      "AccountId": "@Acc001A39",
+      "Name": "Rudder Builders: workflow redesign",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 41500,
+      "CloseDate": "2022-01-17",
+      "Description": "Put on hold by the client. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp7"
+      },
+      "AccountId": "@Acc001A55",
+      "Name": "Sorrel Events: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 32000,
+      "CloseDate": "2022-01-19",
+      "Description": "Completed in April 2022. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp8"
+      },
+      "AccountId": "@Acc001A97",
+      "Name": "Lattice Farms: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 15500,
+      "CloseDate": "2022-01-24",
+      "Description": "Completed in March 2022. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp9"
+      },
+      "AccountId": "@Acc001A41",
+      "Name": "Pennyroyal Marine: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 36500,
+      "CloseDate": "2022-01-31",
+      "Description": "Completed in April 2022. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp10"
+      },
+      "AccountId": "@Acc001A67",
+      "Name": "Sainfoin Kitchens: rota review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 41000,
+      "CloseDate": "2022-01-31",
+      "Description": "Completed in April 2022. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp11"
+      },
+      "AccountId": "@Acc001A103",
+      "Name": "Siskin Energy: team structure review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 37500,
+      "CloseDate": "2022-02-02",
+      "Description": "Lost on timing. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp12"
+      },
+      "AccountId": "@Acc001A49",
+      "Name": "Redpoll Coaches: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 22000,
+      "CloseDate": "2022-02-04",
+      "Description": "Completed in April 2022. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp13"
+      },
+      "AccountId": "@Acc001A86",
+      "Name": "Silverweed Academy: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 37000,
+      "CloseDate": "2022-02-04",
+      "Description": "Completed in April 2022. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp14"
+      },
+      "AccountId": "@Acc001A75",
+      "Name": "Spindle Climbing Centres: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 33000,
+      "CloseDate": "2022-02-15",
+      "Description": "Completed in May 2022. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp15"
+      },
+      "AccountId": "@Acc001A17",
+      "Name": "Tourmaline Ceramics: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 38000,
+      "CloseDate": "2022-02-21",
+      "Description": "Completed in May 2022. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp16"
+      },
+      "AccountId": "@Acc001A104",
+      "Name": "Bunting Farms: process review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 59500,
+      "CloseDate": "2022-02-25",
+      "Description": "Completed in June 2022. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp17"
+      },
+      "AccountId": "@Acc001A96",
+      "Name": "Sweetgale Sound: staffing model",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 22000,
+      "CloseDate": "2022-03-09",
+      "Description": "Completed in May 2022. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp18"
+      },
+      "AccountId": "@Acc001A114",
+      "Name": "Valerian Kitchens: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 53000,
+      "CloseDate": "2022-03-11",
+      "Description": "Completed in June 2022. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp19"
+      },
+      "AccountId": "@Acc001A06",
+      "Name": "Linnet Packaging: quality programme",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 43500,
+      "CloseDate": "2022-03-14",
+      "Description": "Completed in June 2022. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp20"
+      },
+      "AccountId": "@Acc001A51",
+      "Name": "Celandine Couriers: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 57000,
+      "CloseDate": "2022-03-21",
+      "Description": "Completed in July 2022. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp21"
+      },
+      "AccountId": "@Acc001A28",
+      "Name": "Petrel Bakeries: brand repositioning",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 51000,
+      "CloseDate": "2022-03-21",
+      "Description": "Completed in June 2022. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp22"
+      },
+      "AccountId": "@Acc001A30",
+      "Name": "Cinnabar Builders: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 66000,
+      "CloseDate": "2022-03-22",
+      "Description": "Completed in July 2022. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp23"
+      },
+      "AccountId": "@Acc001A126",
+      "Name": "Lamplight Kitchens: brand repositioning",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 13500,
+      "CloseDate": "2022-04-04",
+      "Description": "Lost to another firm. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp24"
+      },
+      "AccountId": "@Acc001A106",
+      "Name": "Ashlar Schools Trust: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 42500,
+      "CloseDate": "2022-04-06",
+      "Description": "Completed in July 2022. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp25"
+      },
+      "AccountId": "@Acc001A91",
+      "Name": "Eyebright Creamery: online sales plan",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 22500,
+      "CloseDate": "2022-04-14",
+      "Description": "Lost on timing. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp26"
+      },
+      "AccountId": "@Acc001A62",
+      "Name": "Ropewalk Joinery: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 21500,
+      "CloseDate": "2022-04-21",
+      "Description": "Completed in June 2022. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp27"
+      },
+      "AccountId": "@Acc001A118",
+      "Name": "Wintergreen Events: team structure review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 9500,
+      "CloseDate": "2022-04-29",
+      "Description": "Lost to another firm. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp28"
+      },
+      "AccountId": "@Acc001A85",
+      "Name": "Feldspar Clothing Co.: cost review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 49000,
+      "CloseDate": "2022-05-11",
+      "Description": "Completed in August 2022. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp29"
+      },
+      "AccountId": "@Acc001A30",
+      "Name": "Cinnabar Builders: culture survey",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 36500,
+      "CloseDate": "2022-05-16",
+      "Description": "Put on hold by the client. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp30"
+      },
+      "AccountId": "@Acc001A09",
+      "Name": "Waxwing Logistics: pricing review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 43000,
+      "CloseDate": "2022-05-16",
+      "Description": "Put on hold by the client. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp31"
+      },
+      "AccountId": "@Acc001A24",
+      "Name": "Malachite Home Stores: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 36500,
+      "CloseDate": "2022-05-24",
+      "Description": "Completed in August 2022. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp32"
+      },
+      "AccountId": "@Acc001A115",
+      "Name": "Bryony Outfitters: brand repositioning",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 42000,
+      "CloseDate": "2022-05-26",
+      "Description": "Completed in August 2022. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp33"
+      },
+      "AccountId": "@Acc001A74",
+      "Name": "Kittiwake Brewing Co.: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 88500,
+      "CloseDate": "2022-05-26",
+      "Description": "Completed in October 2022. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp34"
+      },
+      "AccountId": "@Acc001A114",
+      "Name": "Valerian Kitchens: brand repositioning",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 52500,
+      "CloseDate": "2022-05-27",
+      "Description": "Put on hold by the client. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp35"
+      },
+      "AccountId": "@Acc001A81",
+      "Name": "Bellows Coffee Roasters: pricing review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 70000,
+      "CloseDate": "2022-05-31",
+      "Description": "Completed in September 2022. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp36"
+      },
+      "AccountId": "@Acc001A112",
+      "Name": "Lanyard Inns: growth plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 12500,
+      "CloseDate": "2022-06-01",
+      "Description": "Completed in July 2022. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp37"
+      },
+      "AccountId": "@Acc001A79",
+      "Name": "Shearwater Joinery: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 48500,
+      "CloseDate": "2022-06-02",
+      "Description": "Completed in September 2022. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp38"
+      },
+      "AccountId": "@Acc001A52",
+      "Name": "Avocet Kitchens: pricing review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 31000,
+      "CloseDate": "2022-06-14",
+      "Description": "Lost to another firm. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp39"
+      },
+      "AccountId": "@Acc001A62",
+      "Name": "Ropewalk Joinery: warehouse layout",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 25500,
+      "CloseDate": "2022-07-01",
+      "Description": "Completed in September 2022. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp40"
+      },
+      "AccountId": "@Acc001A136",
+      "Name": "Emberly Shipping: rota review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 21000,
+      "CloseDate": "2022-07-04",
+      "Description": "Lost to another firm. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp41"
+      },
+      "AccountId": "@Acc001A74",
+      "Name": "Kittiwake Brewing Co.: growth plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 45000,
+      "CloseDate": "2022-07-11",
+      "Description": "Completed in October 2022. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp42"
+      },
+      "AccountId": "@Acc001A10",
+      "Name": "Lodestar Hardware: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 21500,
+      "CloseDate": "2022-07-11",
+      "Description": "Completed in September 2022. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp43"
+      },
+      "AccountId": "@Acc001A107",
+      "Name": "Wagtail Orchards: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 17000,
+      "CloseDate": "2022-07-20",
+      "Description": "Completed in September 2022. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp44"
+      },
+      "AccountId": "@Acc001A16",
+      "Name": "Rosebay Facilities: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 14500,
+      "CloseDate": "2022-07-26",
+      "Description": "Completed in September 2022. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp45"
+      },
+      "AccountId": "@Acc001A12",
+      "Name": "Yarrow Schools Trust: culture survey",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 65000,
+      "CloseDate": "2022-07-27",
+      "Description": "Completed in November 2022. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp46"
+      },
+      "AccountId": "@Acc001A37",
+      "Name": "Beryl Dairy: warehouse layout",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 50000,
+      "CloseDate": "2022-08-08",
+      "Description": "Completed in November 2022. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp47"
+      },
+      "AccountId": "@Acc001A74",
+      "Name": "Kittiwake Brewing Co.: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 81000,
+      "CloseDate": "2022-08-16",
+      "Description": "Completed in December 2022. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp48"
+      },
+      "AccountId": "@Acc001A93",
+      "Name": "Bluebell Engineering: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 36500,
+      "CloseDate": "2022-08-22",
+      "Description": "Completed in November 2022. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp49"
+      },
+      "AccountId": "@Acc001A110",
+      "Name": "Nuthatch Foundation: quality programme",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 46500,
+      "CloseDate": "2022-09-12",
+      "Description": "Completed in December 2022. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp50"
+      },
+      "AccountId": "@Acc001A20",
+      "Name": "Damson Foods: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 32500,
+      "CloseDate": "2022-09-13",
+      "Description": "Completed in November 2022. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp51"
+      },
+      "AccountId": "@Acc001A66",
+      "Name": "Speedwell Venues: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 41500,
+      "CloseDate": "2022-09-13",
+      "Description": "Completed in December 2022. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp52"
+      },
+      "AccountId": "@Acc001A95",
+      "Name": "Teasel Removals: brand repositioning",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 53500,
+      "CloseDate": "2022-09-19",
+      "Description": "Lost to another firm. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp53"
+      },
+      "AccountId": "@Acc001A70",
+      "Name": "Woodruff Fitness Clubs: onboarding redesign",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 52000,
+      "CloseDate": "2022-09-26",
+      "Description": "The client chose to do it in-house. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp54"
+      },
+      "AccountId": "@Acc001A146",
+      "Name": "Garganey Print Works: pay and benefits review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 41500,
+      "CloseDate": "2022-09-29",
+      "Description": "Put on hold by the client. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp55"
+      },
+      "AccountId": "@Acc001A86",
+      "Name": "Silverweed Academy: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 17500,
+      "CloseDate": "2022-09-29",
+      "Description": "Completed in November 2022. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp56"
+      },
+      "AccountId": "@Acc001A65",
+      "Name": "Cranesbill Paving: brand repositioning",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 48000,
+      "CloseDate": "2022-10-19",
+      "Description": "The client chose to do it in-house. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp57"
+      },
+      "AccountId": "@Acc001A82",
+      "Name": "Meadowsweet Dairy: culture survey",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 9500,
+      "CloseDate": "2022-10-24",
+      "Description": "Completed in December 2022. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp58"
+      },
+      "AccountId": "@Acc001A53",
+      "Name": "Hyssop Coaches: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 25000,
+      "CloseDate": "2022-10-25",
+      "Description": "Completed in January 2023. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp59"
+      },
+      "AccountId": "@Acc001A92",
+      "Name": "Hornbeam Home Stores: culture survey",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 60000,
+      "CloseDate": "2022-10-28",
+      "Description": "Completed in February 2023. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp60"
+      },
+      "AccountId": "@Acc001A93",
+      "Name": "Bluebell Engineering: team structure review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 25000,
+      "CloseDate": "2022-10-31",
+      "Description": "Completed in January 2023. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp61"
+      },
+      "AccountId": "@Acc001A109",
+      "Name": "Bittern Sound: process review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 28500,
+      "CloseDate": "2022-11-04",
+      "Description": "Completed in January 2023. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp62"
+      },
+      "AccountId": "@Acc001A88",
+      "Name": "Peridot Dairy: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 35500,
+      "CloseDate": "2022-11-04",
+      "Description": "Completed in January 2023. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp63"
+      },
+      "AccountId": "@Acc001A69",
+      "Name": "Fennick Metalworks: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 45000,
+      "CloseDate": "2022-11-07",
+      "Description": "Completed in February 2023. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp64"
+      },
+      "AccountId": "@Acc001A106",
+      "Name": "Ashlar Schools Trust: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 15500,
+      "CloseDate": "2022-11-10",
+      "Description": "Completed in January 2023. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp65"
+      },
+      "AccountId": "@Acc001A104",
+      "Name": "Bunting Farms: rota review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 52500,
+      "CloseDate": "2022-11-11",
+      "Description": "Lost on timing. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp66"
+      },
+      "AccountId": "@Acc001A147",
+      "Name": "Campion Marine: expansion plan",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 37500,
+      "CloseDate": "2022-11-14",
+      "Description": "The client chose to do it in-house. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp67"
+      },
+      "AccountId": "@Acc001A101",
+      "Name": "Gannet Inns: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 28500,
+      "CloseDate": "2022-11-18",
+      "Description": "Completed in January 2023. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp68"
+      },
+      "AccountId": "@Acc001A47",
+      "Name": "Burnet Fitness Clubs: rota review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 33500,
+      "CloseDate": "2022-11-21",
+      "Description": "Completed in February 2023. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp69"
+      },
+      "AccountId": "@Acc001A108",
+      "Name": "Honesty Roofing: team structure review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 38000,
+      "CloseDate": "2022-11-25",
+      "Description": "Completed in February 2023. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp70"
+      },
+      "AccountId": "@Acc001A125",
+      "Name": "Samphire Freight: workflow redesign",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 15500,
+      "CloseDate": "2022-11-28",
+      "Description": "Lost on price. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp71"
+      },
+      "AccountId": "@Acc001A22",
+      "Name": "Mainsail Inns: staffing model",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 14500,
+      "CloseDate": "2022-12-06",
+      "Description": "Completed in February 2023. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp72"
+      },
+      "AccountId": "@Acc001A81",
+      "Name": "Bellows Coffee Roasters: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 68500,
+      "CloseDate": "2022-12-19",
+      "Description": "Completed in April 2023. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp73"
+      },
+      "AccountId": "@Acc001A13",
+      "Name": "Quartz Leisure Centres: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 18000,
+      "CloseDate": "2022-12-19",
+      "Description": "Completed in February 2023. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp74"
+      },
+      "AccountId": "@Acc001A133",
+      "Name": "Rowan Textiles: three-year plan",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 31000,
+      "CloseDate": "2022-12-19",
+      "Description": "Lost on timing. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp75"
+      },
+      "AccountId": "@Acc001A68",
+      "Name": "Basalt Farms: workflow redesign",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 26500,
+      "CloseDate": "2022-12-22",
+      "Description": "Lost to another firm. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp76"
+      },
+      "AccountId": "@Acc001A85",
+      "Name": "Feldspar Clothing Co.: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 32500,
+      "CloseDate": "2022-12-22",
+      "Description": "Completed in March 2023. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp77"
+      },
+      "AccountId": "@Acc001A46",
+      "Name": "Sweetbriar Solar: cost review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 36000,
+      "CloseDate": "2022-12-22",
+      "Description": "Completed in March 2023. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp78"
+      },
+      "AccountId": "@Acc001A66",
+      "Name": "Speedwell Venues: rota review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 24500,
+      "CloseDate": "2022-12-29",
+      "Description": "Completed in March 2023. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp79"
+      },
+      "AccountId": "@Acc001A95",
+      "Name": "Teasel Removals: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 35000,
+      "CloseDate": "2023-01-09",
+      "Description": "Completed in March 2023. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp80"
+      },
+      "AccountId": "@Acc001A04",
+      "Name": "Cloudberry Haulage: culture survey",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 34000,
+      "CloseDate": "2023-01-13",
+      "Description": "Completed in April 2023. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp81"
+      },
+      "AccountId": "@Acc001A36",
+      "Name": "Dipper Metalworks: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 29000,
+      "CloseDate": "2023-01-17",
+      "Description": "Completed in April 2023. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp82"
+      },
+      "AccountId": "@Acc001A65",
+      "Name": "Cranesbill Paving: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 11000,
+      "CloseDate": "2023-01-30",
+      "Description": "Completed in March 2023. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp83"
+      },
+      "AccountId": "@Acc001A84",
+      "Name": "Bilberry Engineering: quality programme",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 32500,
+      "CloseDate": "2023-02-13",
+      "Description": "Completed in May 2023. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp84"
+      },
+      "AccountId": "@Acc001A114",
+      "Name": "Valerian Kitchens: cost review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 58000,
+      "CloseDate": "2023-02-14",
+      "Description": "Completed in May 2023. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp85"
+      },
+      "AccountId": "@Acc001A111",
+      "Name": "Quince Metalworks: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 22500,
+      "CloseDate": "2023-02-28",
+      "Description": "Completed in May 2023. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp86"
+      },
+      "AccountId": "@Acc001A91",
+      "Name": "Eyebright Creamery: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 11000,
+      "CloseDate": "2023-03-01",
+      "Description": "Completed in April 2023. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp87"
+      },
+      "AccountId": "@Acc001A85",
+      "Name": "Feldspar Clothing Co.: leadership programme",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 44000,
+      "CloseDate": "2023-03-01",
+      "Description": "Lost on price. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp88"
+      },
+      "AccountId": "@Acc001A26",
+      "Name": "Chiffchaff Hostels: procurement review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 43000,
+      "CloseDate": "2023-03-06",
+      "Description": "Lost to another firm. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp89"
+      },
+      "AccountId": "@Acc001A81",
+      "Name": "Bellows Coffee Roasters: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 73000,
+      "CloseDate": "2023-03-13",
+      "Description": "Completed in July 2023. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp90"
+      },
+      "AccountId": "@Acc001A121",
+      "Name": "Starwort Plant Nurseries: leadership programme",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 19500,
+      "CloseDate": "2023-03-13",
+      "Description": "Lost on price. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp91"
+      },
+      "AccountId": "@Acc001A02",
+      "Name": "Bowline Textiles: leadership programme",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 33000,
+      "CloseDate": "2023-03-20",
+      "Description": "Lost on timing. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp92"
+      },
+      "AccountId": "@Acc001A19",
+      "Name": "Millrace Clothing Co.: pricing review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 39000,
+      "CloseDate": "2023-03-27",
+      "Description": "Completed in June 2023. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp93"
+      },
+      "AccountId": "@Acc001A83",
+      "Name": "Brambling Feeds: cost review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 37500,
+      "CloseDate": "2023-04-03",
+      "Description": "Lost on timing. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp94"
+      },
+      "AccountId": "@Acc001A72",
+      "Name": "Dogrose Brewing Co.: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 27000,
+      "CloseDate": "2023-04-03",
+      "Description": "Completed in June 2023. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp95"
+      },
+      "AccountId": "@Acc001A32",
+      "Name": "Saltbox Engineering: workflow redesign",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 22500,
+      "CloseDate": "2023-04-03",
+      "Description": "Put on hold by the client. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp96"
+      },
+      "AccountId": "@Acc001A12",
+      "Name": "Yarrow Schools Trust: warehouse layout",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 17000,
+      "CloseDate": "2023-04-03",
+      "Description": "Completed in June 2023. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp97"
+      },
+      "AccountId": "@Acc001A38",
+      "Name": "Ouzel Bookshops: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 19000,
+      "CloseDate": "2023-04-14",
+      "Description": "Completed in June 2023. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp98"
+      },
+      "AccountId": "@Acc001A99",
+      "Name": "Onyx Metalworks: scheduling review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 21500,
+      "CloseDate": "2023-04-18",
+      "Description": "Lost on price. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp99"
+      },
+      "AccountId": "@Acc001A02",
+      "Name": "Bowline Textiles: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 42500,
+      "CloseDate": "2023-04-20",
+      "Description": "Completed in July 2023. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp100"
+      },
+      "AccountId": "@Acc001A80",
+      "Name": "Pintail Coaches: warehouse layout",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 28000,
+      "CloseDate": "2023-04-24",
+      "Description": "Completed in July 2023. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp101"
+      },
+      "AccountId": "@Acc001A19",
+      "Name": "Millrace Clothing Co.: growth plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 36000,
+      "CloseDate": "2023-04-25",
+      "Description": "Lost on price. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp102"
+      },
+      "AccountId": "@Acc001A89",
+      "Name": "Garnet Inns: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 30000,
+      "CloseDate": "2023-04-26",
+      "Description": "Completed in July 2023. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp103"
+      },
+      "AccountId": "@Acc001A100",
+      "Name": "Fieldfare Bookshops: pay and benefits review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 45500,
+      "CloseDate": "2023-05-01",
+      "Description": "Lost on price. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp104"
+      },
+      "AccountId": "@Acc001A92",
+      "Name": "Hornbeam Home Stores: rota review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 56000,
+      "CloseDate": "2023-05-01",
+      "Description": "Completed in August 2023. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp105"
+      },
+      "AccountId": "@Acc001A114",
+      "Name": "Valerian Kitchens: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 46000,
+      "CloseDate": "2023-05-01",
+      "Description": "Completed in July 2023. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp106"
+      },
+      "AccountId": "@Acc001A45",
+      "Name": "Lantern Home Stores: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 20000,
+      "CloseDate": "2023-05-04",
+      "Description": "Completed in July 2023. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp107"
+      },
+      "AccountId": "@Acc001A02",
+      "Name": "Bowline Textiles: staffing model",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 12000,
+      "CloseDate": "2023-05-15",
+      "Description": "Completed in July 2023. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp108"
+      },
+      "AccountId": "@Acc001A59",
+      "Name": "Weathervane Clothing Co.: team structure review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 23500,
+      "CloseDate": "2023-05-16",
+      "Description": "Completed in July 2023. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp109"
+      },
+      "AccountId": "@Acc001A95",
+      "Name": "Teasel Removals: cost review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 35000,
+      "CloseDate": "2023-05-19",
+      "Description": "Completed in August 2023. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp110"
+      },
+      "AccountId": "@Acc001A120",
+      "Name": "Wheelwright Paving: quality programme",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 29500,
+      "CloseDate": "2023-05-23",
+      "Description": "Lost on timing. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp111"
+      },
+      "AccountId": "@Acc001A64",
+      "Name": "Elderberry Sound: staffing model",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 26500,
+      "CloseDate": "2023-05-26",
+      "Description": "Completed in August 2023. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp112"
+      },
+      "AccountId": "@Acc001A107",
+      "Name": "Wagtail Orchards: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 44000,
+      "CloseDate": "2023-05-29",
+      "Description": "Completed in August 2023. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp113"
+      },
+      "AccountId": "@Acc001A84",
+      "Name": "Bilberry Engineering: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 40000,
+      "CloseDate": "2023-06-07",
+      "Description": "Completed in August 2023. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp114"
+      },
+      "AccountId": "@Acc001A57",
+      "Name": "Harebell Foundation: new markets plan",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 31500,
+      "CloseDate": "2023-06-15",
+      "Description": "Lost to another firm. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp115"
+      },
+      "AccountId": "@Acc001A76",
+      "Name": "Dovecote Engineering: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 10500,
+      "CloseDate": "2023-06-19",
+      "Description": "Completed in August 2023. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp116"
+      },
+      "AccountId": "@Acc001A127",
+      "Name": "Tansy Schools Trust: rota review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 17000,
+      "CloseDate": "2023-06-19",
+      "Description": "Put on hold by the client. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp117"
+      },
+      "AccountId": "@Acc001A68",
+      "Name": "Basalt Farms: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 52500,
+      "CloseDate": "2023-07-06",
+      "Description": "Completed in October 2023. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp118"
+      },
+      "AccountId": "@Acc001A54",
+      "Name": "Turnstone Hotels: team structure review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 12000,
+      "CloseDate": "2023-07-06",
+      "Description": "Completed in September 2023. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp119"
+      },
+      "AccountId": "@Acc001A23",
+      "Name": "Fulmar Hostels: cost review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 33500,
+      "CloseDate": "2023-07-10",
+      "Description": "Completed in September 2023. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp120"
+      },
+      "AccountId": "@Acc001A27",
+      "Name": "Moorhen Solar: onboarding redesign",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 37500,
+      "CloseDate": "2023-07-17",
+      "Description": "Lost on timing. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp121"
+      },
+      "AccountId": "@Acc001A140",
+      "Name": "Sextant Catering: supply chain review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 16000,
+      "CloseDate": "2023-07-18",
+      "Description": "Lost on timing. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp122"
+      },
+      "AccountId": "@Acc001A10",
+      "Name": "Lodestar Hardware: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 30000,
+      "CloseDate": "2023-07-19",
+      "Description": "Completed in October 2023. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp123"
+      },
+      "AccountId": "@Acc001A73",
+      "Name": "Hayloft Publishing: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 22000,
+      "CloseDate": "2023-07-21",
+      "Description": "Completed in September 2023. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp124"
+      },
+      "AccountId": "@Acc001A03",
+      "Name": "Burdock Garden Centres: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 49500,
+      "CloseDate": "2023-07-24",
+      "Description": "Completed in October 2023. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp125"
+      },
+      "AccountId": "@Acc001A150",
+      "Name": "Sandpiper Fabrication: team structure review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 25000,
+      "CloseDate": "2023-07-26",
+      "Description": "Lost to another firm. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp126"
+      },
+      "AccountId": "@Acc001A61",
+      "Name": "Kingpost Leisure Centres: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 52000,
+      "CloseDate": "2023-07-27",
+      "Description": "Completed in November 2023. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp127"
+      },
+      "AccountId": "@Acc001A34",
+      "Name": "Corncrake Home Stores: workflow redesign",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 51500,
+      "CloseDate": "2023-07-31",
+      "Description": "Lost on timing. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp128"
+      },
+      "AccountId": "@Acc001A91",
+      "Name": "Eyebright Creamery: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 36500,
+      "CloseDate": "2023-08-04",
+      "Description": "Completed in October 2023. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp129"
+      },
+      "AccountId": "@Acc001A24",
+      "Name": "Malachite Home Stores: quality programme",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 15500,
+      "CloseDate": "2023-08-07",
+      "Description": "Completed in October 2023. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp130"
+      },
+      "AccountId": "@Acc001A15",
+      "Name": "Gimlet Freight: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 24500,
+      "CloseDate": "2023-08-14",
+      "Description": "Completed in October 2023. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp131"
+      },
+      "AccountId": "@Acc001A18",
+      "Name": "Jasper Hardware: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 47500,
+      "CloseDate": "2023-08-14",
+      "Description": "Completed in November 2023. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp132"
+      },
+      "AccountId": "@Acc001A42",
+      "Name": "Vetch Builders: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 57500,
+      "CloseDate": "2023-08-17",
+      "Description": "Completed in November 2023. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp133"
+      },
+      "AccountId": "@Acc001A70",
+      "Name": "Woodruff Fitness Clubs: culture survey",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 43000,
+      "CloseDate": "2023-08-18",
+      "Description": "Completed in November 2023. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp134"
+      },
+      "AccountId": "@Acc001A76",
+      "Name": "Dovecote Engineering: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 38000,
+      "CloseDate": "2023-08-28",
+      "Description": "Completed in November 2023. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp135"
+      },
+      "AccountId": "@Acc001A35",
+      "Name": "Capstan Grocers: staffing model",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 34000,
+      "CloseDate": "2023-08-29",
+      "Description": "Lost to another firm. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp136"
+      },
+      "AccountId": "@Acc001A36",
+      "Name": "Dipper Metalworks: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 32500,
+      "CloseDate": "2023-09-05",
+      "Description": "Completed in November 2023. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp137"
+      },
+      "AccountId": "@Acc001A46",
+      "Name": "Sweetbriar Solar: quality programme",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 27000,
+      "CloseDate": "2023-09-07",
+      "Description": "Completed in November 2023. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp138"
+      },
+      "AccountId": "@Acc001A60",
+      "Name": "Redstart Energy: rota review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 56000,
+      "CloseDate": "2023-09-12",
+      "Description": "Completed in December 2023. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp139"
+      },
+      "AccountId": "@Acc001A106",
+      "Name": "Ashlar Schools Trust: culture survey",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 27500,
+      "CloseDate": "2023-10-09",
+      "Description": "Put on hold by the client. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp140"
+      },
+      "AccountId": "@Acc001A88",
+      "Name": "Peridot Dairy: procurement review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 20000,
+      "CloseDate": "2023-10-09",
+      "Description": "Completed in December 2023. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp141"
+      },
+      "AccountId": "@Acc001A42",
+      "Name": "Vetch Builders: team structure review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 32000,
+      "CloseDate": "2023-10-13",
+      "Description": "The client chose to do it in-house. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp142"
+      },
+      "AccountId": "@Acc001A87",
+      "Name": "Agate Haulage: procurement review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 31500,
+      "CloseDate": "2023-10-23",
+      "Description": "Completed in January 2024. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp143"
+      },
+      "AccountId": "@Acc001A01",
+      "Name": "Cartwheel Bookshops: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 17500,
+      "CloseDate": "2023-10-27",
+      "Description": "Completed in December 2023. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp144"
+      },
+      "AccountId": "@Acc001A87",
+      "Name": "Agate Haulage: culture survey",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 43000,
+      "CloseDate": "2023-10-31",
+      "Description": "Completed in January 2024. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp145"
+      },
+      "AccountId": "@Acc001A142",
+      "Name": "Dunlin Studios: process review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 24000,
+      "CloseDate": "2023-11-14",
+      "Description": "Put on hold by the client. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp146"
+      },
+      "AccountId": "@Acc001A11",
+      "Name": "Lovage Events: growth plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 43500,
+      "CloseDate": "2023-11-27",
+      "Description": "Completed in February 2024. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp147"
+      },
+      "AccountId": "@Acc001A21",
+      "Name": "Quill Removals: team structure review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 41500,
+      "CloseDate": "2023-12-04",
+      "Description": "Completed in February 2024. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp148"
+      },
+      "AccountId": "@Acc001A81",
+      "Name": "Bellows Coffee Roasters: team structure review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 72000,
+      "CloseDate": "2023-12-08",
+      "Description": "Completed in April 2024. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp149"
+      },
+      "AccountId": "@Acc001A53",
+      "Name": "Hyssop Coaches: leadership programme",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 39500,
+      "CloseDate": "2023-12-11",
+      "Description": "Lost on price. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp150"
+      },
+      "AccountId": "@Acc001A77",
+      "Name": "Whetstone Furniture: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 32000,
+      "CloseDate": "2023-12-12",
+      "Description": "Completed in February 2024. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp151"
+      },
+      "AccountId": "@Acc001A47",
+      "Name": "Burnet Fitness Clubs: new markets plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 37500,
+      "CloseDate": "2023-12-18",
+      "Description": "The client chose to do it in-house. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp152"
+      },
+      "AccountId": "@Acc001A32",
+      "Name": "Saltbox Engineering: growth plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 20000,
+      "CloseDate": "2023-12-18",
+      "Description": "Completed in February 2024. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp153"
+      },
+      "AccountId": "@Acc001A98",
+      "Name": "Keel Dairy: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 46000,
+      "CloseDate": "2023-12-27",
+      "Description": "Completed in March 2024. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp154"
+      },
+      "AccountId": "@Acc001A69",
+      "Name": "Fennick Metalworks: cost review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 13000,
+      "CloseDate": "2024-01-01",
+      "Description": "Lost on price. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp155"
+      },
+      "AccountId": "@Acc001A58",
+      "Name": "Godwit Water Co.: process review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 47500,
+      "CloseDate": "2024-01-02",
+      "Description": "Completed in April 2024. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp156"
+      },
+      "AccountId": "@Acc001A71",
+      "Name": "Tinderbox Hotels: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 38500,
+      "CloseDate": "2024-01-03",
+      "Description": "Completed in March 2024. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp157"
+      },
+      "AccountId": "@Acc001A104",
+      "Name": "Bunting Farms: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 13500,
+      "CloseDate": "2024-01-04",
+      "Description": "Completed in March 2024. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp158"
+      },
+      "AccountId": "@Acc001A41",
+      "Name": "Pennyroyal Marine: supply chain review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 33500,
+      "CloseDate": "2024-01-15",
+      "Description": "Put on hold by the client. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp159"
+      },
+      "AccountId": "@Acc001A48",
+      "Name": "Plumbline Learning Trust: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 13500,
+      "CloseDate": "2024-01-23",
+      "Description": "Completed in March 2024. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp160"
+      },
+      "AccountId": "@Acc001A67",
+      "Name": "Sainfoin Kitchens: new markets plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 66000,
+      "CloseDate": "2024-01-25",
+      "Description": "Completed in May 2024. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp161"
+      },
+      "AccountId": "@Acc001A42",
+      "Name": "Vetch Builders: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 32000,
+      "CloseDate": "2024-03-11",
+      "Description": "Completed in May 2024. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp162"
+      },
+      "AccountId": "@Acc001A48",
+      "Name": "Plumbline Learning Trust: cost review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 23000,
+      "CloseDate": "2024-03-15",
+      "Description": "Completed in May 2024. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp163"
+      },
+      "AccountId": "@Acc001A96",
+      "Name": "Sweetgale Sound: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 28000,
+      "CloseDate": "2024-03-19",
+      "Description": "Completed in May 2024. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp164"
+      },
+      "AccountId": "@Acc001A56",
+      "Name": "Moonwort Housing Trust: rota review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 32500,
+      "CloseDate": "2024-04-01",
+      "Description": "Completed in June 2024. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp165"
+      },
+      "AccountId": "@Acc001A35",
+      "Name": "Capstan Grocers: team structure review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 27000,
+      "CloseDate": "2024-04-12",
+      "Description": "Completed in June 2024. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp166"
+      },
+      "AccountId": "@Acc001A102",
+      "Name": "Tiller Couriers: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 30000,
+      "CloseDate": "2024-04-15",
+      "Description": "Completed in June 2024. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp167"
+      },
+      "AccountId": "@Acc001A32",
+      "Name": "Saltbox Engineering: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 48500,
+      "CloseDate": "2024-04-17",
+      "Description": "Completed in July 2024. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp168"
+      },
+      "AccountId": "@Acc001A83",
+      "Name": "Brambling Feeds: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 17500,
+      "CloseDate": "2024-05-13",
+      "Description": "Completed in July 2024. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp169"
+      },
+      "AccountId": "@Acc001A47",
+      "Name": "Burnet Fitness Clubs: growth plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 41500,
+      "CloseDate": "2024-05-17",
+      "Description": "Completed in August 2024. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp170"
+      },
+      "AccountId": "@Acc001A119",
+      "Name": "Curlew Publishing: scheduling review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 23500,
+      "CloseDate": "2024-05-21",
+      "Description": "Lost to another firm. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp171"
+      },
+      "AccountId": "@Acc001A37",
+      "Name": "Beryl Dairy: new markets plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 15000,
+      "CloseDate": "2024-05-24",
+      "Description": "Completed in July 2024. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp172"
+      },
+      "AccountId": "@Acc001A13",
+      "Name": "Quartz Leisure Centres: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 23500,
+      "CloseDate": "2024-06-04",
+      "Description": "Completed in August 2024. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp173"
+      },
+      "AccountId": "@Acc001A115",
+      "Name": "Bryony Outfitters: growth plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 41500,
+      "CloseDate": "2024-06-05",
+      "Description": "Completed in August 2024. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp174"
+      },
+      "AccountId": "@Acc001A103",
+      "Name": "Siskin Energy: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 34500,
+      "CloseDate": "2024-06-14",
+      "Description": "Completed in September 2024. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp175"
+      },
+      "AccountId": "@Acc001A03",
+      "Name": "Burdock Garden Centres: workflow redesign",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 51000,
+      "CloseDate": "2024-06-17",
+      "Description": "Lost on price. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp176"
+      },
+      "AccountId": "@Acc001A55",
+      "Name": "Sorrel Events: growth plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 24500,
+      "CloseDate": "2024-06-17",
+      "Description": "Completed in August 2024. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp177"
+      },
+      "AccountId": "@Acc001A06",
+      "Name": "Linnet Packaging: process review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 18000,
+      "CloseDate": "2024-06-21",
+      "Description": "Lost to another firm. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp178"
+      },
+      "AccountId": "@Acc001A39",
+      "Name": "Rudder Builders: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 34000,
+      "CloseDate": "2024-07-01",
+      "Description": "Completed in September 2024. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp179"
+      },
+      "AccountId": "@Acc001A105",
+      "Name": "Feverfew Cinemas: staffing model",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 19500,
+      "CloseDate": "2024-07-04",
+      "Description": "Lost on timing. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp180"
+      },
+      "AccountId": "@Acc001A62",
+      "Name": "Ropewalk Joinery: process review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 40500,
+      "CloseDate": "2024-07-12",
+      "Description": "Lost on price. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp181"
+      },
+      "AccountId": "@Acc001A76",
+      "Name": "Dovecote Engineering: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 11500,
+      "CloseDate": "2024-07-15",
+      "Description": "Completed in September 2024. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp182"
+      },
+      "AccountId": "@Acc001A78",
+      "Name": "Whimbrel Couriers: leadership programme",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 19500,
+      "CloseDate": "2024-07-16",
+      "Description": "Lost on price. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp183"
+      },
+      "AccountId": "@Acc001A72",
+      "Name": "Dogrose Brewing Co.: growth plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 21000,
+      "CloseDate": "2024-07-26",
+      "Description": "Lost on timing. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp184"
+      },
+      "AccountId": "@Acc001A47",
+      "Name": "Burnet Fitness Clubs: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 44000,
+      "CloseDate": "2024-07-29",
+      "Description": "Completed in October 2024. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp185"
+      },
+      "AccountId": "@Acc001A04",
+      "Name": "Cloudberry Haulage: expansion plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 45000,
+      "CloseDate": "2024-07-29",
+      "Description": "The client chose to do it in-house. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp186"
+      },
+      "AccountId": "@Acc001A61",
+      "Name": "Kingpost Leisure Centres: team structure review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 13500,
+      "CloseDate": "2024-08-05",
+      "Description": "Completed in October 2024. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp187"
+      },
+      "AccountId": "@Acc001A115",
+      "Name": "Bryony Outfitters: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 22000,
+      "CloseDate": "2024-08-09",
+      "Description": "Completed in October 2024. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp188"
+      },
+      "AccountId": "@Acc001A68",
+      "Name": "Basalt Farms: procurement review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 30500,
+      "CloseDate": "2024-08-12",
+      "Description": "Completed in October 2024. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp189"
+      },
+      "AccountId": "@Acc001A02",
+      "Name": "Bowline Textiles: brand repositioning",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 42500,
+      "CloseDate": "2024-08-12",
+      "Description": "Completed in November 2024. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp190"
+      },
+      "AccountId": "@Acc001A53",
+      "Name": "Hyssop Coaches: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 16500,
+      "CloseDate": "2024-08-12",
+      "Description": "Completed in October 2024. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp191"
+      },
+      "AccountId": "@Acc001A17",
+      "Name": "Tourmaline Ceramics: pricing review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 32500,
+      "CloseDate": "2024-08-14",
+      "Description": "Completed in October 2024. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp192"
+      },
+      "AccountId": "@Acc001A27",
+      "Name": "Moorhen Solar: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 13500,
+      "CloseDate": "2024-08-19",
+      "Description": "Completed in October 2024. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp193"
+      },
+      "AccountId": "@Acc001A23",
+      "Name": "Fulmar Hostels: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 59000,
+      "CloseDate": "2024-08-30",
+      "Description": "Completed in December 2024. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp194"
+      },
+      "AccountId": "@Acc001A131",
+      "Name": "Firecrest Builders: brand repositioning",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 47000,
+      "CloseDate": "2024-09-11",
+      "Description": "Lost to another firm. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp195"
+      },
+      "AccountId": "@Acc001A89",
+      "Name": "Garnet Inns: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 18000,
+      "CloseDate": "2024-09-16",
+      "Description": "Completed in November 2024. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp196"
+      },
+      "AccountId": "@Acc001A10",
+      "Name": "Lodestar Hardware: online sales plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 26000,
+      "CloseDate": "2024-09-16",
+      "Description": "Lost on timing. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp197"
+      },
+      "AccountId": "@Acc001A143",
+      "Name": "Thrift Facilities: pricing review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 17000,
+      "CloseDate": "2024-09-16",
+      "Description": "Lost on price. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp198"
+      },
+      "AccountId": "@Acc001A12",
+      "Name": "Yarrow Schools Trust: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 64500,
+      "CloseDate": "2024-09-17",
+      "Description": "Completed in January 2025. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp199"
+      },
+      "AccountId": "@Acc001A58",
+      "Name": "Godwit Water Co.: new markets plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 24500,
+      "CloseDate": "2024-09-20",
+      "Description": "Completed in November 2024. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp200"
+      },
+      "AccountId": "@Acc001A67",
+      "Name": "Sainfoin Kitchens: pricing review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 63000,
+      "CloseDate": "2024-09-20",
+      "Description": "Completed in January 2025. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp201"
+      },
+      "AccountId": "@Acc001A77",
+      "Name": "Whetstone Furniture: pricing review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 40000,
+      "CloseDate": "2024-09-26",
+      "Description": "Completed in December 2024. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp202"
+      },
+      "AccountId": "@Acc001A63",
+      "Name": "Bobbin Engineering: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 45500,
+      "CloseDate": "2024-09-30",
+      "Description": "Completed in December 2024. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp203"
+      },
+      "AccountId": "@Acc001A32",
+      "Name": "Saltbox Engineering: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 12500,
+      "CloseDate": "2024-09-30",
+      "Description": "Completed in November 2024. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp204"
+      },
+      "AccountId": "@Acc001A86",
+      "Name": "Silverweed Academy: growth plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 37500,
+      "CloseDate": "2024-10-02",
+      "Description": "Completed in December 2024. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp205"
+      },
+      "AccountId": "@Acc001A107",
+      "Name": "Wagtail Orchards: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 63500,
+      "CloseDate": "2024-10-07",
+      "Description": "Completed in January 2025. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp206"
+      },
+      "AccountId": "@Acc001A36",
+      "Name": "Dipper Metalworks: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 44000,
+      "CloseDate": "2024-10-14",
+      "Description": "Completed in January 2025. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp207"
+      },
+      "AccountId": "@Acc001A94",
+      "Name": "Yellowhammer Publishing: team structure review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 52500,
+      "CloseDate": "2024-10-14",
+      "Description": "Completed in January 2025. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp208"
+      },
+      "AccountId": "@Acc001A110",
+      "Name": "Nuthatch Foundation: growth plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 31500,
+      "CloseDate": "2024-10-21",
+      "Description": "The client chose to do it in-house. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp209"
+      },
+      "AccountId": "@Acc001A60",
+      "Name": "Redstart Energy: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 17500,
+      "CloseDate": "2024-10-21",
+      "Description": "Completed in December 2024. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp210"
+      },
+      "AccountId": "@Acc001A40",
+      "Name": "Goldenrod Coffee Roasters: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 25500,
+      "CloseDate": "2024-10-31",
+      "Description": "Completed in January 2025. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp211"
+      },
+      "AccountId": "@Acc001A41",
+      "Name": "Pennyroyal Marine: pricing review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 40000,
+      "CloseDate": "2024-10-31",
+      "Description": "Completed in January 2025. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp212"
+      },
+      "AccountId": "@Acc001A21",
+      "Name": "Quill Removals: supply chain review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 19000,
+      "CloseDate": "2024-11-04",
+      "Description": "Lost to another firm. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp213"
+      },
+      "AccountId": "@Acc001A15",
+      "Name": "Gimlet Freight: process review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 48500,
+      "CloseDate": "2024-11-06",
+      "Description": "Lost to another firm. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp214"
+      },
+      "AccountId": "@Acc001A59",
+      "Name": "Weathervane Clothing Co.: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 56500,
+      "CloseDate": "2024-11-11",
+      "Description": "Completed in February 2025. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp215"
+      },
+      "AccountId": "@Acc001A89",
+      "Name": "Garnet Inns: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 16500,
+      "CloseDate": "2024-11-15",
+      "Description": "Completed in January 2025. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp216"
+      },
+      "AccountId": "@Acc001A132",
+      "Name": "Halyard Academy: procurement review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 20000,
+      "CloseDate": "2024-11-18",
+      "Description": "Lost on timing. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp217"
+      },
+      "AccountId": "@Acc001A112",
+      "Name": "Lanyard Inns: rota review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 18000,
+      "CloseDate": "2024-11-19",
+      "Description": "Put on hold by the client. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp218"
+      },
+      "AccountId": "@Acc001A93",
+      "Name": "Bluebell Engineering: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 20500,
+      "CloseDate": "2024-11-22",
+      "Description": "Completed in January 2025. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp219"
+      },
+      "AccountId": "@Acc001A60",
+      "Name": "Redstart Energy: culture survey",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 38000,
+      "CloseDate": "2024-11-25",
+      "Description": "Lost on timing. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp220"
+      },
+      "AccountId": "@Acc001A87",
+      "Name": "Agate Haulage: team structure review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 33500,
+      "CloseDate": "2024-11-27",
+      "Description": "Lost on timing. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp221"
+      },
+      "AccountId": "@Acc001A16",
+      "Name": "Rosebay Facilities: expansion plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 22500,
+      "CloseDate": "2024-12-02",
+      "Description": "Lost to another firm. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp222"
+      },
+      "AccountId": "@Acc001A60",
+      "Name": "Redstart Energy: growth plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 75000,
+      "CloseDate": "2024-12-05",
+      "Description": "Completed in April 2025. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp223"
+      },
+      "AccountId": "@Acc001A100",
+      "Name": "Fieldfare Bookshops: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 32000,
+      "CloseDate": "2024-12-11",
+      "Description": "Completed in February 2025. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp224"
+      },
+      "AccountId": "@Acc001A36",
+      "Name": "Dipper Metalworks: new markets plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 42000,
+      "CloseDate": "2024-12-23",
+      "Description": "Lost on price. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp225"
+      },
+      "AccountId": "@Acc001A56",
+      "Name": "Moonwort Housing Trust: culture survey",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 39000,
+      "CloseDate": "2024-12-30",
+      "Description": "Completed in March 2025. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp226"
+      },
+      "AccountId": "@Acc001A57",
+      "Name": "Harebell Foundation: cost review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 37000,
+      "CloseDate": "2025-01-03",
+      "Description": "Completed in March 2025. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp227"
+      },
+      "AccountId": "@Acc001A85",
+      "Name": "Feldspar Clothing Co.: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 57000,
+      "CloseDate": "2025-01-06",
+      "Description": "Completed in April 2025. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp228"
+      },
+      "AccountId": "@Acc001A97",
+      "Name": "Lattice Farms: rota review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 46500,
+      "CloseDate": "2025-01-06",
+      "Description": "Put on hold by the client. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp229"
+      },
+      "AccountId": "@Acc001A99",
+      "Name": "Onyx Metalworks: culture survey",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 30500,
+      "CloseDate": "2025-01-06",
+      "Description": "Completed in March 2025. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp230"
+      },
+      "AccountId": "@Acc001A54",
+      "Name": "Turnstone Hotels: three-year plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 33000,
+      "CloseDate": "2025-01-06",
+      "Description": "Lost to another firm. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp231"
+      },
+      "AccountId": "@Acc001A149",
+      "Name": "Tinsmith Laundry Services: cost review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 30000,
+      "CloseDate": "2025-01-07",
+      "Description": "Put on hold by the client. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp232"
+      },
+      "AccountId": "@Acc001A106",
+      "Name": "Ashlar Schools Trust: team structure review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 25500,
+      "CloseDate": "2025-01-08",
+      "Description": "Completed in March 2025. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp233"
+      },
+      "AccountId": "@Acc001A104",
+      "Name": "Bunting Farms: team structure review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 14000,
+      "CloseDate": "2025-01-08",
+      "Description": "Completed in March 2025. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp234"
+      },
+      "AccountId": "@Acc001A09",
+      "Name": "Waxwing Logistics: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 43000,
+      "CloseDate": "2025-01-13",
+      "Description": "Completed in April 2025. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp235"
+      },
+      "AccountId": "@Acc001A108",
+      "Name": "Honesty Roofing: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 26500,
+      "CloseDate": "2025-01-14",
+      "Description": "Completed in March 2025. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp236"
+      },
+      "AccountId": "@Acc001A109",
+      "Name": "Bittern Sound: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 24000,
+      "CloseDate": "2025-01-15",
+      "Description": "Completed in March 2025. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp237"
+      },
+      "AccountId": "@Acc001A08",
+      "Name": "Trellis Fabrication: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 20500,
+      "CloseDate": "2025-01-15",
+      "Description": "Completed in March 2025. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp238"
+      },
+      "AccountId": "@Acc001A07",
+      "Name": "Foxtail Metalworks: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 20500,
+      "CloseDate": "2025-01-28",
+      "Description": "Completed in April 2025. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp239"
+      },
+      "AccountId": "@Acc001A103",
+      "Name": "Siskin Energy: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 23000,
+      "CloseDate": "2025-02-03",
+      "Description": "Completed in April 2025. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp240"
+      },
+      "AccountId": "@Acc001A82",
+      "Name": "Meadowsweet Dairy: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 13500,
+      "CloseDate": "2025-02-04",
+      "Description": "Completed in April 2025. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp241"
+      },
+      "AccountId": "@Acc001A34",
+      "Name": "Corncrake Home Stores: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 32000,
+      "CloseDate": "2025-02-05",
+      "Description": "Completed in April 2025. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp242"
+      },
+      "AccountId": "@Acc001A129",
+      "Name": "Clary Feeds: process review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 20500,
+      "CloseDate": "2025-02-10",
+      "Description": "Lost on price. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp243"
+      },
+      "AccountId": "@Acc001A95",
+      "Name": "Teasel Removals: culture survey",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 55000,
+      "CloseDate": "2025-02-13",
+      "Description": "Completed in May 2025. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp244"
+      },
+      "AccountId": "@Acc001A16",
+      "Name": "Rosebay Facilities: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 26500,
+      "CloseDate": "2025-02-24",
+      "Description": "Completed in May 2025. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp245"
+      },
+      "AccountId": "@Acc001A01",
+      "Name": "Cartwheel Bookshops: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 56000,
+      "CloseDate": "2025-02-25",
+      "Description": "Completed in June 2025. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp246"
+      },
+      "AccountId": "@Acc001A110",
+      "Name": "Nuthatch Foundation: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 30500,
+      "CloseDate": "2025-02-28",
+      "Description": "Completed in May 2025. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp247"
+      },
+      "AccountId": "@Acc001A20",
+      "Name": "Damson Foods: team structure review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 36500,
+      "CloseDate": "2025-03-03",
+      "Description": "Lost on timing. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp248"
+      },
+      "AccountId": "@Acc001A23",
+      "Name": "Fulmar Hostels: onboarding redesign",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 17500,
+      "CloseDate": "2025-03-03",
+      "Description": "Lost on price. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp249"
+      },
+      "AccountId": "@Acc001A09",
+      "Name": "Waxwing Logistics: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 29500,
+      "CloseDate": "2025-03-07",
+      "Description": "Completed in May 2025. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp250"
+      },
+      "AccountId": "@Acc001A80",
+      "Name": "Pintail Coaches: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 22500,
+      "CloseDate": "2025-03-17",
+      "Description": "Completed in May 2025. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp251"
+      },
+      "AccountId": "@Acc001A86",
+      "Name": "Silverweed Academy: procurement review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 28500,
+      "CloseDate": "2025-03-17",
+      "Description": "Lost on timing. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp252"
+      },
+      "AccountId": "@Acc001A34",
+      "Name": "Corncrake Home Stores: warehouse layout",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 59000,
+      "CloseDate": "2025-03-19",
+      "Description": "Completed in July 2025. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp253"
+      },
+      "AccountId": "@Acc001A43",
+      "Name": "Medlar Bookshops: rota review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 45500,
+      "CloseDate": "2025-03-26",
+      "Description": "Completed in June 2025. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp254"
+      },
+      "AccountId": "@Acc001A01",
+      "Name": "Cartwheel Bookshops: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 60000,
+      "CloseDate": "2025-03-28",
+      "Description": "Completed in July 2025. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp255"
+      },
+      "AccountId": "@Acc001A88",
+      "Name": "Peridot Dairy: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 17000,
+      "CloseDate": "2025-03-28",
+      "Description": "Completed in May 2025. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp256"
+      },
+      "AccountId": "@Acc001A29",
+      "Name": "Lapwing Theatres: expansion plan",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 51000,
+      "CloseDate": "2025-04-01",
+      "Description": "Lost to another firm. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp257"
+      },
+      "AccountId": "@Acc001A58",
+      "Name": "Godwit Water Co.: cost review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 40000,
+      "CloseDate": "2025-04-11",
+      "Description": "Completed in July 2025. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp258"
+      },
+      "AccountId": "@Acc001A117",
+      "Name": "Obsidian Print Works: brand repositioning",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 41500,
+      "CloseDate": "2025-04-14",
+      "Description": "Put on hold by the client. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp259"
+      },
+      "AccountId": "@Acc001A54",
+      "Name": "Turnstone Hotels: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 13500,
+      "CloseDate": "2025-04-14",
+      "Description": "Completed in June 2025. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp260"
+      },
+      "AccountId": "@Acc001A73",
+      "Name": "Hayloft Publishing: warehouse layout",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 42500,
+      "CloseDate": "2025-04-23",
+      "Description": "Put on hold by the client. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp261"
+      },
+      "AccountId": "@Acc001A33",
+      "Name": "Inkwell Venues: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 41000,
+      "CloseDate": "2025-04-23",
+      "Description": "Completed in July 2025. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp262"
+      },
+      "AccountId": "@Acc001A99",
+      "Name": "Onyx Metalworks: team structure review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 41500,
+      "CloseDate": "2025-04-23",
+      "Description": "Completed in July 2025. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp263"
+      },
+      "AccountId": "@Acc001A72",
+      "Name": "Dogrose Brewing Co.: brand repositioning",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 14000,
+      "CloseDate": "2025-04-25",
+      "Description": "Completed in June 2025. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp264"
+      },
+      "AccountId": "@Acc001A04",
+      "Name": "Cloudberry Haulage: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 17500,
+      "CloseDate": "2025-04-29",
+      "Description": "Completed in June 2025. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp265"
+      },
+      "AccountId": "@Acc001A58",
+      "Name": "Godwit Water Co.: leadership programme",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 24000,
+      "CloseDate": "2025-05-05",
+      "Description": "Lost on price. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp266"
+      },
+      "AccountId": "@Acc001A09",
+      "Name": "Waxwing Logistics: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 42000,
+      "CloseDate": "2025-05-07",
+      "Description": "Completed in August 2025. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp267"
+      },
+      "AccountId": "@Acc001A52",
+      "Name": "Avocet Kitchens: staffing model",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 26500,
+      "CloseDate": "2025-05-12",
+      "Description": "Completed in July 2025. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp268"
+      },
+      "AccountId": "@Acc001A124",
+      "Name": "Comfrey Foods: growth plan",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 36500,
+      "CloseDate": "2025-05-14",
+      "Description": "Put on hold by the client. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp269"
+      },
+      "AccountId": "@Acc001A84",
+      "Name": "Bilberry Engineering: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 16500,
+      "CloseDate": "2025-05-19",
+      "Description": "Completed in July 2025. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp270"
+      },
+      "AccountId": "@Acc001A116",
+      "Name": "Razorbill Climbing Centres: warehouse layout",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 29500,
+      "CloseDate": "2025-05-19",
+      "Description": "Lost on timing. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp271"
+      },
+      "AccountId": "@Acc001A103",
+      "Name": "Siskin Energy: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 43000,
+      "CloseDate": "2025-05-20",
+      "Description": "Completed in August 2025. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp272"
+      },
+      "AccountId": "@Acc001A53",
+      "Name": "Hyssop Coaches: rota review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 32000,
+      "CloseDate": "2025-05-26",
+      "Description": "Completed in August 2025. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp273"
+      },
+      "AccountId": "@Acc001A30",
+      "Name": "Cinnabar Builders: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 58500,
+      "CloseDate": "2025-06-06",
+      "Description": "Completed in September 2025. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp274"
+      },
+      "AccountId": "@Acc001A11",
+      "Name": "Lovage Events: leadership programme",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 44000,
+      "CloseDate": "2025-06-09",
+      "Description": "Lost on timing. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp275"
+      },
+      "AccountId": "@Acc001A144",
+      "Name": "Nightjar Furniture: pay and benefits review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 11500,
+      "CloseDate": "2025-06-13",
+      "Description": "Lost to another firm. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp276"
+      },
+      "AccountId": "@Acc001A101",
+      "Name": "Gannet Inns: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 32500,
+      "CloseDate": "2025-06-17",
+      "Description": "Completed in September 2025. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp277"
+      },
+      "AccountId": "@Acc001A65",
+      "Name": "Cranesbill Paving: culture survey",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 21500,
+      "CloseDate": "2025-07-10",
+      "Description": "Completed in September 2025. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp278"
+      },
+      "AccountId": "@Acc001A27",
+      "Name": "Moorhen Solar: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 16500,
+      "CloseDate": "2025-07-11",
+      "Description": "Completed in September 2025. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp279"
+      },
+      "AccountId": "@Acc001A74",
+      "Name": "Kittiwake Brewing Co.: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 78000,
+      "CloseDate": "2025-07-14",
+      "Description": "Completed in November 2025. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp280"
+      },
+      "AccountId": "@Acc001A55",
+      "Name": "Sorrel Events: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 45000,
+      "CloseDate": "2025-07-14",
+      "Description": "Completed in October 2025. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp281"
+      },
+      "AccountId": "@Acc001A71",
+      "Name": "Tinderbox Hotels: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 45000,
+      "CloseDate": "2025-07-14",
+      "Description": "Completed in October 2025. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp282"
+      },
+      "AccountId": "@Acc001A62",
+      "Name": "Ropewalk Joinery: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 31000,
+      "CloseDate": "2025-07-16",
+      "Description": "Completed in September 2025. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp283"
+      },
+      "AccountId": "@Acc001A59",
+      "Name": "Weathervane Clothing Co.: warehouse layout",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 22000,
+      "CloseDate": "2025-07-16",
+      "Description": "Completed in September 2025. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp284"
+      },
+      "AccountId": "@Acc001A97",
+      "Name": "Lattice Farms: new markets plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 17000,
+      "CloseDate": "2025-07-21",
+      "Description": "Completed in September 2025. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp285"
+      },
+      "AccountId": "@Acc001A64",
+      "Name": "Elderberry Sound: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 26500,
+      "CloseDate": "2025-07-22",
+      "Description": "Completed in October 2025. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp286"
+      },
+      "AccountId": "@Acc001A96",
+      "Name": "Sweetgale Sound: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 26500,
+      "CloseDate": "2025-07-23",
+      "Description": "Completed in October 2025. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp287"
+      },
+      "AccountId": "@Acc001A50",
+      "Name": "Treecreeper Feeds: new markets plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 56500,
+      "CloseDate": "2025-07-25",
+      "Description": "Completed in November 2025. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp288"
+      },
+      "AccountId": "@Acc001A56",
+      "Name": "Moonwort Housing Trust: procurement review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 11000,
+      "CloseDate": "2025-07-28",
+      "Description": "Completed in September 2025. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp289"
+      },
+      "AccountId": "@Acc001A37",
+      "Name": "Beryl Dairy: cost review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 53000,
+      "CloseDate": "2025-07-29",
+      "Description": "Completed in November 2025. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp290"
+      },
+      "AccountId": "@Acc001A69",
+      "Name": "Fennick Metalworks: pricing review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 30500,
+      "CloseDate": "2025-08-04",
+      "Description": "Completed in October 2025. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp291"
+      },
+      "AccountId": "@Acc001A93",
+      "Name": "Bluebell Engineering: culture survey",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 46500,
+      "CloseDate": "2025-08-07",
+      "Description": "The client chose to do it in-house. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp292"
+      },
+      "AccountId": "@Acc001A80",
+      "Name": "Pintail Coaches: process review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 13500,
+      "CloseDate": "2025-08-14",
+      "Description": "Lost on timing. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp293"
+      },
+      "AccountId": "@Acc001A51",
+      "Name": "Celandine Couriers: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 23500,
+      "CloseDate": "2025-09-01",
+      "Description": "Completed in November 2025. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp294"
+      },
+      "AccountId": "@Acc001A43",
+      "Name": "Medlar Bookshops: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 14000,
+      "CloseDate": "2025-09-03",
+      "Description": "Completed in November 2025. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp295"
+      },
+      "AccountId": "@Acc001A01",
+      "Name": "Cartwheel Bookshops: scheduling review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 27500,
+      "CloseDate": "2025-09-11",
+      "Description": "The client chose to do it in-house. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp296"
+      },
+      "AccountId": "@Acc001A30",
+      "Name": "Cinnabar Builders: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 39500,
+      "CloseDate": "2025-09-12",
+      "Description": "Completed in December 2025. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp297"
+      },
+      "AccountId": "@Acc001A26",
+      "Name": "Chiffchaff Hostels: new markets plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 16500,
+      "CloseDate": "2025-09-15",
+      "Description": "Completed in November 2025. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp298"
+      },
+      "AccountId": "@Acc001A14",
+      "Name": "Linchpin Foundation: pricing review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 98500,
+      "CloseDate": "2025-09-17",
+      "Description": "Completed in February 2026. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp299"
+      },
+      "AccountId": "@Acc001A108",
+      "Name": "Honesty Roofing: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 20000,
+      "CloseDate": "2025-09-25",
+      "Description": "Completed in November 2025. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp300"
+      },
+      "AccountId": "@Acc001A40",
+      "Name": "Goldenrod Coffee Roasters: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 52000,
+      "CloseDate": "2025-09-29",
+      "Description": "Completed in January 2026. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp301"
+      },
+      "AccountId": "@Acc001A33",
+      "Name": "Inkwell Venues: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 41000,
+      "CloseDate": "2025-10-06",
+      "Description": "Completed in December 2025. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp302"
+      },
+      "AccountId": "@Acc001A42",
+      "Name": "Vetch Builders: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 43000,
+      "CloseDate": "2025-10-06",
+      "Description": "Completed in January 2026. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp303"
+      },
+      "AccountId": "@Acc001A43",
+      "Name": "Medlar Bookshops: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 21500,
+      "CloseDate": "2025-10-10",
+      "Description": "Completed in December 2025. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp304"
+      },
+      "AccountId": "@Acc001A62",
+      "Name": "Ropewalk Joinery: growth plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 18500,
+      "CloseDate": "2025-10-20",
+      "Description": "Completed in December 2025. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp305"
+      },
+      "AccountId": "@Acc001A71",
+      "Name": "Tinderbox Hotels: culture survey",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 16500,
+      "CloseDate": "2025-10-29",
+      "Description": "Lost to another firm. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp306"
+      },
+      "AccountId": "@Acc001A11",
+      "Name": "Lovage Events: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 20500,
+      "CloseDate": "2025-11-24",
+      "Description": "Completed in January 2026. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp307"
+      },
+      "AccountId": "@Acc001A96",
+      "Name": "Sweetgale Sound: pay and benefits review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 28500,
+      "CloseDate": "2025-11-24",
+      "Description": "Lost to another firm. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp308"
+      },
+      "AccountId": "@Acc001A145",
+      "Name": "Kestrel Couriers: pay and benefits review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 28000,
+      "CloseDate": "2025-11-28",
+      "Description": "The client chose to do it in-house. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp309"
+      },
+      "AccountId": "@Acc001A104",
+      "Name": "Bunting Farms: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 45500,
+      "CloseDate": "2025-12-08",
+      "Description": "Completed in March 2026. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp310"
+      },
+      "AccountId": "@Acc001A08",
+      "Name": "Trellis Fabrication: staffing model",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 35500,
+      "CloseDate": "2025-12-18",
+      "Description": "Lost to another firm. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp311"
+      },
+      "AccountId": "@Acc001A38",
+      "Name": "Ouzel Bookshops: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 50000,
+      "CloseDate": "2025-12-29",
+      "Description": "Completed in April 2026. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp312"
+      },
+      "AccountId": "@Acc001A28",
+      "Name": "Petrel Bakeries: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 34500,
+      "CloseDate": "2026-01-05",
+      "Description": "Completed in March 2026. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp313"
+      },
+      "AccountId": "@Acc001A78",
+      "Name": "Whimbrel Couriers: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 48500,
+      "CloseDate": "2026-01-08",
+      "Description": "Completed in April 2026. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp314"
+      },
+      "AccountId": "@Acc001A107",
+      "Name": "Wagtail Orchards: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 22500,
+      "CloseDate": "2026-01-13",
+      "Description": "Completed in March 2026. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp315"
+      },
+      "AccountId": "@Acc001A90",
+      "Name": "Whitethroat Packaging: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 34500,
+      "CloseDate": "2026-01-19",
+      "Description": "Completed in April 2026. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp316"
+      },
+      "AccountId": "@Acc001A46",
+      "Name": "Sweetbriar Solar: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 46000,
+      "CloseDate": "2026-01-29",
+      "Description": "Completed in April 2026. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp317"
+      },
+      "AccountId": "@Acc001A21",
+      "Name": "Quill Removals: staffing model",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 31000,
+      "CloseDate": "2026-01-30",
+      "Description": "Completed in April 2026. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp318"
+      },
+      "AccountId": "@Acc001A139",
+      "Name": "Rockrose Sound: acquisition review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 31000,
+      "CloseDate": "2026-02-06",
+      "Description": "Lost to another firm. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp319"
+      },
+      "AccountId": "@Acc001A111",
+      "Name": "Quince Metalworks: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 36000,
+      "CloseDate": "2026-02-12",
+      "Description": "Completed in May 2026. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp320"
+      },
+      "AccountId": "@Acc001A109",
+      "Name": "Bittern Sound: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 44000,
+      "CloseDate": "2026-02-16",
+      "Description": "Completed in May 2026. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp321"
+      },
+      "AccountId": "@Acc001A84",
+      "Name": "Bilberry Engineering: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 31000,
+      "CloseDate": "2026-02-17",
+      "Description": "Completed in May 2026. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp322"
+      },
+      "AccountId": "@Acc001A87",
+      "Name": "Agate Haulage: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 42000,
+      "CloseDate": "2026-02-23",
+      "Description": "Completed in May 2026. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp323"
+      },
+      "AccountId": "@Acc001A68",
+      "Name": "Basalt Farms: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 63000,
+      "CloseDate": "2026-02-23",
+      "Description": "Completed in June 2026. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp324"
+      },
+      "AccountId": "@Acc001A137",
+      "Name": "Hazelnut Marine: staffing model",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 26000,
+      "CloseDate": "2026-02-27",
+      "Description": "The client chose to do it in-house. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp325"
+      },
+      "AccountId": "@Acc001A40",
+      "Name": "Goldenrod Coffee Roasters: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 23000,
+      "CloseDate": "2026-03-04",
+      "Description": "Completed in May 2026. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp326"
+      },
+      "AccountId": "@Acc001A17",
+      "Name": "Tourmaline Ceramics: staffing model",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 56500,
+      "CloseDate": "2026-03-06",
+      "Description": "Completed in June 2026. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp327"
+      },
+      "AccountId": "@Acc001A51",
+      "Name": "Celandine Couriers: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 51000,
+      "CloseDate": "2026-03-16",
+      "Description": "Completed in June 2026. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp328"
+      },
+      "AccountId": "@Acc001A71",
+      "Name": "Tinderbox Hotels: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 12000,
+      "CloseDate": "2026-03-19",
+      "Description": "Completed in May 2026. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp329"
+      },
+      "AccountId": "@Acc001A109",
+      "Name": "Bittern Sound: online sales plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 49500,
+      "CloseDate": "2026-03-23",
+      "Description": "Put on hold by the client. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp330"
+      },
+      "AccountId": "@Acc001A63",
+      "Name": "Bobbin Engineering: pricing review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 43500,
+      "CloseDate": "2026-03-30",
+      "Description": "Completed in June 2026. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp331"
+      },
+      "AccountId": "@Acc001A64",
+      "Name": "Elderberry Sound: brand repositioning",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 56500,
+      "CloseDate": "2026-03-30",
+      "Description": "Lost to another firm. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp332"
+      },
+      "AccountId": "@Acc001A96",
+      "Name": "Sweetgale Sound: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 41500,
+      "CloseDate": "2026-03-30",
+      "Description": "Completed in June 2026. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp333"
+      },
+      "AccountId": "@Acc001A49",
+      "Name": "Redpoll Coaches: expansion plan",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 35000,
+      "CloseDate": "2026-03-31",
+      "Description": "The client chose to do it in-house. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp334"
+      },
+      "AccountId": "@Acc001A113",
+      "Name": "Plover Learning Trust: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 58000,
+      "CloseDate": "2026-04-01",
+      "Description": "Completed in July 2026. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp335"
+      },
+      "AccountId": "@Acc001A75",
+      "Name": "Spindle Climbing Centres: culture survey",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 34000,
+      "CloseDate": "2026-04-03",
+      "Description": "Lost on timing. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp336"
+      },
+      "AccountId": "@Acc001A115",
+      "Name": "Bryony Outfitters: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 37500,
+      "CloseDate": "2026-04-17",
+      "Description": "Completed in July 2026. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp337"
+      },
+      "AccountId": "@Acc001A77",
+      "Name": "Whetstone Furniture: pay and benefits review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 87000,
+      "CloseDate": "2026-04-20",
+      "Description": "The client chose to do it in-house. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp338"
+      },
+      "AccountId": "@Acc001A52",
+      "Name": "Avocet Kitchens: acquisition review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 14000,
+      "CloseDate": "2026-04-23",
+      "Description": "Completed in June 2026. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp339"
+      },
+      "AccountId": "@Acc001A73",
+      "Name": "Hayloft Publishing: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 45000,
+      "CloseDate": "2026-05-04",
+      "Description": "Completed in August 2026. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp340"
+      },
+      "AccountId": "@Acc001A47",
+      "Name": "Burnet Fitness Clubs: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 46000,
+      "CloseDate": "2026-05-05",
+      "Description": "Completed in August 2026. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp341"
+      },
+      "AccountId": "@Acc001A110",
+      "Name": "Nuthatch Foundation: rota review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 19500,
+      "CloseDate": "2026-05-08",
+      "Description": "Completed in July 2026. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp342"
+      },
+      "AccountId": "@Acc001A92",
+      "Name": "Hornbeam Home Stores: warehouse layout",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 36000,
+      "CloseDate": "2026-05-18",
+      "Description": "Completed in August 2026. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp343"
+      },
+      "AccountId": "@Acc001A52",
+      "Name": "Avocet Kitchens: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 25000,
+      "CloseDate": "2026-05-29",
+      "Description": "Completed in August 2026. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp344"
+      },
+      "AccountId": "@Acc001A128",
+      "Name": "Mica Water Co.: rota review",
+      "StageName": "Closed Lost",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 48500,
+      "CloseDate": "2026-05-29",
+      "Description": "Lost on price. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp345"
+      },
+      "AccountId": "@Acc001A59",
+      "Name": "Weathervane Clothing Co.: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 58500,
+      "CloseDate": "2026-06-01",
+      "Description": "Completed in September 2026. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp346"
+      },
+      "AccountId": "@Acc001A66",
+      "Name": "Speedwell Venues: warehouse layout",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 29000,
+      "CloseDate": "2026-06-12",
+      "Description": "Lost on timing. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp347"
+      },
+      "AccountId": "@Acc001A66",
+      "Name": "Speedwell Venues: brand repositioning",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 34500,
+      "CloseDate": "2026-06-15",
+      "Description": "Completed in September 2026. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp348"
+      },
+      "AccountId": "@Acc001A71",
+      "Name": "Tinderbox Hotels: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 12500,
+      "CloseDate": "2026-06-15",
+      "Description": "Completed in August 2026. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp349"
+      },
+      "AccountId": "@Acc001A48",
+      "Name": "Plumbline Learning Trust: procurement review",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 38000,
+      "CloseDate": "2026-06-18",
+      "Description": "The client chose to do it in-house. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp350"
+      },
+      "AccountId": "@Acc001A86",
+      "Name": "Silverweed Academy: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 15500,
+      "CloseDate": "2026-07-02",
+      "Description": "Completed in August 2026. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp351"
+      },
+      "AccountId": "@Acc001A78",
+      "Name": "Whimbrel Couriers: pricing review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 47500,
+      "CloseDate": "2026-07-15",
+      "Description": "Completed in October 2026. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp352"
+      },
+      "AccountId": "@Acc001A105",
+      "Name": "Feverfew Cinemas: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 32500,
+      "CloseDate": "2026-07-20",
+      "Description": "Completed in October 2026. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp353"
+      },
+      "AccountId": "@Acc001A94",
+      "Name": "Yellowhammer Publishing: cost review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 63500,
+      "CloseDate": "2026-08-03",
+      "Description": "Completed in November 2026. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp354"
+      },
+      "AccountId": "@Acc001A101",
+      "Name": "Gannet Inns: brand repositioning",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 30000,
+      "CloseDate": "2026-08-17",
+      "Description": "Completed in October 2026. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp355"
+      },
+      "AccountId": "@Acc001A102",
+      "Name": "Tiller Couriers: brand repositioning",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 27000,
+      "CloseDate": "2026-08-18",
+      "Description": "Lost to another firm. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp356"
+      },
+      "AccountId": "@Acc001A94",
+      "Name": "Yellowhammer Publishing: quality programme",
+      "StageName": "Closed Lost",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 35500,
+      "CloseDate": "2026-08-20",
+      "Description": "Lost on timing. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp357"
+      },
+      "AccountId": "@Acc001A44",
+      "Name": "Alder Publishing: online sales plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 54000,
+      "CloseDate": "2026-09-14",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp358"
+      },
+      "AccountId": "@Acc001A18",
+      "Name": "Jasper Hardware: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 47000,
+      "CloseDate": "2026-09-18",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp359"
+      },
+      "AccountId": "@Acc001A28",
+      "Name": "Petrel Bakeries: pricing review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 49000,
+      "CloseDate": "2026-09-21",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp360"
+      },
+      "AccountId": "@Acc001A42",
+      "Name": "Vetch Builders: new markets plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 37000,
+      "CloseDate": "2026-09-30",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp361"
+      },
+      "AccountId": "@Acc001A07",
+      "Name": "Foxtail Metalworks: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 32000,
+      "CloseDate": "2026-10-07",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp362"
+      },
+      "AccountId": "@Acc001A03",
+      "Name": "Burdock Garden Centres: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 23000,
+      "CloseDate": "2026-10-12",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp363"
+      },
+      "AccountId": "@Acc001A25",
+      "Name": "Marjoram Garden Centres: growth plan",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 65500,
+      "CloseDate": "2026-10-12",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp364"
+      },
+      "AccountId": "@Acc001A27",
+      "Name": "Moorhen Solar: new markets plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 23500,
+      "CloseDate": "2026-10-12",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp365"
+      },
+      "AccountId": "@Acc001A35",
+      "Name": "Capstan Grocers: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 36000,
+      "CloseDate": "2026-10-14",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp366"
+      },
+      "AccountId": "@Acc001A19",
+      "Name": "Millrace Clothing Co.: rota review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 37500,
+      "CloseDate": "2026-10-15",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp367"
+      },
+      "AccountId": "@Acc001A02",
+      "Name": "Bowline Textiles: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 13500,
+      "CloseDate": "2026-10-19",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp368"
+      },
+      "AccountId": "@Acc001A15",
+      "Name": "Gimlet Freight: rota review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 53500,
+      "CloseDate": "2026-10-19",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp369"
+      },
+      "AccountId": "@Acc001A45",
+      "Name": "Lantern Home Stores: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 18500,
+      "CloseDate": "2026-10-19",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp370"
+      },
+      "AccountId": "@Acc001A29",
+      "Name": "Lapwing Theatres: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 37000,
+      "CloseDate": "2026-10-19",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp371"
+      },
+      "AccountId": "@Acc001A41",
+      "Name": "Pennyroyal Marine: quality programme",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 31500,
+      "CloseDate": "2026-10-19",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp372"
+      },
+      "AccountId": "@Acc001A39",
+      "Name": "Rudder Builders: supply chain review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 61500,
+      "CloseDate": "2026-10-19",
+      "Description": "In progress, due to finish in February 2027. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp373"
+      },
+      "AccountId": "@Acc001A12",
+      "Name": "Yarrow Schools Trust: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 60000,
+      "CloseDate": "2026-10-19",
+      "Description": "In progress, due to finish in February 2027. Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp374"
+      },
+      "AccountId": "@Acc001A22",
+      "Name": "Mainsail Inns: procurement review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 14500,
+      "CloseDate": "2026-10-22",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp375"
+      },
+      "AccountId": "@Acc001A33",
+      "Name": "Inkwell Venues: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 43500,
+      "CloseDate": "2026-10-26",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp376"
+      },
+      "AccountId": "@Acc001A31",
+      "Name": "Mallow Studios: quality programme",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 43000,
+      "CloseDate": "2026-10-26",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp377"
+      },
+      "AccountId": "@Acc001A21",
+      "Name": "Quill Removals: procurement review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 17500,
+      "CloseDate": "2026-10-26",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp378"
+      },
+      "AccountId": "@Acc001A05",
+      "Name": "Sundial Leisure Centres: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 31000,
+      "CloseDate": "2026-10-27",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp379"
+      },
+      "AccountId": "@Acc001A14",
+      "Name": "Linchpin Foundation: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 129000,
+      "CloseDate": "2026-10-28",
+      "Description": "In progress, due to finish in April 2027. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp380"
+      },
+      "AccountId": "@Acc001A16",
+      "Name": "Rosebay Facilities: warehouse layout",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 33500,
+      "CloseDate": "2026-10-28",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp381"
+      },
+      "AccountId": "@Acc001A11",
+      "Name": "Lovage Events: rota review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 38500,
+      "CloseDate": "2026-11-02",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp382"
+      },
+      "AccountId": "@Acc001A26",
+      "Name": "Chiffchaff Hostels: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 11500,
+      "CloseDate": "2026-11-04",
+      "Description": "In progress, due to finish in December 2026. Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp383"
+      },
+      "AccountId": "@Acc001A09",
+      "Name": "Waxwing Logistics: new markets plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 38500,
+      "CloseDate": "2026-11-05",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp384"
+      },
+      "AccountId": "@Acc001A08",
+      "Name": "Trellis Fabrication: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 29000,
+      "CloseDate": "2026-11-06",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp385"
+      },
+      "AccountId": "@Acc001A36",
+      "Name": "Dipper Metalworks: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 45000,
+      "CloseDate": "2026-11-09",
+      "Description": "In progress, due to finish in February 2027. Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp386"
+      },
+      "AccountId": "@Acc001A23",
+      "Name": "Fulmar Hostels: process review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 17000,
+      "CloseDate": "2026-11-09",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp387"
+      },
+      "AccountId": "@Acc001A24",
+      "Name": "Malachite Home Stores: workflow redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 14000,
+      "CloseDate": "2026-11-09",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp388"
+      },
+      "AccountId": "@Acc001A43",
+      "Name": "Medlar Bookshops: brand repositioning",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 45000,
+      "CloseDate": "2026-11-09",
+      "Description": "In progress, due to finish in February 2027. Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp389"
+      },
+      "AccountId": "@Acc001A38",
+      "Name": "Ouzel Bookshops: expansion plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 33500,
+      "CloseDate": "2026-11-09",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp390"
+      },
+      "AccountId": "@Acc001A32",
+      "Name": "Saltbox Engineering: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 28500,
+      "CloseDate": "2026-11-09",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp391"
+      },
+      "AccountId": "@Acc001A17",
+      "Name": "Tourmaline Ceramics: onboarding redesign",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 59000,
+      "CloseDate": "2026-11-09",
+      "Description": "In progress, due to finish in February 2027. Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp392"
+      },
+      "AccountId": "@Acc001A37",
+      "Name": "Beryl Dairy: quality programme",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 47500,
+      "CloseDate": "2026-11-10",
+      "Description": "In progress, due to finish in February 2027. Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp393"
+      },
+      "AccountId": "@Acc001A34",
+      "Name": "Corncrake Home Stores: roles and grades review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 17500,
+      "CloseDate": "2026-11-10",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp394"
+      },
+      "AccountId": "@Acc001A40",
+      "Name": "Goldenrod Coffee Roasters: pay and benefits review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 20500,
+      "CloseDate": "2026-11-10",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp395"
+      },
+      "AccountId": "@Acc001A04",
+      "Name": "Cloudberry Haulage: leadership programme",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 13000,
+      "CloseDate": "2026-11-11",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp396"
+      },
+      "AccountId": "@Acc001A13",
+      "Name": "Quartz Leisure Centres: three-year plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 19500,
+      "CloseDate": "2026-11-12",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp397"
+      },
+      "AccountId": "@Acc001A06",
+      "Name": "Linnet Packaging: scheduling review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 20500,
+      "CloseDate": "2026-11-13",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp398"
+      },
+      "AccountId": "@Acc001A20",
+      "Name": "Damson Foods: rota review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 47000,
+      "CloseDate": "2026-11-16",
+      "Description": "In progress, due to finish in February 2027. Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp399"
+      },
+      "AccountId": "@Acc001A01",
+      "Name": "Cartwheel Bookshops: procurement review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 37000,
+      "CloseDate": "2026-11-17",
+      "Description": "In progress, due to finish in February 2027. Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp400"
+      },
+      "AccountId": "@Acc001A10",
+      "Name": "Lodestar Hardware: growth plan",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 12500,
+      "CloseDate": "2026-11-17",
+      "Description": "In progress, due to finish in January 2027. Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp401"
+      },
+      "AccountId": "@Acc001A30",
+      "Name": "Cinnabar Builders: procurement review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 41500,
+      "CloseDate": "2026-11-20",
+      "Description": "In progress, due to finish in February 2027. Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp402"
+      },
+      "AccountId": "@Acc001A138",
+      "Name": "Cowslip Fitness Clubs: workflow redesign",
+      "StageName": "Needs Analysis",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 44000,
+      "CloseDate": "2026-12-10",
+      "NextStep": "Run the scoping workshop on December 15, 2026",
+      "Description": "Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp403"
+      },
+      "AccountId": "@Acc001A140",
+      "Name": "Sextant Catering: pricing review",
+      "StageName": "Needs Analysis",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 21500,
+      "CloseDate": "2026-12-14",
+      "NextStep": "Run the scoping workshop on December 3, 2026",
+      "Description": "Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp404"
+      },
+      "AccountId": "@Acc001A141",
+      "Name": "Guillemot Laundry Services: expansion plan",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 28500,
+      "CloseDate": "2026-12-17",
+      "NextStep": "Send the proposal by December 7, 2026",
+      "Description": "Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp405"
+      },
+      "AccountId": "@Acc001A136",
+      "Name": "Emberly Shipping: pricing review",
+      "StageName": "Prospecting",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 24500,
+      "CloseDate": "2026-12-18",
+      "NextStep": "Book a discovery call with Milan Larsen",
+      "Description": "Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp406"
+      },
+      "AccountId": "@Acc001A30",
+      "Name": "Cinnabar Builders: rota review",
+      "StageName": "Qualification",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 22000,
+      "CloseDate": "2026-12-21",
+      "NextStep": "Confirm the budget and timing with Magnus Falk",
+      "Description": "Lead partner: Pania Olsen."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp407"
+      },
+      "AccountId": "@Acc001A123",
+      "Name": "Chervil Bakeries: onboarding redesign",
+      "StageName": "Needs Analysis",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 44500,
+      "CloseDate": "2026-12-22",
+      "NextStep": "Run the scoping workshop on December 4, 2026",
+      "Description": "Lead partner: Alba Haas."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp408"
+      },
+      "AccountId": "@Acc001A20",
+      "Name": "Damson Foods: warehouse layout",
+      "StageName": "Negotiation/Review",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 43500,
+      "CloseDate": "2026-12-28",
+      "NextStep": "Agree the final scope and fee by December 8, 2026",
+      "Description": "Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp409"
+      },
+      "AccountId": "@Acc001A117",
+      "Name": "Obsidian Print Works: supply chain review",
+      "StageName": "Prospecting",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 50000,
+      "CloseDate": "2027-01-04",
+      "NextStep": "Book a discovery call with Hector Cole",
+      "Description": "Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp410"
+      },
+      "AccountId": "@Acc001A23",
+      "Name": "Fulmar Hostels: rota review",
+      "StageName": "Qualification",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 41000,
+      "CloseDate": "2027-01-07",
+      "NextStep": "Confirm the budget and timing with Freya Weber",
+      "Description": "Lead partner: Dominic Obi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp411"
+      },
+      "AccountId": "@Acc001A116",
+      "Name": "Razorbill Climbing Centres: leadership programme",
+      "StageName": "Prospecting",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 37500,
+      "CloseDate": "2027-01-07",
+      "NextStep": "Book a discovery call with Emil Kemp",
+      "Description": "Lead partner: Aaron Tran."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp412"
+      },
+      "AccountId": "@Acc001A04",
+      "Name": "Cloudberry Haulage: supply chain review",
+      "StageName": "Negotiation/Review",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 40000,
+      "CloseDate": "2027-01-11",
+      "NextStep": "Agree the final scope and fee by December 16, 2026",
+      "Description": "Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp413"
+      },
+      "AccountId": "@Acc001A150",
+      "Name": "Sandpiper Fabrication: expansion plan",
+      "StageName": "Qualification",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 35000,
+      "CloseDate": "2027-01-11",
+      "NextStep": "Confirm the budget and timing with Anton Vance",
+      "Description": "Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp414"
+      },
+      "AccountId": "@Acc001A120",
+      "Name": "Wheelwright Paving: acquisition review",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 33500,
+      "CloseDate": "2027-01-12",
+      "NextStep": "Send the proposal by December 9, 2026",
+      "Description": "Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp415"
+      },
+      "AccountId": "@Acc001A132",
+      "Name": "Halyard Academy: supply chain review",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 27500,
+      "CloseDate": "2027-01-15",
+      "NextStep": "Send the proposal by December 7, 2026",
+      "Description": "Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp416"
+      },
+      "AccountId": "@Acc001A128",
+      "Name": "Mica Water Co.: staffing model",
+      "StageName": "Qualification",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 93000,
+      "CloseDate": "2027-01-18",
+      "NextStep": "Confirm the budget and timing with Kamal Fitzgerald",
+      "Description": "Lead partner: Ravi Ribeiro."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp417"
+      },
+      "AccountId": "@Acc001A127",
+      "Name": "Tansy Schools Trust: scheduling review",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 62000,
+      "CloseDate": "2027-01-18",
+      "NextStep": "Send the proposal by December 3, 2026",
+      "Description": "Lead partner: Xavier Vance."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp418"
+      },
+      "AccountId": "@Acc001A142",
+      "Name": "Dunlin Studios: brand repositioning",
+      "StageName": "Negotiation/Review",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 25500,
+      "CloseDate": "2027-01-20",
+      "NextStep": "Agree the final scope and fee by December 7, 2026",
+      "Description": "Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp419"
+      },
+      "AccountId": "@Acc001A124",
+      "Name": "Comfrey Foods: online sales plan",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 90000,
+      "CloseDate": "2027-01-25",
+      "NextStep": "Send the proposal by December 7, 2026",
+      "Description": "Lead partner: Nadim Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp420"
+      },
+      "AccountId": "@Acc001A135",
+      "Name": "Pewter Paving: quality programme",
+      "StageName": "Needs Analysis",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 19000,
+      "CloseDate": "2027-01-25",
+      "NextStep": "Run the scoping workshop on December 3, 2026",
+      "Description": "Lead partner: Ivan Hoffmann."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp421"
+      },
+      "AccountId": "@Acc001A133",
+      "Name": "Rowan Textiles: rota review",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 57500,
+      "CloseDate": "2027-01-26",
+      "NextStep": "Send the proposal by December 7, 2026",
+      "Description": "Lead partner: Hector Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp422"
+      },
+      "AccountId": "@Acc001A13",
+      "Name": "Quartz Leisure Centres: leadership programme",
+      "StageName": "Negotiation/Review",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 52500,
+      "CloseDate": "2027-02-01",
+      "NextStep": "Agree the final scope and fee by December 9, 2026",
+      "Description": "Lead partner: Juno Santos."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp423"
+      },
+      "AccountId": "@Acc001A122",
+      "Name": "Slate Clothing Co.: warehouse layout",
+      "StageName": "Negotiation/Review",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 14000,
+      "CloseDate": "2027-02-01",
+      "NextStep": "Agree the final scope and fee by December 8, 2026",
+      "Description": "Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp424"
+      },
+      "AccountId": "@Acc001A08",
+      "Name": "Trellis Fabrication: pricing review",
+      "StageName": "Needs Analysis",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 19500,
+      "CloseDate": "2027-02-01",
+      "NextStep": "Run the scoping workshop on December 14, 2026",
+      "Description": "Lead partner: Felipe Palmer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp425"
+      },
+      "AccountId": "@Acc001A33",
+      "Name": "Inkwell Venues: scheduling review",
+      "StageName": "Needs Analysis",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 33000,
+      "CloseDate": "2027-02-03",
+      "NextStep": "Run the scoping workshop on December 15, 2026",
+      "Description": "Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp426"
+      },
+      "AccountId": "@Acc001A06",
+      "Name": "Linnet Packaging: pricing review",
+      "StageName": "Negotiation/Review",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 27000,
+      "CloseDate": "2027-02-12",
+      "NextStep": "Agree the final scope and fee by December 16, 2026",
+      "Description": "Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp427"
+      },
+      "AccountId": "@Acc001A121",
+      "Name": "Starwort Plant Nurseries: staffing model",
+      "StageName": "Negotiation/Review",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 38000,
+      "CloseDate": "2027-02-12",
+      "NextStep": "Agree the final scope and fee by December 14, 2026",
+      "Description": "Lead partner: Jade Walsh."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp428"
+      },
+      "AccountId": "@Acc001A134",
+      "Name": "Cormorant Cleaning Co.: process review",
+      "StageName": "Qualification",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 33000,
+      "CloseDate": "2027-02-15",
+      "NextStep": "Confirm the budget and timing with Emil Pereira",
+      "Description": "Lead partner: Yusuf Leclerc."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp429"
+      },
+      "AccountId": "@Acc001A118",
+      "Name": "Wintergreen Events: pricing review",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 46000,
+      "CloseDate": "2027-02-15",
+      "NextStep": "Send the proposal by December 1, 2026",
+      "Description": "Lead partner: Kamal Zeller."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp430"
+      },
+      "AccountId": "@Acc001A147",
+      "Name": "Campion Marine: online sales plan",
+      "StageName": "Qualification",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 44500,
+      "CloseDate": "2027-02-16",
+      "NextStep": "Confirm the budget and timing with Emil Kovac",
+      "Description": "Lead partner: Adaeze Engel."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp431"
+      },
+      "AccountId": "@Acc001A139",
+      "Name": "Rockrose Sound: workflow redesign",
+      "StageName": "Prospecting",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 19000,
+      "CloseDate": "2027-02-18",
+      "NextStep": "Book a discovery call with Uma Olsen",
+      "Description": "Lead partner: Yusuf Strand."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp432"
+      },
+      "AccountId": "@Acc001A130",
+      "Name": "Waterwheel Textiles: expansion plan",
+      "StageName": "Negotiation/Review",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 24500,
+      "CloseDate": "2027-02-22",
+      "NextStep": "Agree the final scope and fee by December 10, 2026",
+      "Description": "Lead partner: Farah Eklund."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp433"
+      },
+      "AccountId": "@Acc001A35",
+      "Name": "Capstan Grocers: supply chain review",
+      "StageName": "Prospecting",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 39500,
+      "CloseDate": "2027-02-24",
+      "NextStep": "Book a discovery call with Elias Hayes",
+      "Description": "Lead partner: Soren Adeyemi."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp434"
+      },
+      "AccountId": "@Acc001A01",
+      "Name": "Cartwheel Bookshops: brand repositioning",
+      "StageName": "Prospecting",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 20500,
+      "CloseDate": "2027-02-25",
+      "NextStep": "Book a discovery call with Felipe Ibrahim",
+      "Description": "Lead partner: Idris Suzuki."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp435"
+      },
+      "AccountId": "@Acc001A146",
+      "Name": "Garganey Print Works: cost review",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 11000,
+      "CloseDate": "2027-03-08",
+      "NextStep": "Send the proposal by December 4, 2026",
+      "Description": "Lead partner: Kiran Iyer."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp436"
+      },
+      "AccountId": "@Acc001A39",
+      "Name": "Rudder Builders: scheduling review",
+      "StageName": "Negotiation/Review",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Partner Referral",
+      "Amount": 58000,
+      "CloseDate": "2027-03-08",
+      "NextStep": "Agree the final scope and fee by December 10, 2026",
+      "Description": "Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp437"
+      },
+      "AccountId": "@Acc001A143",
+      "Name": "Thrift Facilities: online sales plan",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 21000,
+      "CloseDate": "2027-03-08",
+      "NextStep": "Send the proposal by December 3, 2026",
+      "Description": "Lead partner: Kamal Mendes."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp438"
+      },
+      "AccountId": "@Acc001A36",
+      "Name": "Dipper Metalworks: procurement review",
+      "StageName": "Prospecting",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 72000,
+      "CloseDate": "2027-03-18",
+      "NextStep": "Book a discovery call with Dominic Suzuki",
+      "Description": "Lead partner: Philippa Esposito."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp439"
+      },
+      "AccountId": "@Acc001A29",
+      "Name": "Lapwing Theatres: pricing review",
+      "StageName": "Prospecting",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 14500,
+      "CloseDate": "2027-03-19",
+      "NextStep": "Book a discovery call with Adaeze Byrne",
+      "Description": "Lead partner: Yara Monroe."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp440"
+      },
+      "AccountId": "@Acc001A10",
+      "Name": "Lodestar Hardware: quality programme",
+      "StageName": "Proposal/Price Quote",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 11500,
+      "CloseDate": "2027-03-24",
+      "NextStep": "Send the proposal by December 7, 2026",
+      "Description": "Lead partner: Adaeze Blackwood."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp441"
+      },
+      "AccountId": "@Acc001A125",
+      "Name": "Samphire Freight: online sales plan",
+      "StageName": "Needs Analysis",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 39500,
+      "CloseDate": "2027-03-31",
+      "NextStep": "Run the scoping workshop on December 16, 2026",
+      "Description": "Lead partner: Adaeze Engel."
+    }
+  ]
+}

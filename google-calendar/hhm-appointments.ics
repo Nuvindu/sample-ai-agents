@@ -1,0 +1,259 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HHM Consulting//Appointments//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HHM Appointments
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:hhm-appt-01@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261201T093000Z
+DTEND:20261201T100000Z
+SUMMARY:Video call: Brightline Couriers steering call
+DESCRIPTION:Consultant: Daniel Okafor. With Arjun Mehta\, Operations Direct
+ or\, Brightline Couriers. Progress on the delivery cost review before the 
+ phase 1 report. Join: https://meet.example/hhm-brightline-steering
+LOCATION:Online
+ATTENDEE;CN=Daniel Okafor:mailto:daniel.okafor@hhmconsulting.example
+ATTENDEE;CN=Arjun Mehta:mailto:arjun.mehta@brightlinecouriers.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Brightline Couriers":https://brightlineco
+ uriers.example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-02@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261201T103000Z
+DTEND:20261201T120000Z
+SUMMARY:Video workshop: Juniper Bakery second shop plan
+DESCRIPTION:Consultant: Sara Lindgren. With Ivy Chen\, Owner\, Juniper Bake
+ ry. Walk through the proposal before it is presented on December 3. Join: 
+ https://meet.example/hhm-juniper-workshop
+LOCATION:Online
+ATTENDEE;CN=Sara Lindgren:mailto:sara.lindgren@hhmconsulting.example
+ATTENDEE;CN=Ivy Chen:mailto:ivy.chen@juniperbakery.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Juniper Bakery":https://juniperbakery.exa
+ mple
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-03@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261201T110000Z
+DTEND:20261201T113000Z
+SUMMARY:Online intro call: Grace Liu\, Ardent Logistics
+DESCRIPTION:Consultant: Daniel Okafor. New enquiry: Ardent Logistics wants 
+ help with warehouse costs. Join: https://meet.example/hhm-ardent-intro
+LOCATION:Online
+ATTENDEE;CN=Daniel Okafor:mailto:daniel.okafor@hhmconsulting.example
+ATTENDEE;CN=Grace Liu:mailto:grace.liu@ardentlogistics.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Ardent Logistics":https://ardentlogistics
+ .example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-04@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261201T140000Z
+DTEND:20261201T143000Z
+SUMMARY:Call with Brightline Couriers' finance team about fuel card data
+DESCRIPTION:Consultant: Daniel Okafor. Confirm the fuel card data behind th
+ e 3% saving. Join: https://meet.example/hhm-brightline-finance
+LOCATION:Online
+ATTENDEE;CN=Daniel Okafor:mailto:daniel.okafor@hhmconsulting.example
+ATTENDEE;CN=Nadia Okoye:mailto:nadia.okoye@brightlinecouriers.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Brightline Couriers":https://brightlineco
+ uriers.example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-05@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261201T140000Z
+DTEND:20261201T150000Z
+SUMMARY:Video call: Pellow Outdoor Gear team structure
+DESCRIPTION:Consultant: Mateo Silva. With Rosa Delgado\, HR Director\, Pell
+ ow Outdoor Gear. First call after the contract signing on November 30. Joi
+ n: https://meet.example/hhm-pellow-structure
+LOCATION:Online
+ATTENDEE;CN=Mateo Silva:mailto:mateo.silva@hhmconsulting.example
+ATTENDEE;CN=Rosa Delgado:mailto:rosa.delgado@pellowoutdoor.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Pellow Outdoor Gear":https://pellowoutdoo
+ r.example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-06@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261124T100000Z
+DTEND:20261124T110000Z
+SUMMARY:Kick-off: Tallow Print Co. print floor efficiency
+DESCRIPTION:Consultant: Daniel Okafor. With Marta Quist\, Managing Director
+ \, Tallow Print Co. Agree the plan and the site visits. Join: https://meet
+ .example/hhm-tallow-kickoff
+LOCATION:Online
+ATTENDEE;CN=Daniel Okafor:mailto:daniel.okafor@hhmconsulting.example
+ATTENDEE;CN=Marta Quist:mailto:marta.quist@tallowprint.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Tallow Print Co.":https://tallowprint.exa
+ mple
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-07@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261125T130000Z
+DTEND:20261125T140000Z
+SUMMARY:Kick-off: Mosswood Hotels staffing model review
+DESCRIPTION:Consultant: Daniel Okafor. With Lena Brooks\, Chief Operating O
+ fficer\, Mosswood Hotels. Agree which of the four hotels to start with. Jo
+ in: https://meet.example/hhm-mosswood-kickoff
+LOCATION:Online
+ATTENDEE;CN=Daniel Okafor:mailto:daniel.okafor@hhmconsulting.example
+ATTENDEE;CN=Lena Brooks:mailto:lena.brooks@mosswoodhotels.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Mosswood Hotels":https://mosswoodhotels.e
+ xample
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-08@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261126T100000Z
+DTEND:20261126T120000Z
+SUMMARY:Video workshop: Corbel Furniture growth strategy
+DESCRIPTION:Consultant: Sara Lindgren. With Felix Brandt\, Chief Executive\
+ , Corbel Furniture. Shortlist the new markets for the three-year plan. Joi
+ n: https://meet.example/hhm-corbel-workshop
+LOCATION:Online
+ATTENDEE;CN=Sara Lindgren:mailto:sara.lindgren@hhmconsulting.example
+ATTENDEE;CN=Felix Brandt:mailto:felix.brandt@corbelfurniture.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Corbel Furniture":https://corbelfurniture
+ .example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-09@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261130T110000Z
+DTEND:20261130T113000Z
+SUMMARY:Contract signing: Pellow Outdoor Gear team structure review
+DESCRIPTION:Consultant: Mateo Silva. With Rosa Delgado\, HR Director\, Pell
+ ow Outdoor Gear. Join: https://meet.example/hhm-pellow-signing
+LOCATION:Online
+ATTENDEE;CN=Mateo Silva:mailto:mateo.silva@hhmconsulting.example
+ATTENDEE;CN=Rosa Delgado:mailto:rosa.delgado@pellowoutdoor.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Pellow Outdoor Gear":https://pellowoutdoo
+ r.example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-10@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261203T100000Z
+DTEND:20261203T110000Z
+SUMMARY:Proposal presentation: Juniper Bakery second shop plan
+DESCRIPTION:Consultant: Sara Lindgren. With Ivy Chen\, Owner\, Juniper Bake
+ ry. Join: https://meet.example/hhm-juniper-proposal
+LOCATION:Online
+ATTENDEE;CN=Sara Lindgren:mailto:sara.lindgren@hhmconsulting.example
+ATTENDEE;CN=Ivy Chen:mailto:ivy.chen@juniperbakery.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Juniper Bakery":https://juniperbakery.exa
+ mple
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-11@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261204T140000Z
+DTEND:20261204T150000Z
+SUMMARY:Phase 1 report: Brightline Couriers delivery cost review
+DESCRIPTION:Consultant: Daniel Okafor. With Arjun Mehta\, Operations Direct
+ or\, Brightline Couriers. Present the savings found in phase 1. Join: http
+ s://meet.example/hhm-brightline-report
+LOCATION:Online
+ATTENDEE;CN=Daniel Okafor:mailto:daniel.okafor@hhmconsulting.example
+ATTENDEE;CN=Arjun Mehta:mailto:arjun.mehta@brightlinecouriers.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Brightline Couriers":https://brightlineco
+ uriers.example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-12@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261127T090000Z
+DTEND:20261127T094500Z
+SUMMARY:Weekly pipeline review
+DESCRIPTION:Internal. Chair: Helena Voss\, Managing Partner. With Daniel Ok
+ afor\, Sara Lindgren and Mateo Silva. Open deals and next week's client da
+ tes. Join: https://meet.example/hhm-pipeline-review
+LOCATION:Online
+ATTENDEE;CN=Helena Voss:mailto:helena.voss@hhmconsulting.example
+ATTENDEE;CN=Daniel Okafor:mailto:daniel.okafor@hhmconsulting.example
+ATTENDEE;CN=Sara Lindgren:mailto:sara.lindgren@hhmconsulting.example
+ATTENDEE;CN=Mateo Silva:mailto:mateo.silva@hhmconsulting.example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-13@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261202T150000Z
+DTEND:20261202T153000Z
+SUMMARY:Leave planning: Daniel Okafor
+DESCRIPTION:Internal. Anita Shah\, HR Manager\, with Daniel Okafor and Hele
+ na Voss. Plan cover for Daniel's leave from January 18 to 29. Join: https:
+ //meet.example/hhm-leave-planning
+LOCATION:Online
+ATTENDEE;CN=Anita Shah:mailto:anita.shah@hhmconsulting.example
+ATTENDEE;CN=Daniel Okafor:mailto:daniel.okafor@hhmconsulting.example
+ATTENDEE;CN=Helena Voss:mailto:helena.voss@hhmconsulting.example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-14@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261019T100000Z
+DTEND:20261019T110000Z
+SUMMARY:Kick-off: Brightline Couriers delivery cost review
+DESCRIPTION:Consultant: Daniel Okafor. With Arjun Mehta\, Operations Direct
+ or\, Brightline Couriers. Agree the plan and the data for the review. Join
+ : https://meet.example/hhm-brightline-kickoff
+LOCATION:Online
+ATTENDEE;CN=Daniel Okafor:mailto:daniel.okafor@hhmconsulting.example
+ATTENDEE;CN=Arjun Mehta:mailto:arjun.mehta@brightlinecouriers.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Brightline Couriers":https://brightlineco
+ uriers.example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-15@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261028T090000Z
+DTEND:20261028T120000Z
+SUMMARY:Discovery workshop: Pellow Outdoor Gear
+DESCRIPTION:Consultant: Mateo Silva. With Rosa Delgado\, HR Director\, Pell
+ ow Outdoor Gear. How the head office and stores are organised today. Join:
+  https://meet.example/hhm-pellow-discovery
+LOCATION:Online
+ATTENDEE;CN=Mateo Silva:mailto:mateo.silva@hhmconsulting.example
+ATTENDEE;CN=Rosa Delgado:mailto:rosa.delgado@pellowoutdoor.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Pellow Outdoor Gear":https://pellowoutdoo
+ r.example
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-16@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261116T140000Z
+DTEND:20261116T144500Z
+SUMMARY:Discovery call: Juniper Bakery second shop plan
+DESCRIPTION:Consultant: Sara Lindgren. With Ivy Chen\, Owner\, Juniper Bake
+ ry. What a second shop needs to achieve. Join: https://meet.example/hhm-ju
+ niper-discovery
+LOCATION:Online
+ATTENDEE;CN=Sara Lindgren:mailto:sara.lindgren@hhmconsulting.example
+ATTENDEE;CN=Ivy Chen:mailto:ivy.chen@juniperbakery.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Juniper Bakery":https://juniperbakery.exa
+ mple
+END:VEVENT
+BEGIN:VEVENT
+UID:hhm-appt-17@hhmconsulting.example
+DTSTAMP:20261127T090000Z
+DTSTART:20261120T130000Z
+DTEND:20261120T140000Z
+SUMMARY:Interim findings review: Brightline Couriers delivery cost review
+DESCRIPTION:Consultant: Daniel Okafor. With Arjun Mehta\, Operations Direct
+ or\, and Nadia Okoye\, Finance Manager\, Brightline Couriers. The savings 
+ found so far. Join: https://meet.example/hhm-brightline-interim
+LOCATION:Online
+ATTENDEE;CN=Daniel Okafor:mailto:daniel.okafor@hhmconsulting.example
+ATTENDEE;CN=Arjun Mehta:mailto:arjun.mehta@brightlinecouriers.example
+ATTENDEE;CN=Nadia Okoye:mailto:nadia.okoye@brightlinecouriers.example
+ATTACH;FMTTYPE=text/html;X-TITLE="Brightline Couriers":https://brightlineco
+ uriers.example
+END:VEVENT
+END:VCALENDAR

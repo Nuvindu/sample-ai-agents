@@ -1,0 +1,124 @@
+# RML mapping for the HHM Consulting Salesforce source (integrations/ballerina/salesforce): the
+# Account, Contact and Opportunity objects.
+#
+# Every triples map reads one object's rows, `$.<object>[*]`, so the engine routes each record to the
+# maps of its collection (ADR 0017). The integration publishes each record as its `Id` and the object's
+# fields, so a Contact's or an Opportunity's `AccountId` is the Account's own address.
+#
+# The other HHM mappings address Salesforce Accounts the same way, so the graph joins across sources:
+#   Account   http://context-engine.invalid/hhm/account/{Id}
+#     <- PostgreSQL transactions.client_id   (a payment paid_by the client)
+#     <- PostgreSQL consultants.client_ids   (a consultant looks_after the client)
+#   Opportunity http://context-engine.invalid/hhm/engagement/{Id}
+#     <- PostgreSQL transactions.opportunity_id  (a payment is for the engagement)
+#   Contact   http://context-engine.invalid/hhm/person/{Email}
+#     <- Google Calendar attendees.email     (a meeting attended_by the contact)
+#
+# Graph produced:
+#   Company (Organization) --in_industry--> Industry
+#   Company (Organization) --has_status--> ClientStatus      (Customer - Direct, or Prospect)
+#   Contact (Person) --works_at--> Company
+#   Contact (Person) --has_role--> Role                     (the contact's job title)
+#   Engagement --for_client--> Company
+#   Engagement --at_stage--> Stage
+#   Engagement --came_from--> LeadSource
+#
+# Salesforce relates records only within an Account: its Contacts and its Opportunities. The shared
+# nodes, industry, status, role, stage and lead source, are what tie one client to another here, so
+# that a question such as "who are the finance managers at our clients?" or "which prospects are in
+# manufacturing?" has a node to start from. The other sources add the ties between clients that matter
+# most: the consultants who look after them and the payments they make (PostgreSQL), and the meetings
+# they attend (Google Calendar).
+#
+# Register it as the Salesforce source's mapping for content type application/json.
+
+@prefix rr:   <http://www.w3.org/ns/r2rml#> .
+@prefix rml:  <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:   <http://semweb.mmlab.be/ns/ql#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ce:   <http://context-engine.invalid/> .
+
+# The company: a client or a prospect, named by its name. Type tells a current or past client
+# (Customer - Direct) from a prospect.
+<#Account> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "salesforce" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.Account[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/account/{Id}" ; rr:class ce:Organization ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Company ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "Name" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:salesforce_id ; rr:objectMap [ rml:reference "Id" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:account_type ; rr:objectMap [ rml:reference "Type" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:website ; rr:objectMap [ rml:reference "Website" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:employees ; rr:objectMap [ rml:reference "NumberOfEmployees" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:in_industry ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/industry/{Industry}" ; rr:termType rr:IRI ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:has_status ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/client-status/{Type}" ; rr:termType rr:IRI ] ] .
+
+<#Industry> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "salesforce" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.Account[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/industry/{Industry}" ; rr:class ce:Industry ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Industry ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "Industry" ] ] .
+
+# Whether the company is a client (Customer - Direct) or a prospect.
+<#ClientStatus> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "salesforce" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.Account[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/client-status/{Type}" ; rr:class ce:ClientStatus ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:ClientStatus ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "Type" ] ] .
+
+# The client's contact: a person, named by first and last name, who works at the client. Addressed by
+# email, as every HHM mapping addresses a person, so a calendar attendee lands on the contact.
+<#Contact> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "salesforce" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.Contact[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/person/{Email}" ; rr:class ce:Person ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Contact ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rr:template "{FirstName} {LastName}" ; rr:termType rr:Literal ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:salesforce_id ; rr:objectMap [ rml:reference "Id" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:title ; rr:objectMap [ rml:reference "Title" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:email ; rr:objectMap [ rml:reference "Email" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:phone ; rr:objectMap [ rml:reference "Phone" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:works_at ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/account/{AccountId}" ; rr:termType rr:IRI ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:has_role ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/role/{Title}" ; rr:termType rr:IRI ] ] .
+
+# The contact's role: their job title, shared by the contacts who have it at every client.
+<#Role> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "salesforce" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.Contact[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/role/{Title}" ; rr:class ce:Role ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Role ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "Title" ] ] .
+
+# The engagement: one piece of work for a client, from proposal to won or lost, with whether the client
+# is new or returning (Type), where the work came from (LeadSource) and what happens next (NextStep).
+# Earlier and pipeline engagements name their consultant in the description; a current client's
+# consultant comes from the PostgreSQL consultants table, and its payments link here by Opportunity Id.
+<#Opportunity> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "salesforce" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.Opportunity[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/engagement/{Id}" ; rr:class ce:Engagement ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Engagement ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "Name" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:amount ; rr:objectMap [ rml:reference "Amount" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:close_date ; rr:objectMap [ rml:reference "CloseDate" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:client_type ; rr:objectMap [ rml:reference "Type" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:next_step ; rr:objectMap [ rml:reference "NextStep" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:description ; rr:objectMap [ rml:reference "Description" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:came_from ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/lead-source/{LeadSource}" ; rr:termType rr:IRI ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:for_client ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/account/{AccountId}" ; rr:termType rr:IRI ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:at_stage ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/stage/{StageName}" ; rr:termType rr:IRI ] ] .
+
+<#Stage> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "salesforce" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.Opportunity[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/stage/{StageName}" ; rr:class ce:Stage ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Stage ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "StageName" ] ] .
+
+<#LeadSource> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "salesforce" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.Opportunity[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/lead-source/{LeadSource}" ; rr:class ce:LeadSource ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:LeadSource ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "LeadSource" ] ] .

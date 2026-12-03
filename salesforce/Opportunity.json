@@ -1,0 +1,274 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp1"
+      },
+      "AccountId": "@Acc001A01",
+      "Name": "Brightline Couriers: delivery cost review",
+      "StageName": "Closed Won",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 30000,
+      "CloseDate": "2026-10-12",
+      "NextStep": "Present the phase 1 report on December 4",
+      "Description": "In progress. Phase 1 report due on December 4."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp2"
+      },
+      "AccountId": "@Acc001A04",
+      "Name": "Corbel Furniture: growth strategy",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 24000,
+      "CloseDate": "2026-11-06",
+      "NextStep": "Draft the shortlist of new markets",
+      "Description": "Three-year plan for new markets."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp3"
+      },
+      "AccountId": "@Acc001A02",
+      "Name": "Mosswood Hotels: staffing model review",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 18000,
+      "CloseDate": "2026-11-10",
+      "NextStep": "Start with the first of the four hotels",
+      "Description": "Rotas and staffing levels across four hotels."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp4"
+      },
+      "AccountId": "@Acc001A06",
+      "Name": "Tallow Print Co.: print floor efficiency",
+      "StageName": "Closed Won",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 15000,
+      "CloseDate": "2026-11-19",
+      "NextStep": "Visit the print floor",
+      "Description": "Layout and workflow on the print floor."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp5"
+      },
+      "AccountId": "@Acc001A03",
+      "Name": "Juniper Bakery: second shop plan",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 9000,
+      "CloseDate": "2026-12-03",
+      "NextStep": "Present the proposal on December 3",
+      "Description": "Proposal presented on December 3."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp6"
+      },
+      "AccountId": "@Acc001A05",
+      "Name": "Pellow Outdoor Gear: team structure review",
+      "StageName": "Negotiation/Review",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 12000,
+      "CloseDate": "2026-11-30",
+      "NextStep": "Sign the contract on November 30",
+      "Description": "Contract signing on November 30."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp29"
+      },
+      "AccountId": "@Acc001A17",
+      "Name": "Ardent Logistics: warehouse cost review",
+      "StageName": "Qualification",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 20000,
+      "CloseDate": "2027-01-29",
+      "NextStep": "Send a proposal after the intro call",
+      "Description": "New enquiry from Grace Liu. Intro call booked. Consultant: Daniel Okafor."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp30"
+      },
+      "AccountId": "@Acc001A18",
+      "Name": "Cobalt Fitness Clubs: club operations review",
+      "StageName": "Prospecting",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 14000,
+      "CloseDate": "2027-02-26",
+      "NextStep": "Agree the scope with Jordan Blake",
+      "Description": "A follow-up after the lost growth plan. Consultant: Daniel Okafor."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp31"
+      },
+      "AccountId": "@Acc001A19",
+      "Name": "Willowbank Farms: farm shop strategy",
+      "StageName": "Needs Analysis",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 8500,
+      "CloseDate": "2027-01-15",
+      "NextStep": "Share two case studies with Hugh Barnes",
+      "Description": "Wants to sell direct to local customers. Consultant: Sara Lindgren."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp32"
+      },
+      "AccountId": "@Acc001A20",
+      "Name": "Northlight Signs: production scheduling",
+      "StageName": "Qualification",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 9000,
+      "CloseDate": "2027-01-22",
+      "NextStep": "Map the current order flow",
+      "Description": "Orders are often late. Consultant: Daniel Okafor."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp33"
+      },
+      "AccountId": "@Acc001A21",
+      "Name": "Hearth & Home Furnishings: store staffing review, second round",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 11500,
+      "CloseDate": "2026-12-18",
+      "NextStep": "Send the revised proposal",
+      "Description": "The client is back after the summer hold. Consultant: Mateo Silva."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp34"
+      },
+      "AccountId": "@Acc001A22",
+      "Name": "Tidewell Water Sports: seasonal staffing plan",
+      "StageName": "Prospecting",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 6000,
+      "CloseDate": "2027-03-12",
+      "NextStep": "Call Finn O'Leary about the summer season",
+      "Description": "Staffing for the summer season. Consultant: Mateo Silva."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp35"
+      },
+      "AccountId": "@Acc001A23",
+      "Name": "Peregrine Coffee Roasters: wholesale growth plan",
+      "StageName": "Needs Analysis",
+      "Type": "New Customer",
+      "LeadSource": "Partner Referral",
+      "Amount": 10000,
+      "CloseDate": "2027-01-08",
+      "NextStep": "Agree which cafés to target",
+      "Description": "Wants to supply more cafés. Consultant: Sara Lindgren."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp36"
+      },
+      "AccountId": "@Acc001A24",
+      "Name": "Rookwood Joinery: workshop layout, second round",
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Customer",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 7500,
+      "CloseDate": "2026-12-16",
+      "NextStep": "Confirm the smaller scope",
+      "Description": "A smaller scope than last year's proposal. Consultant: Daniel Okafor."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp37"
+      },
+      "AccountId": "@Acc001A25",
+      "Name": "Clearwash Laundry Services: route and shift review",
+      "StageName": "Qualification",
+      "Type": "New Customer",
+      "LeadSource": "Web",
+      "Amount": 12000,
+      "CloseDate": "2027-02-05",
+      "NextStep": "Get the collection route data",
+      "Description": "Collection routes and shift patterns. Consultant: Daniel Okafor."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp38"
+      },
+      "AccountId": "@Acc001A10",
+      "Name": "Saltmarsh Ferries: crew structure review",
+      "StageName": "Negotiation/Review",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 15000,
+      "CloseDate": "2026-12-21",
+      "NextStep": "Agree the price with Ingrid Holm",
+      "Description": "Follows the crew rota review. Consultant: Mateo Silva."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp39"
+      },
+      "AccountId": "@Acc001A07",
+      "Name": "Harlow Garden Centres: online shop plan",
+      "StageName": "Proposal/Price Quote",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Phone Inquiry",
+      "Amount": 13000,
+      "CloseDate": "2027-01-11",
+      "NextStep": "Present the proposal to Colin Marsh",
+      "Description": "Selling plants and tools online. Consultant: Sara Lindgren."
+    },
+    {
+      "attributes": {
+        "type": "Opportunity",
+        "referenceId": "Opp40"
+      },
+      "AccountId": "@Acc001A16",
+      "Name": "Marigold Events: booking process review",
+      "StageName": "Prospecting",
+      "Type": "Existing Customer - Upgrade",
+      "LeadSource": "Web",
+      "Amount": 7000,
+      "CloseDate": "2027-02-19",
+      "NextStep": "Book a discovery call",
+      "Description": "Enquiries take too long to answer. Consultant: Daniel Okafor."
+    }
+  ]
+}
