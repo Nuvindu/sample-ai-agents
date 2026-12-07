@@ -61,10 +61,9 @@ async def ask_engine(engine, question, args):
     """Engine.ask, with the search shown on stderr as it runs, unless --quiet, --short or --json."""
     quiet = args.quiet or args.short or getattr(args, "json", False)
     show = (lambda text: None) if quiet else out.status
-    mode = args.search or "deterministic"
-    show(f"  ↳ searching ({mode}): {question}")
+    show(f"  ↳ searching: {question}")
     started = time.monotonic()
-    answer, refusal = await engine.ask(question, args.search)
+    answer, refusal = await engine.ask(question)
     seconds = time.monotonic() - started
     if refusal:
         show(f"    refused: {refusal}")
@@ -72,7 +71,7 @@ async def ask_engine(engine, question, args):
         show(f"    nothing found ({seconds:.1f} s)")
     else:
         facts = len(answer.facts)
-        show(f"    {facts} fact{'' if facts == 1 else 's'}, {mode} search, {seconds:.1f} s")
+        show(f"    {facts} fact{'' if facts == 1 else 's'}, {seconds:.1f} s")
     return answer, refusal
 
 
@@ -198,8 +197,6 @@ def parser():
     common.add_argument("--plain", action="store_true",
                         help="print the engine's Markdown as it is; it is rendered in a terminal by default")
     asking = argparse.ArgumentParser(add_help=False, parents=[common])
-    asking.add_argument("--search", choices=["deterministic", "agentic"],
-                        help="the search the engine runs; deterministic by default")
     asking.add_argument("-q", "--quiet", action="store_true", help="don't show the searches as they run")
     asking.add_argument("-s", "--short", action="store_true",
                         help="print only the answer: no facts, sources, citations or searches")

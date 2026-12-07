@@ -113,21 +113,20 @@ Settings are chosen in this order, the first that is set winning:
 ### ask
 
 ```
-hhm-practice ask [--search {deterministic,agentic}] [-q] [-s] [--json] QUESTION...
+hhm-practice ask [-q] [-s] [--json] QUESTION...
 ```
 
 Asks one question and prints the answer, then its facts and sources. The search is shown on stderr as it runs, so stdout holds only the result. The words after `ask` make up the question, so quotes are optional.
 
 ```bash
 hhm-practice ask "How much did clients pay us in November 2026?"
-hhm-practice ask --search agentic "Which consultants look after the clients that paid in November 2026?"
 hhm-practice ask -s "Who looks after Juniper Bakery?"          # the answer alone
 hhm-practice ask --json "Who looks after Juniper Bakery?" | jq .facts
 ```
 
 ```
-  ↳ searching (deterministic): How much did clients pay us in November 2026?
-    4 facts, deterministic search, 2.1 s
+  ↳ searching: How much did clients pay us in November 2026?
+    4 facts, 2.1 s
 Clients paid 30,500.00 in November 2026 [1][2][3][4].
 
 Facts
@@ -138,12 +137,12 @@ Sources
   [ev-1] {"transaction_id": "T-501", "amount": 2000.00, ...}  (record ...)
 ```
 
-`--json` prints the engine's result exactly as it came back, in either contract's shape. It can't be combined with `--short`. When nothing the agent may read answers the question, `ask` prints `Nothing the Practice Management agent may read answers this.` When the engine refuses the question, for example for an agentic search it doesn't offer, `ask` exits with 1.
+`--json` prints the engine's result exactly as it came back, in either contract's shape. It can't be combined with `--short`. When nothing the agent may read answers the question, `ask` prints `Nothing the Practice Management agent may read answers this.` When the engine refuses the question, `ask` prints the engine's reason and exits with 1.
 
 ### chat
 
 ```
-hhm-practice chat [--search {deterministic,agentic}] [-q] [-s]
+hhm-practice chat [-q] [-s]
 ```
 
 Asks one question after another in one session. Every question is sent on its own, so each one has to name its dates and people in full. Lines starting with `/` are commands:
@@ -159,8 +158,8 @@ Practice Management agent · context-engine at http://127.0.0.1:8001/v1/mcp
 Each question is asked on its own, so name the dates you mean. Ask a question, or /help.
 
 you › Who looks after Juniper Bakery?
-  ↳ searching (deterministic): Who looks after Juniper Bakery?
-    2 facts, deterministic search, 1.8 s
+  ↳ searching: Who looks after Juniper Bakery?
+    2 facts, 1.8 s
 
 engine › Sara Lindgren looks after Juniper Bakery [1][2].
 ...
@@ -196,8 +195,6 @@ Every command takes these:
 
 | Option | What it does |
 | --- | --- |
-| `--search deterministic` | A deterministic search, the default |
-| `--search agentic` | An agentic search, which follows links across records: 40–90 s, and only on an engine that offers it |
 | `-q`, `--quiet` | Hides the searches |
 | `-s`, `--short` | Prints only the answer: no facts, sources, citation marks or searches |
 
@@ -230,5 +227,5 @@ A failure prints one line on stderr saying what to fix:
 | `<url> refused the request (401): the engine doesn't accept ...` | The token or key is wrong, or belongs to another engine. |
 | `<url> offers ... no tools: it may not read this engine` | The credential is valid but has no grant on this engine. |
 | `Can't reach the engine at <url> ...` | The engine is down, or the URL is wrong; it ends in `/v1/mcp`. |
-| `The engine refused the question: ...` | Usually a search the engine doesn't offer; leave out `--search agentic`. |
+| `The engine refused the question: ...` | The engine's reason follows; it says what to change. |
 | `There is no profile '<name>' in <file>; its profiles: ...` | Pick one of the profiles listed. |

@@ -20,7 +20,7 @@ from mcp.client.streamable_http import streamable_http_client
 from mcp.shared.exceptions import MCPError
 
 TOOL, ANSWER_TOOL = "get_context", "get_answer"
-# Long enough for an agentic search, which takes 40-90 s.
+# Long enough for the engine to search and write its answer.
 TIMEOUT = 180
 REFUSALS = {401: "the engine doesn't accept {credential}", 403: "{credential} may not read this engine"}
 
@@ -118,12 +118,11 @@ class Engine:
         properties = (tool.input_schema or {}).get("properties", {}) if tool else {}
         return "query" if "query" in properties and "question" not in properties else "question"
 
-    async def ask(self, question, search=None):
-        """The engine's Answer and None, or None and the engine's refusal as text, such as a search it
-        doesn't offer."""
-        arguments = {self.question_argument: question, **({"search": search} if search else {})}
+    async def ask(self, question):
+        """The engine's Answer and None, or None and the engine's refusal as text."""
         try:
-            result = await self.session.call_tool(self.tool, arguments, read_timeout_seconds=TIMEOUT)
+            result = await self.session.call_tool(self.tool, {self.question_argument: question},
+                                                  read_timeout_seconds=TIMEOUT)
         except MCPError as e:
             return None, f"{e}"
         if result.is_error:
