@@ -4,44 +4,39 @@ or with --plain, the Markdown is printed as it is, for a file or another program
 
 import sys
 
-try:
-    from rich.console import Console
-    from rich.markdown import Markdown
-except ImportError:  # Without rich, the output is plain.
-    Console = None
+from rich.console import Console
+from rich.markdown import Markdown
 
 
 class Output:
     def __init__(self, plain=False):
-        self.pretty = Console is not None and not plain and sys.stdout.isatty()
-        self.console = Console(highlight=False) if self.pretty else None
-        pretty_err = Console is not None and not plain and sys.stderr.isatty()
-        self.errors = Console(stderr=True, highlight=False) if pretty_err else None
+        self.console = Console(highlight=False) if not plain and sys.stdout.isatty() else None
+        self.errors = Console(stderr=True, highlight=False) if not plain and sys.stderr.isatty() else None
 
     def markdown(self, text):
-        """An answer or a briefing, as Markdown."""
-        if self.pretty:
+        """An answer, as Markdown."""
+        if self.console:
             self.console.print(Markdown(text))
         else:
             print(text)
 
     def label(self, text):
         """A section's name, such as Facts or Sources."""
-        if self.pretty:
+        if self.console:
             self.console.print(f"\n{text}", style="bold", markup=False)
         else:
             print(f"\n{text}")
 
     def detail(self, text):
         """A line beside the answer: a fact or a source."""
-        if self.pretty:
+        if self.console:
             self.console.print(text, style="dim", markup=False, overflow="ellipsis", no_wrap=True)
         else:
             print(text)
 
     def speaker(self, name):
         """Who is answering in a chat."""
-        if self.pretty:
+        if self.console:
             self.console.print(f"\n{name} ›", style="bold cyan", markup=False)
         else:
             print(f"\n{name} › ", end="")

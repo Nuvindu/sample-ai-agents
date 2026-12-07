@@ -1,16 +1,18 @@
-"""The context engine, reached over MCP: one session, the tools it offers, and calls to them.
+"""The context engine, reached over MCP: one session, the tools it offers, and questions to it.
 
 The session is opened once and kept for every question, so a chat signs in once. The engine is
 stateless and checks the credential on every request, so a revoked token stops the next call.
 
 Engines speak one of two MCP contracts. The current one has get_context and get_answer, which take
 `question` and return facts with the passages they come from. Engines from before it have get_context
-alone, which takes `query` and returns statements, numbered evidence and the engine's answer. The
-tool's own input schema says which question argument to send, and `normalize` reads either result.
+alone, which takes `query`, answers too, and returns statements with numbered evidence. Questions go to
+get_answer where the engine offers it, in the argument the tool's input schema names, and `Answer.read`
+reads either result.
 """
 
 import contextlib
 import json
+from dataclasses import dataclass
 
 import httpx2
 from mcp.client.session import ClientSession
@@ -27,6 +29,37 @@ class EngineError(Exception):
     """The engine can't serve the agent; the message says why."""
 
 
+@dataclass
+class Answer:
+    """The engine's answer in one shape, whichever contract it speaks."""
+
+    state: str
+    # Markdown; an [n] in it cites the nth fact. Empty when the engine wrote none.
+    text: str
+    # Each as "subject relation object".
+    facts: list[str]
+    # The passages the facts stand on, as (id, passage, record id).
+    passages: list[tuple[str, str, str]]
+    # The result as the engine sent it, for --json.
+    body: dict
+
+    @property
+    def found(self):
+        return self.state != "insufficient_evidence"
+
+    @classmethod
+    def read(cls, body):
+        if "statements" in body:
+            facts = body["statements"]
+            passages = [(str(e["n"]), e["text"], "") for e in body.get("evidence", [])]
+        else:
+            facts = body.get("facts", [])
+            passages = [(e["id"], e["passage"], e.get("recordId", "")) for e in body.get("evidence", [])]
+        return cls(state=body["state"], text=body.get("answer") or "",
+                   facts=[f"{f['subject']} {f['relation']} {f['object']}" for f in facts],
+                   passages=passages, body=body)
+
+
 class Engine:
     """An open MCP session with the engine: `async with Engine(settings) as engine`."""
 
@@ -34,7 +67,7 @@ class Engine:
         self.settings = settings
         # Statuses of refused requests: the MCP client reports a refused sign-in without its status.
         self.refused = []
-        self.tools, self.instructions, self.server = [], "", ""
+        self.tools, self.server = [], ""
 
     async def __aenter__(self):
         self._stack = contextlib.AsyncExitStack()
@@ -50,7 +83,6 @@ class Engine:
                 streamable_http_client(self.settings.mcp_url, http_client=http))
             self.session = await self._stack.enter_async_context(ClientSession(read, write))
             init = await self.session.initialize()
-            self.instructions = init.instructions or ""
             self.server = f"{init.server_info.name} {init.server_info.version}".strip()
             self.tools = (await self.session.list_tools()).tools
             # The engine lists no tools to a caller who may not read it, rather than refusing the sign-in.
@@ -74,44 +106,26 @@ class Engine:
                    + REFUSALS[status].format(credential=self.settings.credential) + "."
         return None
 
-    def offers(self, name):
-        return any(t.name == name for t in self.tools)
+    @property
+    def tool(self):
+        """The tool questions go to: get_answer, or get_context on an engine without it."""
+        return ANSWER_TOOL if any(t.name == ANSWER_TOOL for t in self.tools) else TOOL
 
-    def question_argument(self, name):
-        """The argument a tool takes the question in: `question`, or `query` on an earlier engine."""
-        tool = next((t for t in self.tools if t.name == name), None)
+    @property
+    def question_argument(self):
+        """The argument the tool takes the question in: `question`, or `query` on an earlier engine."""
+        tool = next((t for t in self.tools if t.name == self.tool), None)
         properties = (tool.input_schema or {}).get("properties", {}) if tool else {}
         return "query" if "query" in properties and "question" not in properties else "question"
 
-    def arguments(self, name, question, search=None):
-        return {self.question_argument(name): question, **({"search": search} if search else {})}
-
-    async def call(self, name, arguments):
-        """Call a tool: its result, or the engine's refusal as text, such as a search it doesn't offer or
-        arguments outside the tool's schema, which the caller can correct and send again."""
+    async def ask(self, question, search=None):
+        """The engine's Answer and None, or None and the engine's refusal as text, such as a search it
+        doesn't offer."""
+        arguments = {self.question_argument: question, **({"search": search} if search else {})}
         try:
-            result = await self.session.call_tool(name, arguments, read_timeout_seconds=TIMEOUT)
+            result = await self.session.call_tool(self.tool, arguments, read_timeout_seconds=TIMEOUT)
         except MCPError as e:
-            # A tool the engine doesn't offer.
             return None, f"{e}"
         if result.is_error:
             return None, result.content[0].text if result.content else "the tool failed"
-        return result.structured_content or json.loads(result.content[0].text), None
-
-
-def normalize(body):
-    """A get_context or get_answer result in one shape, whichever contract the engine speaks:
-    {"state", "answer", "facts", "evidence"}, each fact a subject, relation and object with the ids of its
-    evidence, how the engine reached it and its description, and each piece of evidence an id, a passage
-    and its record."""
-    if "statements" in body:
-        facts = [{"subject": s["subject"], "relation": s["relation"], "object": s["object"],
-                  "evidence": [str(n) for n in s.get("evidence", [])], "via": None, "description": s.get("description")}
-                 for s in body["statements"]]
-        evidence = [{"id": str(e["n"]), "passage": e["text"], "record": ""} for e in body.get("evidence", [])]
-    else:
-        facts = [{"subject": f["subject"], "relation": f["relation"], "object": f["object"],
-                  "evidence": list(f.get("evidenceIds", [])), "via": f.get("linkedThrough"), "description": f.get("description")}
-                 for f in body.get("facts", [])]
-        evidence = [{"id": e["id"], "passage": e["passage"], "record": e.get("recordId", "")} for e in body.get("evidence", [])]
-    return {"state": body["state"], "answer": body.get("answer"), "facts": facts, "evidence": evidence}
+        return Answer.read(result.structured_content or json.loads(result.content[0].text)), None

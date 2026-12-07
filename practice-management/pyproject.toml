@@ -7,7 +7,7 @@ name = "hhm-practice-agent"
 version = "0.1.0"
 description = "HHM Consulting's Practice Management agent: a command-line tool that asks the context engine over MCP."
 requires-python = ">=3.11"
-dependencies = ["mcp==2.3.0", "openai>=2.0", "rich>=13"]
+dependencies = ["mcp==2.3.0", "rich>=13"]
 
 [project.scripts]
 hhm-practice = "hhm_practice_agent.cli:main"

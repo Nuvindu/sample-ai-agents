@@ -11,9 +11,3 @@ token_env = "HHM_PRACTICE_MANAGEMENT_TOKEN"
 [profiles.cloud]
 mcp_url = "https://demo.apps.52-2-192-76.nip.io/v1/mcp"
 api_key_env = "CONTEXT_ENGINE_API_KEY"
-
-[model]
-name = "gpt-5-mini"
-api_key_env = "OPENAI_API_KEY"
-# base_url = "https://<an OpenAI-compatible endpoint>/v1"
-# max_steps = 8
