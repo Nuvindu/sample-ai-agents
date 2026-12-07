@@ -12,6 +12,8 @@ These scripts ask HHM Consulting's context engine questions as one of the three 
 
 To chat with the HR agent in a web portal instead, see [../hr-chat/](../hr-chat/README.md).
 
+For the Practice Management agent as an installable command-line tool, `hhm-practice`, with `ask`, `chat` and `brief` commands and config profiles, see [../practice-management/](../practice-management/README.md).
+
 ## Requirements
 
 - Python 3.11 or later.

@@ -1,0 +1,19 @@
+# Copy to ~/.config/hhm-agent/config.toml. Secrets stay in environment variables: the file names them.
+default_profile = "local"
+
+# A local engine: the agent signs in with its own token, whose one group is `management`.
+[profiles.local]
+mcp_url = "http://127.0.0.1:8001/v1/mcp"
+token_env = "HHM_PRACTICE_MANAGEMENT_TOKEN"
+
+# An engine behind the API Platform gateway, such as the demo engine in WSO2 Cloud: it takes the engine's
+# API key, and answers every key holder as one read-only caller, not as this agent.
+[profiles.cloud]
+mcp_url = "https://demo.apps.52-2-192-76.nip.io/v1/mcp"
+api_key_env = "CONTEXT_ENGINE_API_KEY"
+
+[model]
+name = "gpt-5-mini"
+api_key_env = "OPENAI_API_KEY"
+# base_url = "https://<an OpenAI-compatible endpoint>/v1"
+# max_steps = 8
