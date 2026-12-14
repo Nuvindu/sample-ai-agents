@@ -2,12 +2,12 @@
 
 HHM Consulting at full size: 520 staff, 408 of them consultants in three practices, working for 45 current clients, 70 past clients and 35 prospects. The records are as of November 27, 2026. They are written to files only, and nothing is loaded yet.
 
-They have the same fields as the story dataset, so the RML mappings in [../rml/](../rml/) and the source settings in [../LOAD.md](../LOAD.md) read them. Load them instead of the story dataset, not beside it: both use the placeholder ids 001A01 and 006A01 onwards, and the story's five people are staff here too, with other clients. The agents' answers in [../AGENTS.md](../AGENTS.md) hold only for the story dataset.
+They have the same fields as the story dataset, so the RML mappings in [../rml/](../rml/) and the source settings in [../LOAD.md](../LOAD.md) read them. Salesforce holds the story dataset's records too, as the org does, with reference ids after the full-scale ones. Load the other sources instead of the story dataset's, not beside them: both use the placeholder ids 001A01 and 006A01 onwards, and the story's five people are staff here too, with other clients. The agents' answers in [../AGENTS.md](../AGENTS.md) hold only for the story dataset.
 
 | Source | Records | Files |
 | --- | --- | --- |
 | SAP SuccessFactors | 520 people | `successfactors/people.csv`, `successfactors/odata/` |
-| Salesforce | 859: 150 Accounts, 268 Contacts and 441 Opportunities (302 won, 40 open) | `salesforce/*.json`, `salesforce/csv/` |
+| Salesforce | 859: 150 Accounts, 268 Contacts and 441 Opportunities (302 won, 40 open), and the story dataset's 18 Accounts, 14 Contacts and 18 Opportunities | `salesforce/*.json`, `salesforce/csv/` |
 | PostgreSQL | 1,331: 923 `transactions` and 408 `consultants` | `postgresql/hhm_consulting.sql` |
 | Google Drive | 113 PDFs: 20 statements of work, 5 proposals, 19 interim findings and 5 close-out reports in `Client Documents/<client>/`, 44 meeting notes in `Meeting Notes/<client>/`, 9 policies in `Policies/`, and the story dataset's 11 client documents and meeting notes | `google-drive/` |
 | Google Calendar | 247 events from November 2, 2026 to December 18, 2026: 224 with clients and 23 internal | `google-calendar/hhm-appointments.ics` |
