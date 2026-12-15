@@ -59,7 +59,7 @@ One engagement with a client, from the first pitch to won or lost.
 
 Each Account has 1 to 6 Opportunities, named `<Account>: <service>`, such as `Lapwing Theatres: supply chain review`. Each service belongs to one practice, such as a supply chain review to Operations, and the lead partner is from that practice; the practice itself isn't a field. An open Opportunity's `NextStep` fits its stage, such as `Book a discovery call with Adaeze Byrne` or `Send the proposal by December 9, 2026`.
 
-`Type` is `Existing Customer - Upgrade` when the client had already won an engagement with HHM (251), and `New Customer` otherwise (190). 154 came by partner referral, 144 from the web and 143 by phone. `Amount` runs from 9,500.00 to 129,000.00, growing with the client's size.
+`Type` is `Existing Customer - Upgrade` when the client had already won an engagement with HHM (251), and `New Customer` otherwise (190). 154 came by partner referral, 144 from the web and 143 by phone. `Amount` runs from 9,500.00 to 129,000.00, growing with the client's size. HHM bills in US dollars only, so every `Amount` is in USD: the org is single-currency, so the records carry no currency field, and the RML mapping adds `USD`.
 
 **Links:** each Opportunity belongs to one Account. A won Opportunity's `Id` is what its payments' `opportunity_id` points at. `Description` names the lead partner, a consultant's `name`: the only person tied to an engagement rather than to a client.
 
@@ -78,6 +78,7 @@ The ids in both tables are placeholders until the Salesforce import gives the re
 | **`client_id`** | `TEXT`, required | **→ Salesforce Account `Id`**: the client that paid |
 | **`opportunity_id`** | `TEXT`, optional | **→ Salesforce Opportunity `Id`**: the won engagement paid for; empty for a discovery workshop |
 | `amount` | `NUMERIC(12,2)` | |
+| `currency` | `CHAR(3)` | `USD`, on every row |
 | `date` | `DATE` | 2021-12-27 to 2026-11-27 |
 | `method` | `TEXT` | `bank transfer` (734), or `card` (189) for clients under 40 people |
 | `updated_at` | `TIMESTAMPTZ(3)` | Moved by a trigger on update |
