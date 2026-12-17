@@ -7,10 +7,10 @@ The fields are the story dataset's ([../DATA-STRUCTURES.md](../DATA-STRUCTURES.m
 | System | Structures | Records | Files |
 | --- | --- | --- | --- |
 | [Salesforce](#salesforce-clients-and-engagements) | Account, Contact, Opportunity | 859: 150, 268 and 441 | `salesforce/*.json`, `salesforce/csv/` |
-| [PostgreSQL](#postgresql-client-payments-and-consultants) | `transactions`, `consultants` | 1,331: 923 and 408 | `postgresql/hhm_consulting.sql` |
+| [PostgreSQL](#postgresql-client-payments-and-consultants) | `transactions`, `consultants` | 1,346: 938 and 408 | `postgresql/hhm_consulting.sql` |
 | [SAP SuccessFactors](#sap-successfactors-staff) | Employees | 520 | `successfactors/people.csv`, `successfactors/odata/` |
 | [Google Drive](#google-drive-client-documents-meeting-notes-and-policies) | Client documents, meeting notes, policies | 113 PDFs: 100 for 25 clients and the policies, 13 from the story dataset | `google-drive/` |
-| [Google Calendar](#google-calendar-appointments) | Appointments | 247 events | `google-calendar/hhm-appointments.ics` |
+| [Google Calendar](#google-calendar-appointments) | Appointments | 264 events: 247 and 17 from the story dataset | `google-calendar/hhm-appointments.ics` |
 
 Fields in **bold** point at another structure. Each section ends with its links, [How they connect](#how-they-connect) puts them together, and [One client across the systems](#one-client-across-the-systems-lapwing-theatres) follows Lapwing Theatres through all five.
 
@@ -74,16 +74,16 @@ The ids in both tables are placeholders until the Salesforce import gives the re
 | Column | Type | What it holds |
 | --- | --- | --- |
 | `id` | `SERIAL`, primary key | A growing row key |
-| `transaction_id` | `TEXT`, unique | `T-0001` to `T-0923`, in date order |
+| `transaction_id` | `TEXT`, unique | `T-0001` to `T-0923`, and the story dataset's `T-303` to `T-504`; rows in date order |
 | **`client_id`** | `TEXT`, required | **→ Salesforce Account `Id`**: the client that paid |
 | **`opportunity_id`** | `TEXT`, optional | **→ Salesforce Opportunity `Id`**: the won engagement paid for; empty for a discovery workshop |
 | `amount` | `NUMERIC(12,2)` | |
 | `currency` | `CHAR(3)` | `USD`, on every row |
 | `date` | `DATE` | 2021-12-27 to 2026-11-27 |
-| `method` | `TEXT` | `bank transfer` (734), or `card` (189) for clients under 40 people |
+| `method` | `TEXT` | `bank transfer` (747), or `card` (191) for clients under 40 people, and for the story's under 30 |
 | `updated_at` | `TIMESTAMPTZ(3)` | Moved by a trigger on update |
 
-923 payments from the 115 clients that have won an engagement: 882 toward the 302 won engagements, and 41 discovery workshops of 1,500.00 to 3,000.00, billed on their own two weeks before the client's first win. Each won engagement is paid in three parts (30%, 40%, 30%) or, from 50,000.00, four quarters, from a week after the win to the last day of the work. Only payments up to November 27, 2026 are in, so each current client's engagement is part paid. November 2026 has 46 payments, 512,350.00 in all.
+923 payments from the 115 clients that have won an engagement: 882 toward the 302 won engagements, and 41 discovery workshops of 1,500.00 to 3,000.00, billed on their own two weeks before the client's first win. Each won engagement is paid in three parts (30%, 40%, 30%) or, from 50,000.00, four quarters, from a week after the win to the last day of the work. Only payments up to November 27, 2026 are in, so each current client's engagement is part paid. The story dataset's 15 payments are here too, with its client and engagement placeholders moved to the ones its Salesforce records have here (001A151 onwards, 006A442 onwards): Brightline Couriers' 7,500.00 on October 27, 2026, for example, is `001A151` and `006A442`. November 2026 has 50 payments, 542,850.00 in all: the full-scale 46 (512,350.00) and the story's 4 (30,500.00).
 
 | transaction_id | client_id | opportunity_id | For (Salesforce) | amount | date | method |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -119,11 +119,11 @@ So a consultant has 1 to 20 clients (3 at the median), and an Account has 2 to 2
 
 | employee_id | name | email | practice_area | client_ids |
 | --- | --- | --- | --- | --- |
-| 1002 | Daniel Okafor | `daniel.okafor@hhmconsulting.example` | Operations | 001A67, 001A18, 001A39 |
+| 1002 | Daniel Okafor | `daniel.okafor@hhmconsulting.example` | Operations | 001A67, 001A18, 001A39, 001A151, 001A152, 001A156 |
 | 1083 | Yusuf Leclerc | `yusuf.leclerc@hhmconsulting.example` | Operations | 18 Accounts: 001A39, 001A110, 001A68 and 15 more |
 | 1505 | Alba Nyberg | `alba.nyberg@hhmconsulting.example` | Operations | 001A47, 001A29 |
 
-The story's consultants are here with other clients: Daniel Okafor's are Sainfoin Kitchens (past), Jasper Hardware and Rudder Builders.
+The story's consultants have their full-scale clients and the story's: Daniel Okafor's are Sainfoin Kitchens (past), Jasper Hardware and Rudder Builders, and the story's Brightline Couriers, Mosswood Hotels and Tallow Print Co.
 
 **Links:** each row is one SAP employee, by `email` and `employee_id`. `client_ids` links a consultant to Accounts, not to Opportunities: which of a client's engagements someone worked on isn't recorded, apart from the lead partner, whom the Opportunity's `Description` names.
 
@@ -190,7 +190,7 @@ The policies set out the rules the other records follow, so a question about a r
 
 ## Google Calendar: appointments
 
-Calendar **HHM Appointments**, 247 events from Monday, November 2 to Friday, December 18, 2026, all online, in UTC: 224 with clients and 23 internal. The Engagement delivery policy sets when each falls and who attends, and nobody from HHM is booked into two at once.
+Calendar **HHM Appointments**, 264 events, all online, in UTC. 247 are the full-scale dataset's, from Monday, November 2 to Friday, December 18, 2026: 224 with clients and 23 internal, and the Engagement delivery policy sets when each falls and who attends. The other 17 are the story dataset's, from October 19 to December 4, 2026, as `google-calendar/hhm-appointments.ics` holds them, with their own UIDs (`hhm-NN`); 15 are with clients. The full-scale meetings are booked around them, so nobody from HHM is booked into two at once.
 
 **Fields:** `SUMMARY`, `DTSTART`, `DTEND`, `DESCRIPTION` (who leads it, the client's contacts, the purpose and the meeting link), **`ATTENDEE` → SAP employee, Salesforce Contact, by email**, **`ATTACH` → Salesforce Account, by name**
 
@@ -244,7 +244,7 @@ erDiagram
 | PostgreSQL `consultants` | `client_ids` contains `Account.Id` | Salesforce Account | 1 to 20 clients for each consultant; 2 to 22 consultants for each Account | Id, in a list |
 | SAP employee | `email` = `email`, and `personIdExternal` = `employee_id` | PostgreSQL `consultants` | 408 of the 520 employees are consultants | Email and id |
 | Salesforce Opportunity | `Lead partner: <name>` in `Description` = `name` | PostgreSQL `consultants` | One for every Opportunity; each of the 24 partners leads 17 to 20 | Name |
-| Calendar event | attendee email = `Contact.Email`, SAP `email` | Salesforce Contact, SAP employee | 2 to 26 attendees for each of the 247 events | Email |
+| Calendar event | attendee email = `Contact.Email`, SAP `email` | Salesforce Contact, SAP employee | 2 to 26 attendees for each of the 264 events | Email |
 | Calendar event | attachment title = `Account.Name` | Salesforce Account | One for each of the 224 client events | Name |
 | Drive document | client and engagement name in the title and folder = `Account.Name`, `Opportunity.Name`; meeting notes title = event `SUMMARY` | Salesforce Account and Opportunity, calendar event | 93 client documents and notes, for 25 Accounts, and the story's 11, for 6 story clients; the 9 policies have no client | Name |
 

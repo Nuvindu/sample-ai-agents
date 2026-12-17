@@ -3,7 +3,7 @@
 --   createdb hhm_consulting && psql -d hhm_consulting -f full-scale/postgresql/hhm_consulting.sql
 --
 -- client_id and client_ids hold Salesforce Account Ids, and opportunity_id an Opportunity Id. This file
--- ships placeholders (001A01 to 001A150, 006A01 to 006A441); after the Salesforce import, the id link SQL
+-- ships placeholders (001A01 to 001A168, 006A01 to 006A459); after the Salesforce import, the id link SQL
 -- (salesforce/load_salesforce.py --link-sql, or postgresql/link_salesforce_ids.py) swaps in the real Ids.
 -- Every table has a growing integer key and an updated_at column that a trigger moves on update.
 
@@ -51,7 +51,7 @@ BEGIN
   END LOOP;
 END $$;
 
--- transactions: 923 rows
+-- transactions: 938 rows
 INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, currency, date, method) VALUES
   ('T-0001', '001A67', NULL, 1500, 'USD', '2021-12-27', 'bank transfer'),
   ('T-0002', '001A35', NULL, 2500, 'USD', '2021-12-31', 'bank transfer'),
@@ -616,6 +616,7 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
   ('T-0561', '001A59', '006A214', 14125, 'USD', '2025-02-20', 'bank transfer'),
   ('T-0562', '001A95', '006A243', 13750, 'USD', '2025-02-20', 'bank transfer'),
   ('T-0563', '001A60', '006A222', 18750, 'USD', '2025-02-23', 'bank transfer'),
+  ('T-303', '001A157', NULL, 2000, 'USD', '2025-02-24', 'bank transfer'),
   ('T-0564', '001A09', '006A234', 17200, 'USD', '2025-02-26', 'card'),
   ('T-0565', '001A100', '006A223', 9600, 'USD', '2025-02-26', 'card'),
   ('T-0566', '001A07', '006A238', 8200, 'USD', '2025-03-01', 'card'),
@@ -678,6 +679,7 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
   ('T-0623', '001A72', '006A263', 5600, 'USD', '2025-05-24', 'bank transfer'),
   ('T-0624', '001A95', '006A243', 13750, 'USD', '2025-05-24', 'bank transfer'),
   ('T-0625', '001A84', '006A269', 4950, 'USD', '2025-05-26', 'bank transfer'),
+  ('T-312', '001A154', NULL, 2000, 'USD', '2025-05-26', 'bank transfer'),
   ('T-0626', '001A103', '006A271', 12900, 'USD', '2025-05-27', 'card'),
   ('T-0627', '001A34', '006A252', 14750, 'USD', '2025-05-27', 'bank transfer'),
   ('T-0628', '001A88', '006A255', 5100, 'USD', '2025-05-29', 'card'),
@@ -737,6 +739,7 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
   ('T-0682', '001A96', '006A286', 10600, 'USD', '2025-08-27', 'card'),
   ('T-0683', '001A55', '006A280', 18000, 'USD', '2025-08-28', 'bank transfer'),
   ('T-0684', '001A71', '006A281', 18000, 'USD', '2025-08-28', 'bank transfer'),
+  ('T-339', '001A158', NULL, 2500, 'USD', '2025-08-28', 'bank transfer'),
   ('T-0685', '001A37', '006A289', 13250, 'USD', '2025-08-30', 'bank transfer'),
   ('T-0686', '001A26', NULL, 2500, 'USD', '2025-09-01', 'bank transfer'),
   ('T-0687', '001A101', '006A276', 9750, 'USD', '2025-09-02', 'bank transfer'),
@@ -778,9 +781,11 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
   ('T-0723', '001A50', '006A287', 14125, 'USD', '2025-11-03', 'bank transfer'),
   ('T-0724', '001A37', '006A289', 13250, 'USD', '2025-11-04', 'bank transfer'),
   ('T-0725', '001A51', '006A293', 7050, 'USD', '2025-11-08', 'bank transfer'),
+  ('T-364', '001A167', NULL, 1500, 'USD', '2025-11-10', 'bank transfer'),
   ('T-0726', '001A43', '006A303', 8600, 'USD', '2025-11-12', 'card'),
   ('T-0727', '001A74', '006A279', 19500, 'USD', '2025-11-14', 'bank transfer'),
   ('T-0728', '001A26', '006A297', 4950, 'USD', '2025-11-15', 'bank transfer'),
+  ('T-369', '001A152', NULL, 1800, 'USD', '2025-11-17', 'bank transfer'),
   ('T-0729', '001A33', '006A301', 16400, 'USD', '2025-11-18', 'card'),
   ('T-0730', '001A42', '006A302', 17200, 'USD', '2025-11-19', 'bank transfer'),
   ('T-0731', '001A62', '006A304', 7400, 'USD', '2025-11-20', 'bank transfer'),
@@ -807,6 +812,7 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
   ('T-0752', '001A46', '006A316', 13800, 'USD', '2026-02-05', 'bank transfer'),
   ('T-0753', '001A21', '006A317', 9300, 'USD', '2026-02-06', 'bank transfer'),
   ('T-0754', '001A14', '006A298', 24625, 'USD', '2026-02-07', 'bank transfer'),
+  ('T-402', '001A156', NULL, 1800, 'USD', '2026-02-09', 'bank transfer'),
   ('T-0755', '001A28', '006A312', 13800, 'USD', '2026-02-13', 'bank transfer'),
   ('T-0756', '001A107', '006A314', 9000, 'USD', '2026-02-15', 'bank transfer'),
   ('T-0757', '001A111', '006A319', 10800, 'USD', '2026-02-19', 'card'),
@@ -842,11 +848,13 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
   ('T-0787', '001A21', '006A317', 9300, 'USD', '2026-04-16', 'bank transfer'),
   ('T-0788', '001A71', '006A328', 4800, 'USD', '2026-04-16', 'bank transfer'),
   ('T-0789', '001A51', '006A327', 12750, 'USD', '2026-04-17', 'bank transfer'),
+  ('T-442', '001A164', NULL, 2000, 'USD', '2026-04-20', 'bank transfer'),
   ('T-0790', '001A115', '006A336', 11250, 'USD', '2026-04-24', 'bank transfer'),
   ('T-0791', '001A46', '006A316', 13800, 'USD', '2026-04-30', 'bank transfer'),
   ('T-0792', '001A52', '006A338', 4200, 'USD', '2026-04-30', 'bank transfer'),
   ('T-0793', '001A111', '006A319', 10800, 'USD', '2026-05-04', 'card'),
   ('T-0794', '001A84', '006A321', 9300, 'USD', '2026-05-04', 'bank transfer'),
+  ('T-445', '001A159', NULL, 1500, 'USD', '2026-05-04', 'card'),
   ('T-0795', '001A113', '006A334', 14500, 'USD', '2026-05-05', 'bank transfer'),
   ('T-0796', '001A68', '006A323', 15750, 'USD', '2026-05-06', 'bank transfer'),
   ('T-0797', '001A40', '006A325', 6900, 'USD', '2026-05-11', 'bank transfer'),
@@ -866,6 +874,7 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
   ('T-0811', '001A52', '006A343', 7500, 'USD', '2026-06-05', 'bank transfer'),
   ('T-0812', '001A113', '006A334', 14500, 'USD', '2026-06-08', 'bank transfer'),
   ('T-0813', '001A59', '006A345', 14625, 'USD', '2026-06-08', 'bank transfer'),
+  ('T-456', '001A158', NULL, 2500, 'USD', '2026-06-08', 'bank transfer'),
   ('T-0814', '001A110', '006A341', 7800, 'USD', '2026-06-09', 'bank transfer'),
   ('T-0815', '001A68', '006A323', 15750, 'USD', '2026-06-11', 'bank transfer'),
   ('T-0816', '001A17', '006A326', 14125, 'USD', '2026-06-15', 'bank transfer'),
@@ -910,6 +919,7 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
   ('T-0855', '001A28', '006A359', 14700, 'USD', '2026-09-28', 'bank transfer'),
   ('T-0856', '001A105', '006A352', 9750, 'USD', '2026-10-05', 'card'),
   ('T-0857', '001A29', NULL, 1500, 'USD', '2026-10-05', 'bank transfer'),
+  ('T-493', '001A161', NULL, 2500, 'USD', '2026-10-05', 'bank transfer'),
   ('T-0858', '001A42', '006A360', 11100, 'USD', '2026-10-07', 'bank transfer'),
   ('T-0859', '001A05', NULL, 1500, 'USD', '2026-10-13', 'bank transfer'),
   ('T-0860', '001A07', '006A361', 9600, 'USD', '2026-10-14', 'card'),
@@ -928,20 +938,24 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
   ('T-0873', '001A39', '006A372', 15375, 'USD', '2026-10-26', 'bank transfer'),
   ('T-0874', '001A41', '006A371', 9450, 'USD', '2026-10-26', 'bank transfer'),
   ('T-0875', '001A45', '006A369', 5550, 'USD', '2026-10-26', 'bank transfer'),
+  ('T-498', '001A151', '006A442', 7500, 'USD', '2026-10-27', 'bank transfer'),
   ('T-0876', '001A22', '006A374', 4350, 'USD', '2026-10-29', 'bank transfer'),
   ('T-0877', '001A101', '006A354', 9000, 'USD', '2026-10-31', 'bank transfer'),
   ('T-0878', '001A21', '006A377', 5250, 'USD', '2026-11-02', 'bank transfer'),
   ('T-0879', '001A31', '006A376', 12900, 'USD', '2026-11-02', 'card'),
   ('T-0880', '001A33', '006A375', 13050, 'USD', '2026-11-02', 'card'),
+  ('T-501', '001A155', NULL, 2000, 'USD', '2026-11-02', 'bank transfer'),
   ('T-0881', '001A05', '006A378', 9300, 'USD', '2026-11-03', 'bank transfer'),
   ('T-0882', '001A18', '006A358', 18800, 'USD', '2026-11-03', 'bank transfer'),
   ('T-0883', '001A14', '006A379', 32250, 'USD', '2026-11-04', 'bank transfer'),
   ('T-0884', '001A16', '006A380', 10050, 'USD', '2026-11-04', 'card'),
   ('T-0885', '001A28', '006A359', 19600, 'USD', '2026-11-07', 'bank transfer'),
   ('T-0886', '001A11', '006A381', 11550, 'USD', '2026-11-09', 'bank transfer'),
+  ('T-502', '001A154', '006A443', 12000, 'USD', '2026-11-09', 'bank transfer'),
   ('T-0887', '001A42', '006A360', 14800, 'USD', '2026-11-10', 'bank transfer'),
   ('T-0888', '001A26', '006A382', 3450, 'USD', '2026-11-11', 'bank transfer'),
   ('T-0889', '001A09', '006A383', 11550, 'USD', '2026-11-12', 'card'),
+  ('T-503', '001A152', '006A444', 9000, 'USD', '2026-11-12', 'card'),
   ('T-0890', '001A08', '006A384', 8700, 'USD', '2026-11-13', 'bank transfer'),
   ('T-0891', '001A07', '006A361', 12800, 'USD', '2026-11-14', 'card'),
   ('T-0892', '001A03', '006A362', 9200, 'USD', '2026-11-15', 'bank transfer'),
@@ -972,6 +986,7 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
   ('T-0917', '001A39', '006A372', 15375, 'USD', '2026-11-23', 'bank transfer'),
   ('T-0918', '001A01', '006A399', 11100, 'USD', '2026-11-24', 'bank transfer'),
   ('T-0919', '001A10', '006A400', 3750, 'USD', '2026-11-24', 'bank transfer'),
+  ('T-504', '001A156', '006A445', 7500, 'USD', '2026-11-24', 'bank transfer'),
   ('T-0920', '001A19', '006A366', 15000, 'USD', '2026-11-25', 'bank transfer'),
   ('T-0921', '001A21', '006A377', 7000, 'USD', '2026-11-26', 'bank transfer'),
   ('T-0922', '001A41', '006A371', 12600, 'USD', '2026-11-26', 'bank transfer'),
@@ -979,9 +994,9 @@ INSERT INTO transactions (transaction_id, client_id, opportunity_id, amount, cur
 
 -- consultants: 408 rows
 INSERT INTO consultants (employee_id, name, email, practice_area, client_ids) VALUES
-  ('1002', 'Daniel Okafor', 'daniel.okafor@hhmconsulting.example', 'Operations', ARRAY['001A67', '001A18', '001A39']::TEXT[]),
-  ('1003', 'Sara Lindgren', 'sara.lindgren@hhmconsulting.example', 'Strategy', ARRAY['001A39', '001A32', '001A25']::TEXT[]),
-  ('1004', 'Mateo Silva', 'mateo.silva@hhmconsulting.example', 'People and organisation', ARRAY['001A55', '001A61', '001A02']::TEXT[]),
+  ('1002', 'Daniel Okafor', 'daniel.okafor@hhmconsulting.example', 'Operations', ARRAY['001A67', '001A18', '001A39', '001A151', '001A152', '001A156']::TEXT[]),
+  ('1003', 'Sara Lindgren', 'sara.lindgren@hhmconsulting.example', 'Strategy', ARRAY['001A39', '001A32', '001A25', '001A153', '001A154']::TEXT[]),
+  ('1004', 'Mateo Silva', 'mateo.silva@hhmconsulting.example', 'People and organisation', ARRAY['001A55', '001A61', '001A02', '001A155']::TEXT[]),
   ('1006', 'Xavier Vance', 'xavier.vance@hhmconsulting.example', 'Operations', ARRAY['001A67', '001A79', '001A106', '001A26', '001A114', '001A91', '001A142', '001A119', '001A21', '001A109', '001A58', '001A71', '001A30', '001A47', '001A07', '001A132', '001A127']::TEXT[]),
   ('1007', 'Aaron Tran', 'aaron.tran@hhmconsulting.example', 'People and organisation', ARRAY['001A92', '001A51', '001A10', '001A93', '001A66', '001A59', '001A150', '001A87', '001A83', '001A36', '001A97', '001A01', '001A33', '001A144', '001A11', '001A111', '001A110', '001A05', '001A40', '001A116']::TEXT[]),
   ('1008', 'Hector Strand', 'hector.strand@hhmconsulting.example', 'People and organisation', ARRAY['001A55', '001A30', '001A107', '001A104', '001A04', '001A64', '001A61', '001A21', '001A13', '001A94', '001A99', '001A110', '001A65', '001A96', '001A68', '001A128', '001A14', '001A133']::TEXT[]),
