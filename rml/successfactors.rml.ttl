@@ -3,18 +3,25 @@
 #
 # The person is addressed by email, http://context-engine.invalid/hhm/person/{email}, the address every
 # HHM mapping gives a person, so the graph joins across sources:
-#   PostgreSQL consultants.email      the consultant: looks_after their clients, in_practice their practice area
+#   PostgreSQL consultants.email      the consultant: handles their clients, in_practice their practice area
 #   Google Calendar attendees.email   a meeting attended_by the person
 # Drive documents take the text path, and the people they name meet these nodes by name (ADR 0017,
 # revision of 2026-11-04).
 #
 # A row holds only names, an email and dates, and a mapping can't compute with them (the engine refuses
-# FnML), so the one link a row gives on its own is the employer: every person works_at HHM Consulting,
-# as a Salesforce Contact works_at its client. Staff who aren't consultants, such as HR, finance and IT,
-# join the graph through it rather than standing alone.
+# FnML), so a row gives two links on its own. The employer: every person works_at HHM Consulting, as a
+# Salesforce Contact works_at its client, so staff who aren't consultants, such as HR, finance and IT,
+# join the graph through it rather than standing alone. And the day they joined, as a date node rather
+# than a field: an answer is written from links, and a field reaches it only as the record's passage,
+# where it reads "effectiveDate", so a question about when someone joined would not find it by that name.
 #
 # Graph produced:
 #   Employee (Person) --works_at--> HHM Consulting (Organization)
+#   Employee (Person) --joined_on--> Date        the row's effectiveDate, the day their personal
+#                                                information took effect, which for HHM staff is the day
+#                                                they joined; a later change to their name would move it.
+#                                                People who joined on one day share its node; a date is a
+#                                                value, so the search passes no weight through it.
 #
 # Register it as the SAP SuccessFactors source's mapping for content type application/json.
 
@@ -32,9 +39,18 @@
   rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "displayName" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:employee_id ; rr:objectMap [ rml:reference "personId" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:email ; rr:objectMap [ rml:reference "email" ] ] ;
-  rr:predicateObjectMap [ rr:predicate ce:effective_date ; rr:objectMap [ rml:reference "effectiveDate" ] ] ;
+  # The date the person's personal information took effect: for HHM staff, the day they joined.
+  rr:predicateObjectMap [ rr:predicate ce:joined_on ;
+    rr:objectMap [ rr:template "http://context-engine.invalid/hhm/date/{effectiveDate}" ; rr:termType rr:IRI ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:works_at ;
     rr:objectMap [ rr:constant <http://context-engine.invalid/hhm/firm/hhm-consulting> ] ] .
+
+# The day: named by its date, such as 2019-06-03, as the row gives it.
+<#JoinDate> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "successfactors" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.people[*]" ] ;
+  rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/date/{effectiveDate}" ; rr:class ce:Date ] ;
+  rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Date ] ] ;
+  rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "effectiveDate" ] ] .
 
 # The firm: one company, written with every row so that the link always has its end.
 <#Firm> a rr:TriplesMap ;

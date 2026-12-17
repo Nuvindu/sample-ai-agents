@@ -17,7 +17,7 @@
 # Graph produced:
 #   Payment --paid_by--> Company
 #   Payment --for_engagement--> Engagement           (when the payment is for one)
-#   Consultant (Person) --looks_after--> Company     (one link per client id)
+#   Consultant (Person) --handles--> Company         (one link per client id)
 #   Consultant (Person) --in_practice--> PracticeArea
 #
 # Register it as the PostgreSQL source's mapping for content type application/json.
@@ -36,6 +36,7 @@
   rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Payment ] ] ;
   rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "transaction_id" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:amount ; rr:objectMap [ rml:reference "amount" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:currency ; rr:objectMap [ rml:reference "currency" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:paid_on ; rr:objectMap [ rml:reference "date" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:method ; rr:objectMap [ rml:reference "method" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:paid_by ;
@@ -52,7 +53,7 @@
   rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "name" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:employee_id ; rr:objectMap [ rml:reference "employee_id" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:email ; rr:objectMap [ rml:reference "email" ] ] ;
-  rr:predicateObjectMap [ rr:predicate ce:looks_after ;
+  rr:predicateObjectMap [ rr:predicate ce:handles ;
     rr:objectMap [ rr:template "http://context-engine.invalid/hhm/account/{client_ids}" ; rr:termType rr:IRI ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:in_practice ;
     rr:objectMap [ rr:template "http://context-engine.invalid/hhm/practice-area/{practice_area}" ; rr:termType rr:IRI ] ] .

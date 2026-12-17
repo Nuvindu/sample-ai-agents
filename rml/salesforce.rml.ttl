@@ -8,7 +8,7 @@
 # The other HHM mappings address Salesforce Accounts the same way, so the graph joins across sources:
 #   Account   http://context-engine.invalid/hhm/account/{Id}
 #     <- PostgreSQL transactions.client_id   (a payment paid_by the client)
-#     <- PostgreSQL consultants.client_ids   (a consultant looks_after the client)
+#     <- PostgreSQL consultants.client_ids   (a consultant handles the client)
 #   Opportunity http://context-engine.invalid/hhm/engagement/{Id}
 #     <- PostgreSQL transactions.opportunity_id  (a payment is for the engagement)
 #   Contact   http://context-engine.invalid/hhm/person/{Email}
@@ -94,12 +94,14 @@
 # is new or returning (Type), where the work came from (LeadSource) and what happens next (NextStep).
 # Earlier and pipeline engagements name their consultant in the description; a current client's
 # consultant comes from the PostgreSQL consultants table, and its payments link here by Opportunity Id.
+# HHM bills in USD only. A single-currency org keeps its currency in Setup, not on records, so it is a constant.
 <#Opportunity> a rr:TriplesMap ;
   rml:logicalSource [ rml:source "salesforce" ; rml:referenceFormulation ql:JSONPath ; rml:iterator "$.Opportunity[*]" ] ;
   rr:subjectMap [ rr:template "http://context-engine.invalid/hhm/engagement/{Id}" ; rr:class ce:Engagement ] ;
   rr:predicateObjectMap [ rr:predicate ce:is_a ; rr:objectMap [ rr:constant ce:Engagement ] ] ;
   rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "Name" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:amount ; rr:objectMap [ rml:reference "Amount" ] ] ;
+  rr:predicateObjectMap [ rr:predicate ce:currency ; rr:objectMap [ rr:constant "USD" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:close_date ; rr:objectMap [ rml:reference "CloseDate" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:client_type ; rr:objectMap [ rml:reference "Type" ] ] ;
   rr:predicateObjectMap [ rr:predicate ce:next_step ; rr:objectMap [ rml:reference "NextStep" ] ] ;
